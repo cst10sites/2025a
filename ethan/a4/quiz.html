@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style1.css">
+    <title>Cookie Clicker Quiz</title>
+</head>
+
+
+<body>
+
+
+<h3>Quiz</h3>
+<!--Example 3-->
+<form>
+    <label>What was used to make the blue background?</label>
+    <br>
+    <!--Need to add multiple id for JavaScript to work-->
+    <!--choice 1-->
+    <input type="checkbox" id="ham">
+    <label>CSS</label>
+    <br>
+    <!--choice 2-->
+    <input type="checkbox" id="milk">
+    <label>JavaScript</label>
+    <br>
+    <!--choice 3-->
+    <input type="checkbox" id="curry">
+    <label>C++</label>
+    <br>
+    <!--choice 4-->
+    <input type="checkbox" id="eggs">
+    <label>Python</label>
+    <br>
+
+    <input type="button" value="OK" onclick="checkSeuss();">
+    <input type="reset">
+</form>
+
+
+<!---JavaScript-->
+<script>
+
+
+// Example 3: checkbox
+function checkSeuss() {
+    // true or false
+    var hamChecked = document.getElementById("ham").checked;
+    var eggsChecked = document.getElementById("eggs").checked;
+    var milkChecked = document.getElementById("milk").checked;
+    var curryChecked = document.getElementById("curry").checked;   
+    // check if it works
+    /*
+    alert(hamChecked);
+    alert(eggsChecked);
+    alert(milkChecked);
+    alert(curryChecked);
+    */
+    // Note: only correct if "ham" and "eggs" are checked
+    // And others are unchecked
+    if (hamChecked == true && eggsChecked == false && milkChecked == false && curryChecked == false) {
+        alert("Correct!");
+    }
+    else {
+        alert("Incorrect!");
+    }
+
+
+} // end of checkSeuss()
+
+
+
+
+</script>
+    <button type="button" onclick="window.location.href='index.html';">Go Back</button>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electric vs Gas Cars Quiz</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header>
+        <h1>Electric vs Gas Cars</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="electric.html">Electric Cars</a></li>
+                <li><a href="gas.html">Gas Cars</a></li>
+                <li><a href="comparison.html">Comparison</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Electric vs Gas Cars Quiz</h2>
+        <div class="quiz-container">
+            <form id="quizForm">
+                <div class="question">
+                    <p>1. Which of the following is a major advantage of electric cars over gas cars?</p>
+                    <ul class="options">
+                        <li><input type="radio" name="q1" value="a"> a) Longer driving range</li>
+                        <li><input type="radio" name="q1" value="b"> b) Lower maintenance costs</li>
+                        <li><input type="radio" name="q1" value="c"> c) Faster refueling</li>
+                        <li><input type="radio" name="q1" value="d"> d) More power</li>
+                    </ul>
+                </div>
+
+                <div class="question">
+                    <p>2. Which of these is typically higher in electric cars compared to gas cars?</p>
+                    <ul class="options">
+                        <li><input type="radio" name="q2" value="a"> a) Emissions</li>
+                        <li><input type="radio" name="q2" value="b"> b) Initial purchase price</li>
+                        <li><input type="radio" name="q2" value="c"> c) Fuel cost per mile</li>
+                        <li><input type="radio" name="q2" value="d"> d) Engine noise</li>
+                    </ul>
+                </div>
+
+                <div class="question">
+                    <p>3. What is the primary source of energy for electric cars?</p>
+                    <ul class="options">
+                        <li><input type="radio" name="q3" value="a"> a) Gasoline</li>
+                        <li><input type="radio" name="q3" value="b"> b) Solar power</li>
+                        <li><input type="radio" name="q3" value="c"> c) Electricity</li>
+                    </ul>
+                </div>
+
+                <div class="question">
+                    <p>4. Which of the following is a benefit of gas-powered vehicles?</p>
+                    <ul class="options">
+                        <li><input type="radio" name="q4" value="a"> a) Zero emissions</li>
+                        <li><input type="radio" name="q4" value="b"> b) Fast refueling time</li>
+                        <li><input type="radio" name="q4" value="c"> c) Low operating cost</li>
+                        <li><input type="radio" name="q4" value="d"> d) High efficiency</li>
+                    </ul>
+                </div>
+
+                <div class="question">
+                    <p>5. Which type of car generally requires less maintenance?</p>
+                    <ul class="options">
+                        <li><input type="radio" name="q5" value="a"> a) Gas cars</li>
+                        <li><input type="radio" name="q5" value="b"> b) Electric cars</li>
+                        <li><input type="radio" name="q5" value="c"> c) Both require the same maintenance</li>
+                    </ul>
+                </div>
+
+                <div class="question">
+                    <p>6. What is the typical environmental impact of electric cars?</p>
+                    <ul class="options">
+                        <li><input type="radio" name="q6" value="a"> a) Higher CO2 emissions</li>
+                        <li><input type="radio" name="q6" value="b"> b) Zero emissions during operation</li>
+                        <li><input type="radio" name="q6" value="c"> c) High levels of noise pollution</li>
+                    </ul>
+                </div>
+
+                <div class="question">
+                    <p>7. What is the primary fuel for gas-powered cars?</p>
+                    <ul class="options">
+                        <li><input type="radio" name="q7" value="a"> a) Electricity</li>
+                        <li><input type="radio" name="q7" value="b"> b) Diesel</li>
+                        <li><input type="radio" name="q7" value="c"> c) Gasoline</li>
+                    </ul>
+                </div>
+
+                <div class="question">
+                    <p>8. Which vehicle typically has a longer lifespan?</p>
+                    <ul class="options">
+                        <li><input type="radio" name="q8" value="a"> a) Gas cars</li>
+                        <li><input type="radio" name="q8" value="b"> b) Electric cars</li>
+                        <li><input type="radio" name="q8" value="c"> c) Both have the same lifespan</li>
+                    </ul>
+                </div>
+
+                <div class="question">
+                    <p>9. What is one major advantage of gas-powered vehicles?</p>
+                    <ul class="options">
+                        <li><input type="radio" name="q9" value="a"> a) Lower upfront cost</li>
+                        <li><input type="radio" name="q9" value="b"> b) Longer driving range</li>
+                        <li><input type="radio" name="q9" value="c"> c) Zero fuel cost</li>
+                    </ul>
+                </div>
+
+                <div class="question">
+                    <p>10. Which of these factors is most important when choosing an electric car?</p>
+                    <ul class="options">
+                        <li><input type="radio" name="q10" value="a"> a) Battery range</li>
+                        <li><input type="radio" name="q10" value="b"> b) Engine size</li>
+                        <li><input type="radio" name="q10" value="c"> c) Number of gears</li>
+                    </ul>
+                </div>
+
+                <button type="button" class="submit-btn" onclick="checkAnswers()">Submit</button>
+            </form>
+
+            <div id="result"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p></p>
+    </footer>
+
+    <script>
+        function checkAnswers() {
+            let score = 0;
+            let electricCarCount = 0;
+            let gasCarCount = 0;
+            const form = document.getElementById('quizForm');
+            const result = document.getElementById('result');
+
+            if (form.q1.value === 'b') electricCarCount++;
+            if (form.q2.value === 'b') electricCarCount++;
+            if (form.q3.value === 'c') electricCarCount++;
+            if (form.q4.value === 'b') gasCarCount++;
+            if (form.q5.value === 'b') electricCarCount++;
+            if (form.q6.value === 'b') electricCarCount++;
+            if (form.q7.value === 'c') gasCarCount++;
+            if (form.q8.value === 'b') electricCarCount++;
+            if (form.q9.value === 'b') gasCarCount++;
+            if (form.q10.value === 'a') electricCarCount++;
+
+            score = electricCarCount + gasCarCount;
+            result.style.display = 'block';
+            result.textContent = `You scored: ${score} out of 10.`;
+
+            if (electricCarCount > gasCarCount) {
+                result.textContent += " Based on your answers, an electric car would be a great choice for you!";
+            } else if (gasCarCount > electricCarCount) {
+                result.textContent += " Based on your answers, a gas car might be a better fit for you.";
+            } else {
+                result.textContent += " Based on your answers, both options might suit your needs equally!";
+            }
+        }
+    </script>
+
+</body>
+</html>
