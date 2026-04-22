@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz!</title>
+    <link rel="stylesheet" type="text/css" href="style123.css">
+    <link rel="icon" type="image/x-icon" href="question-mark.jpg">
+</head>
+<body>
+   <div> <h1>Quiz on HTML and CSS</h1> </div>
+    <hr>
+    <h2>Question 1</h2>
+    <!--Example 4-->
+    <form>
+        <label>What is the <strong>first</strong> line of an HTML file?</label>
+        <!-- reminder: need id and value attributes for JavaScript-->
+        <select id="answerOption">
+            <option value="<html lang='en'>">&lt;html lang='en'&gt;</option>
+            <option value="<!DOCTYPE html>">&lt;!DOCTYPE html&gt;</option>
+            <option value="<head>...</head>">&lt;head&gt;...&lt;/head&gt;</option>
+            <option value="<title>...</title>">&lt;title&gt;...&lt;/title&gt;</option>
+        </select>
+        <br>
+        <input type="button" value="OK" onclick="checkAnswer();">
+        <input type="reset">
+    </form>
+
+    <p id="answerDisplay"></p>
+    <script>
+            // Example 4: dropbox
+    function checkAnswer() {
+
+        var answer = document.getElementById("answerOption").value;
+        console.log(answer)
+        // "Volvo", "Fiat", "BMW", "Porsche"
+
+        // positive response if car is "Porsche" or "BMW"
+        if (answer == "<!DOCTYPE html>") {
+            document.getElementById("answerDisplay").innerHTML = "Correct!";
+        }
+
+        else {
+            document.getElementById("answerDisplay").innerHTML = "Wrong! DO BETTER!"
+        }
+    }
+    </script>
+<hr>
+<h2>Question 2</h2>
+    <form>
+        <label>What is "href" used for?</label>
+        <br>
+        <!--Need to add multiple id for JavaScript to work-->
+        <!--choice 1-->
+        <input type="checkbox" id="a">
+        <label>To link to a different website</label>
+        <br>
+        <!--choice 2-->
+        <input type="checkbox" id="b">
+        <label>To link to a different part of a webpage</label>
+        <br>
+        <!--choice 3-->
+        <input type="checkbox" id="c">
+        <label>Indicates the destination of the hyperlink</label>
+        <br>
+        <!--choice 4-->
+        <input type="checkbox" id="d">
+        <label>All of the above</label>
+        <br>
+
+        <input type="button" value="OK" onclick="checkHref();">
+        <input type="reset">
+    </form>
+    <script>
+    function checkHref() {
+        // true or false below:
+        var aChecked = document.getElementById("a").checked;
+        var bChecked = document.getElementById("b").checked;
+        var cChecked = document.getElementById("c").checked;
+        var dChecked = document.getElementById("d").checked;
+
+        // Check if it works
+        /*
+        alert(hamChecked);
+        alert(eggsChecked);
+        alert(milkChecked);
+        alert(curryChecked);
+        */
+
+        // Note: only correct if "ham" and "eggs" are checked
+        //       AND others are unchecked
+        if (dChecked == true && aChecked == false && bChecked==false && cChecked == false) {
+            alert("Correct!");
+        }
+        else {
+            alert("Not quite!");
+        }
+
+    } // end of checkSeuss()
+</script>
+    <hr>
+    <div>
+<h2>Cookie Clicker</h2>
+<p>Click <a href="cookie.html">here</a> to play the Cookie Clicker.</p>
+</div>
+</body>
+</html>

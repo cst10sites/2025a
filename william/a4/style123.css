@@ -1,0 +1,30 @@
+body {
+      font-family: Serif;
+      color: black;
+      background-color: #F5F5DC;
+      font-size: 32px;
+      margin: 50px 100px;
+      padding: 20px 50px;
+        border-style: solid;
+        /* dashed, double, dotted */
+        border-width: thin;
+    }
+
+a.button:hover {
+      background-color: #C8AD7F;
+      color: white;
+      text-align: center;
+    }
+div {
+      text-align: center;
+}
+button {
+      border: none;
+      color: white;
+      padding: 10px 21px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 32px;
+      border-radius: 50px
+    }

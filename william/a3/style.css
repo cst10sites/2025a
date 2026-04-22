@@ -1,0 +1,155 @@
+   body {
+      font-family: Georgia;
+      background-color: #476f95;
+    }
+
+    
+    a.button {
+      background-color: #51e2f5; /* lightblue */
+      border: none;
+      color: white;
+      padding: 10px 21px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      border-radius: 50px;
+      float: right;
+    }
+
+    a.button:hover {
+      background-color: darkblue;
+      color: white;
+    }
+
+    th {
+  border: 4px solid black;
+ background-color: #7593af;
+ }
+
+  td {
+    background-color: #d1dbe4;
+  }
+div.content {
+  padding: 15px;
+  color: white;
+  background: rgba(128, 0, 128, 0.5);
+  /* red green blue: 0..255, alpha: 0..1; */
+}
+
+h1, a {
+  color: black;
+}
+
+td {
+  background-color:  #d1dbe4;;
+  border: 4px solid black;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+td {
+  padding: 4px;
+  text-align: left; /* center; */
+  font-size: 1.2em;
+}
+
+th {
+  padding: 4px;
+  text-align: center; /* center; */
+}
+
+
+th {
+  background-color: #7593af;;
+  font-size: 2em;
+}
+
+.center {
+  text-align: center;
+  border: 4px solid green;
+}
+
+  body {
+      font-family: Georgia;
+      background-color: #476f95;
+    }
+
+    
+    a.button {
+      background-color: #51e2f5; /* lightblue */
+      border: none;
+      color: white;
+      padding: 10px 21px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      border-radius: 50px;
+      float: right;
+    }
+
+    a.button:hover {
+      background-color: darkblue;
+      color: white;
+    }
+
+    th {
+  border: 4px solid black;
+ background-color: #7593af;
+ }
+
+  td {
+    background-color: #d1dbe4;
+  }
+div.content {
+  padding: 15px;
+  color: white;
+  background: rgba(128, 0, 128, 0.5);
+  /* red green blue: 0..255, alpha: 0..1; */
+}
+
+h2, a {
+  color: white;
+}
+
+td {
+  background-color:  #d1dbe4;;
+  border: 4px solid black;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+td {
+  padding: 4px;
+  text-align: left; /* center; */
+  font-size: 1.2em;
+}
+
+
+
+
+th {
+  background-color: #7593af;;
+  font-size: 2em;
+  padding: 4px;
+  text-align: center; /* center; */
+  color: white;
+}
+
+.center {
+  text-align: center;
+  border: 4px solid green;
+}
+
+tr.tablehead {
+  font-size: 1.2em;
+}
+
+th.def {
+  font-size: 1.8em;
+}

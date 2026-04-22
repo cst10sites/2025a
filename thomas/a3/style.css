@@ -1,0 +1,37 @@
+a, {color: limegreen;
+}
+table, th, td {
+  background-color: beige;
+  border: 5px solid black;
+}
+table {
+  border-collapse: collapse;
+  text-align: center;
+
+}
+th, td {
+  padding: 8px;
+  text-align: center;
+}
+th, td {
+  background-color: beige;
+}
+td, h1 {
+  color: black;
+}
+h1, h2, a, table {
+    text-align: center;
+}
+a.button {
+      background-color: #04AA6D; /* Green */
+      border: none;
+      color: white;
+      padding: 15px 30px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      border-radius: 30px;
+      margin: 25px;
+
+

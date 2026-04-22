@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Assignment 4</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="style123.css">
+    <link rel="icon" type="image/x-icon" href="PerfectCookie.webp">
+  </head>
+  <body>
+    <h2>Cookie Clicker</h2>
+    <input type="image" src="https://static.wikia.nocookie.net/cookieclicker/images/5/5a/PerfectCookie.png" onclick="updateCPS();">
+    <p id="clickDisplay"></p>
+    <p id="cpsDisplay"></p>
+    <hr>
+    <h2>HTML/CSS/JS Quiz</h2>
+    <p>Click <a href="quiz.html">here</a> to play the quiz. </p>
+    <script>
+      // global variables
+      var nClicks = 0;
+      var startTime = new Date();
+      var currentTime = new Date();
+      var timeElapsed = (currentTime - startTime) / 1000;
+      // basic version of Cookie Clicker code
+      function updateCPS() {
+        if (nClicks == 0) {
+          nClicks += 1;
+          startTime = new Date();
+          // first click
+          // 1. reset startTime
+          // 2. increase nClicks by 1
+        } else {
+          nClicks += 1;
+          document.getElementById("clickDisplay").innerHTML = nClicks;
+          var currentTime = new Date();
+          var timeElapsed = (currentTime - startTime) / 1000;
+          var cps = nClicks / timeElapsed;
+          document.getElementById("cpsDisplay").innerHTML = cps;
+          // subsequent clicks:
+          // 1. create variable currentTime
+          // 2. create variable timeElapsed and subtract start and currentTime
+          // 3. calculate CPS = nClicks ÷ timeElapsed 
+          //    BUT timeElapsed be measured in seconds (not milliseconds)
+          // 4. display CPS using id
+          // 5. increase nClicks by 1
+        }
+      }
+    </script>
+  </body>
+</html>
