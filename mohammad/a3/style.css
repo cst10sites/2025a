@@ -1,0 +1,36 @@
+body{
+	font-family: monospace;
+	margin: 0px 100px;
+	background: grey;
+}
+div.table{
+	color: black;
+	padding: 25px;
+}
+table, th, td{
+	background-color: azure;
+	border: 3px solid darkcyan;
+}
+th{
+	font-size: 40;
+}
+td, th{
+	padding: 5px;
+	text-align: center;
+	font-size: 25px;
+}
+table{
+	border-collapse: collapse;
+}
+a.button{
+	background-color: black; 
+	border: none;
+	color: azure;
+	padding: 15px 32px;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+	font-size: 16px;
+	border-radius: 5px;
+
+}

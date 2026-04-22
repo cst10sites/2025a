@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>cookie clicker</title>
+<link rel="stylesheet" type="text/css" href="">
+<link rel="Icon" type="image/x-Icon" href="cookie.ico">
+<!--create style.css and change to href="style.css"-->
+</head>
+<style type="text/css">
+	body{
+	background-color: floralwhite;
+	text-align: center;
+	font-family: Arial, Roboto;
+
+}
+a.button{
+  background-color: seagreen;
+  border: thick;
+  color: white;
+  padding: 15px 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 22px;
+  border-radius: 50px;
+}
+</style>
+<body>
+<h2>Cookie Clicker</h2>
+<input type="image" src="cookie.png" style=" width: 25%" onclick="updateCPS();"></button>
+<p id="cpsDisplay"></p>
+
+<hr>
+<h2>HTML/CSS/JS Quiz</h2>
+<a class="button" href="quiz.html">quiz</a>
+
+<script>
+// global variables
+var nClicks = 0;
+var startTime = new Date();
+
+// basic version of Cookie Clicker code
+function updateCPS() {
+	if (nClicks == 0) {
+		startTime = new Date();
+		 nClicks = nClicks + 1;
+		// first click
+		// 1. reset startTime
+		// 2. increase nClicks by 1
+	}
+	else {
+		var currentTime = new Date();
+		var elapsedTime = currentTime - startTime;
+		var cps = nClicks / (elapsedTime / 1000);
+		document.getElementById("cpsDisplay").innerHTML = "cps " + cps;
+		nClicks = nClicks + 1;
+		// subsequent clicks:
+		// 1. create variable currentTime
+		// 2. create variable timeElapsed and subtract start and currentTime
+		// 3. calculate CPS = nClicks ÷ timeElapsed 
+		//    BUT timeElapsed be measured in seconds (not milliseconds)
+		// 4. display CPS using id
+		// 5. increase nClicks by 1
+	}
+
+}
+
+
+
+</script>
+</body>
+</html>

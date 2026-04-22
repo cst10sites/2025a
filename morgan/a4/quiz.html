@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>quiz</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+<link rel="Icon" type="image/x-Icon" href="favicon.ico">
+</head>
+<body>
+
+<h2>HTML/CSS Quiz</h2>
+<!--three questions related to HTML/CSS/JS-->
+<form>
+	<label>Which of the following are HTML</label>
+	<br>
+	<input type="checkbox" id="function">
+	<label>function{}</label>
+	<br>
+	<input type="checkbox" id="div">
+	<label>&lt;div&gt;</label>
+	<br>
+	<input type="checkbox" id="diddy">
+	<label>&lt;p&gt;</label>
+	<br>
+	<input type="checkbox" id="var">
+	<label>var</label>
+	<br>
+	<input type="button" value="OK" onclick="checkCSS();">
+	<input type="reset">
+	<br>
+
+</form>
+<form>
+	<label>Which language is case sensitive?</label>
+	<select id="langOption">
+	<option value="CSS">CSS</option>
+	<option value="HTML">HTML</option>
+	<option value="Javascript"> Javascript</option>
+	<option value="spanish">spanish</option>
+	</select>
+    <input type="button" value="OK" onclick="checkLang();">
+    <input type="reset">
+</form>
+<p id="langDisplay"></p>
+<form>
+	<label><em>what year is it?</em></label>
+<input type="text" id="displayDate">
+<input type="button" value="Submit" onclick="showDate();">
+<input type="reset"><br>
+</form>
+<br>
+<form>
+	<label> Who created HTML?</label>
+	<br>
+	<input type="radio" name="group">
+	<label>Sean Combs</label>
+	<br>
+	<input type="radio" name="group">
+	<label>Andrew Garfield</label>
+	<br>
+	<input type="radio" name="group" id="diddyApproved">
+	<label>Tim Berners-Lee</label>
+	<br>
+	<input type="button" value="submit" onclick="checkDiddy()">
+	<input type="reset">
+</form>
+
+
+<hr>
+<h2>Cookie Clicker</h2>
+<p><a class="button" href="cookie.html">Cookie Clicker</a></p>
+
+<script>
+	function checkCSS() {
+		var functionChecked = document.getElementById("function").checked;
+		var divChecked = document.getElementById("div").checked;
+		var diddyChecked = document.getElementById("diddy").checked;
+		var varChecked = document.getElementById("var").checked;
+
+		if (functionChecked == false && divChecked == true && diddyChecked == true && varChecked == false) {alert("Correct!")}
+		else {alert("Wrong!")}
+		
+	}
+	function checkLang() {
+		var lang = document.getElementById("langOption").value
+		if(lang == "Javascript"){
+			document.getElementById("langDisplay").innerHTML = "reread your code when using " + lang;
+		}
+		else{
+			document.getElementById("langDisplay").innerHTML = "wrong, but you should still reread your work when using " + lang;
+		}
+	}
+	function showDate() {
+		var date = document.getElementById("displayDate").value;
+		alert("date:" + date);
+		if(date == "2024"){
+			alert("True!")
+		}
+		else{
+			alert("wrong:(")
+		}
+	}
+	function checkDiddy(){
+		var DiddyApproved = document.getElementById("diddyApproved").checked;
+		if (DiddyApproved == true ) {
+			alert("he's pretty smart")
+		}
+		else{
+			alert("they wish")
+		}
+	}
+</script>
+</body>
+</html>

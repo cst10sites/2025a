@@ -1,0 +1,118 @@
+
+
+div.topnav {
+  overflow: hidden;
+  background-color: skyblue;
+  position: relative;
+  opacity: 0.8;
+  border-radius: 10px;
+
+}
+
+div.topnav #moreLinks {
+  display: none;
+  /* to hide by default */
+  /* display: block to show by default */
+}
+
+div.topnav a {
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  display: block;
+}
+
+div.topnav a:hover {
+  color: darkblue;
+  background-color: skyblue;
+}
+
+div.topnav a.icon {
+  background: darkblue;
+  display: block;
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 46px;
+
+}
+
+h3{
+  color: lightblue;
+  font-family: revert;
+  text-align: center;
+}
+
+h1{
+  color: lightblue;
+  font-family: initial;
+  text-align: center;
+}
+
+body{
+  color: white;
+  font-family: sans-serif;
+  padding: 10px;
+
+
+}
+
+div.content {
+  margin-top: 40px;
+  padding: 25px;
+  color: white;
+  background: rgba(128, 0, 128, 0.5);
+  /* red green blue: 0..255, alpha: 0..1;*/
+  border-radius: 10px;
+  l
+
+}
+
+div.image{
+
+  margin-top: 40px;
+  padding: 20px;
+  color: white;
+  background: rgba(128, 0, 128, 0.5);
+  /* red green blue: 0..255, alpha: 0..1;*/
+  border-radius: 10px;
+  text-align: center;
+  l
+
+}
+
+img.text-and-image{
+  
+  margin-left: 20px;
+  border-radius: 10px;
+
+
+
+div.text{
+  gap: 100px;
+}
+
+.image-container {
+    display: inline-block;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* Style for the image */
+.pop-image {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.pop-image:hover {
+    transform: scale(1.2); /* Makes the image scale up */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* Adds a shadow effect */
+}
+
+.startinfo{
+  text-align: center;
+}
+

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 4</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+<!--create and edit style.css-->
+</head>
+<body>
+
+<h2>HTML/CSS Quiz</h2>
+<form>
+<!--ask at least one question related to HTML/CSS/JS-->
+</form>
+
+<form>
+        <label>Which coding language is specifically used for the design of a webpage?</label>
+        <!-- reminder: need id and value attributes for JavaScript-->
+        <select id="carOption">
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="Python">Python</option>
+
+        </select>
+        <br>
+        <input type="button" value="OK" onclick="checkCar();">
+        <input type="reset">
+    </form>
+    <p id="carDisplay"></p>
+
+   
+   <form>
+        <label>What is the abbreviation for "Hyper Text Markup Language"?</label><br>
+        <input type="text" id="user"><br>
+        <br><!--no input for textarea-->
+        <!--<button onclick="showUserPassword();">Submit</button>
+        document.getElementById("something").innerHTML = ...;-->
+        <input type="button" value="Submit" onclick="showUserPassword();">
+        <input type="reset"><br> <!--This is a special type of button that resets all values in the form that it belongs to-->
+    </form>
+
+
+<hr>
+<h2>Cookie Clicker</h2>
+<p>Click <a href="index.html">here</a> to play the Cookie Clicker.</p>
+
+
+
+<script>
+	  function checkCar() {
+        var car = document.getElementById("carOption").value;
+
+        if (car === "CSS") {
+            document.getElementById("carDisplay").innerHTML = "Correct!";
+        }
+
+        else {
+            document.getElementById("carDisplay").innerHTML = "Try again.";
+        }
+    }
+
+ function showUserPassword() {
+        var user = document.getElementById("user").value;
+        // Notes: 
+        // 1. .value refer to value inside text/password field
+        // 2. .innerHTML refers to within open and close tags (don't use)
+
+        
+        if (user == "HTML" ) {
+            alert("Correct!");
+        }
+        else { // if condition above is false
+            alert("Try again!");
+        }
+
+    }
+
+
+</script>
+</body>
+</html>

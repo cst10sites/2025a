@@ -1,0 +1,81 @@
+body {
+font-family: Arial, Helvetica;
+margin: 0px 100px;
+background-color: floralwhite;
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-position: center;
+background-size: 100% auto;
+
+}
+
+div.topnav {
+overflow: hidden;
+background-color: darkgrey;
+position: relative;
+}
+
+div.topnav #moreLinks {
+display: none;
+/* to hide by default */
+/* display: block to show by default */
+}
+
+div.topnav a {
+color: white;
+padding: 14px 16px;
+text-decoration: none;
+font-size: 17px;
+display: block;
+}
+
+div.topnav a:hover {
+color: black;
+background-color: lightgrey;
+}
+
+div.topnav a.icon {
+background: black;
+display: block;
+position: absolute;
+right: 0;
+top: 0;
+}
+
+div.content {
+padding: 25px;
+color: black;
+background-color: rgba9( 0, 0, 0.5);
+
+}
+
+
+table, th, td{
+background-color: rgba(255, 250, 240, 0.5);
+border: 2px solid black;
+}
+table{
+border-collapse: collapse;
+border-radius: 0px;
+}
+th, td{
+padding: 5px;
+text-align: left;
+}
+th{
+font-size: 1.3em;
+}
+td{
+  
+}
+a.button{
+  background-color: seagreen;
+  border: thick;
+  color: white;
+  padding: 25px 40px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 50px;
+}

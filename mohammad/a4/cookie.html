@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 4</title>
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<!--create and edit style.css-->
+</head>
+<body style="background-color: burlywood; font-family: sans-serif; color: brown;">
+<h2>Cookie Clicker</h2>
+<button style="background-color: burlywood; font-family: sans-serif; color: brown;" onclick="updateCPS();">
+	<img style="width: 25%;"src="Cookie.png" alt="cookie">
+</button>
+<p style="font-size: 35px;">Your CPS:</p>
+<p style="font-size: 25;"id="cpsDisplay">Your Cps (Clicks/Cookies Per Second) would be displayed here</p>
+<p style="font-size: 35px;">Your total clicks:</p>
+<p style="font-size: 25;"id="nClicksDisplay">Your total clicks would be displayed here</p>
+<button style="background-color: burlywood;"onclick="resetTime()">reset</button>
+<p style="font-size: 35px;">Total time elapsed:</p>
+<p style="font-size: 25;"id="totalTimeDisplay">Total time elapsed (starts after first click)</p>
+<hr>
+<h2>HTML/CSS/JS Quiz</h2>
+<p>Click <a href="quiz.html">here</a> to play the quiz.</p>
+
+<script>
+// global variables
+var nClicks = 0;
+var startTime = new Date();
+function resetTime(){
+	window.nClicks = 0;
+	window.sheesh = 0;
+	document.getElementById("cpsDisplay").textContent = sheesh;
+	document.getElementById("nClicksDisplay").textContent = sheesh; 
+	sheesh = sheesh + 1;
+}
+function timeElapsedUpdate() {
+	var currentTime = new Date(); 
+	var totalTimems = startTime - currentTime;
+	var totalTime = totalTimems / -1000;
+	document.getElementById("totalTimeDisplay").textContent = totalTime.toFixed(1); 
+}
+// basic version of Cookie Clicker code
+function updateCPS() {
+	if (nClicks == 0) {
+		// first click
+	startTime = new Date();// 1. reset startTime
+	nClicks = nClicks + 1; // 2. increase nClicks by 1
+	}
+	else {
+		// subsequent clicks:
+		var currentTime = new Date ();// 1. create variable currentTime
+		var timeElapsedm = startTime - currentTime;// 2. create variable timeElapsed and subtract start and currentTime
+		var timeElapsed = timeElapsedm / 1000;
+        var cPs = nClicks / timeElapsed;
+		var CPS = cPs / -1 // 3. calculate CPS = nClicks ÷ timeElapsed 
+		//    BUT timeElapsed be measured in seconds (not milliseconds)
+	    // 4. display CPS using id
+		nClicks = nClicks + 1;// 5. increase nClicks by 1
+        document.getElementById("cpsDisplay").textContent = CPS.toFixed(1); 
+		document.getElementById("nClicksDisplay").textContent = nClicks; 
+	}
+setInterval(timeElapsedUpdate, 100);
+}
+</script>
+</body>
+</html>

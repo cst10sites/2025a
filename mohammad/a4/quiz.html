@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 4</title>
+<!--<link rel="stylesheet" type="text/css" href="style.css">-->
+<!--create and edit style.css-->
+</head>
+<body style="background-color: burlywood; color: brown; font-family: sans-serif;">
+
+<h2>HTML/CSS Quiz</h2>
+<form id = "formski">
+    <p>which of the following are technically not programming languages?</p>
+    <input type="checkbox" id="html" name="language" value="HTML" required>
+    <label for="html">HTML</label><br>
+    <input type="checkbox" id="css" name="language" value="CSS">
+    <label for="css">CSS</label><br>
+    <input type="checkbox" id="javascript" name="language" value="JavaScript">
+    <label for="javascript">JavaScript</label><br>
+    <input type="checkbox" id="python" name="language" value="Python">
+    <label for="python">Python</label><br>
+    <button style="background-color: burlywood; color: brown; font-family: sans-serif;" type="submit">Submit</button>
+</form>
+
+<hr>
+<h2>Cookie Clicker</h2>
+<p>Click <a href="cookie.html">here</a> to play the Cookie Clicker.</p>
+
+<script>
+    // Function to handle form submission and check answers
+    document.getElementById("formski").addEventListener("submit", function(event) {
+        event.preventDefault();  // Prevent form submission
+
+        // Get the selected checkboxes
+        const selectedLanguages = [];
+        document.querySelectorAll('input[name="language"]:checked').forEach(function(checkbox) {
+            selectedLanguages.push(checkbox.value);
+        });
+
+        // Check if both "JavaScript" and "Python" are selected
+        if (selectedLanguages.includes("HTML") && selectedLanguages.includes("CSS") && selectedLanguages.length === 2) {
+            alert("Correct! HTML and CSS technically arent programming languages!");
+        } else {
+            alert("Nice try, but your answear isn't correct.");
+        }
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+body{
+  background-color: floralwhite;
+  text-align: center;
+  font-family: sans-serif;
+}
+a.button{
+  background-color: burlywood;
+  border: thick;
+  color: black;
+  padding: 15px 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 22px;
+  border-radius: 50px;
+  font-weight: strong;
+}
