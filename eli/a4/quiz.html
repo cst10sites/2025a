@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Assignment 4</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+  <body>
+    <h2>HTML/CSS Quiz</h2>
+    <h3>HTML Tags</h3>
+    <form>
+      <label>Which HTML tag adds a line break?</label>
+      <br>
+      <input class="radiobutton" type="radio" name="group" id="correctAnswer">
+      <label>&lt;br&gt;</label>
+      <br>
+      <input type="radio" name="group">
+      <label>&lt;li&gt;</label>
+      <br>
+      <input type="radio" name="group">
+      <label>&lt;p&gt;</label>
+      <br>
+      <input type="radio" name="group">
+      <label>&lt;div&gt;</label>
+      <br>
+      <input type="button" value="Submit" onclick="checkRadio();">
+      <input type="reset">
+    </form>
+    <form>
+      <label>What does the &lt;a&gt; tag do in HTML?</label>
+      <label>Write down the main use for this tag</label>
+      <br>
+      <input type="text" id="href">
+      <br>
+      <br>
+      <input type="button" value="Submit" onclick="checkBox();">
+      <input type="reset">
+      <br>
+    </form>
+    <form>
+      <label>What does CSS stand for?</label>
+      <br>
+      <!--Need to add multiple id for JavaScript to work-->
+      <!--choice 1-->
+      <input type="checkbox" id="Ham">
+      <label>Computer System Services</label>
+      <br>
+      <!--choice 2-->
+      <input type="checkbox" id="Milk">
+      <label>Complete Style Standings</label>
+      <br>
+      <!--choice 3-->
+      <input type="checkbox" id="Curry">
+      <label>Cascading Style Sheets</label>
+      <br>
+      <!--choice 4-->
+      <input type="checkbox" id="GreenEggs">
+      <label>Computer Style Sheets</label>
+      <br>
+      <input type="button" value="Submit" onclick="checkSeuss();">
+      <input type="reset">
+    </form>
+    <h2>Cookie Clicker</h2>
+    <p>Click <a href="cookie.html">here</a> to play the Cookie Clicker. </p>
+    <script>
+      function checkRadio() {
+        var correctAnswerSelected = document.getElementById("correctAnswer").
+        checked;
+        if (correctAnswerSelected == true) {
+          alert("Correct")
+        } else {
+          alert("Incorrect; try again")
+        }
+      }
+
+      function checkBox() {
+        var href = document.getElementById("href").value;
+        if (href == "href") {
+          alert("Correct")
+        } else {
+          alert("Incorrect; try again.")
+        }
+      }
+
+      function checkSeuss() {
+        var hamChecked = document.getElementById("Ham").checked;
+        var milkChecked = document.getElementById("Milk").checked;
+        var curryChecked = document.getElementById("Curry").checked;
+        var eggsChecked = document.getElementById("Green Eggs").checked;
+        if (curryChecked == true && hamChecked == false && milkChecked == false && eggsChecked == false) {
+          alert("Correct")
+        } else {
+          alert("Incorrect; try again")
+        }
+      }
+    </script>
+  </body>
+</html>

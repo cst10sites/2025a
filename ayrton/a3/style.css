@@ -1,0 +1,37 @@
+th, td {
+	padding: 5px;
+   text-align: left;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+table, th, td {
+  background-color: white;
+  border: 10px solid darkgray;
+  color: black;
+
+}
+
+a.button{
+  background-color: white;
+  border: 5px solid darkgray;
+  color: black;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 50px;
+}
+
+  div.menu {
+    padding: 20px 20px;
+  }
+
+  body{
+    background-color: black;
+    color: white;
+  }
+

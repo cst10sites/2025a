@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Quiz on Tyler the Creator</title>
+	<link rel="stylesheet" href="style.css">
+  <style>
+     body{
+      background-image: url() ;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-position: center;
+      background-size: 100% auto;
+    }
+  </style>
+</head>
+<body>
+	<div>
+      <div class="topnav">
+        <a href="quiz.html">Quiz (current page)</a>
+        <div id="moreLinks">
+          <a href="index.html">Orgin of Tyler the Creator</a>
+          <a href="album.html">Albums</a>
+          <a href="extra.html">Carnival and Clothing Brand</a>
+        </div>
+        <a class="icon" onclick="showHideMenu()">...</a>
+      </div>
+      <div class="content">
+
+        <br>
+
+        <form>
+    <label>When was Tyler the Creator Born?</label>
+    <br>
+
+    <input type="radio" name="group">
+    <label>December 28th, 1991</label>
+    <br>
+
+    <input type="radio" name="group">
+    <label>April 2nd, 1992</label>
+    <br>
+
+    <input type="radio" name="group" id="correctAnswer">
+    <label>March 6th, 1991</label>
+    <br>
+
+    <input type="radio" name="group">
+    <label>June 16th, 1992</label>
+    <br>
+    <input type="button" value="OK" onclick="checkRadio();">
+  </form>
+  <br>
+
+  <label>What two Jobs did Tyler have Before Starting his Music Career?</label>
+    <br>
+
+    <input type="radio" name="group2" id="correctAnswer2">
+    <label>Starbucks and Fed Ex</label>
+    <br>
+
+    <input type="radio" name="group2">
+    <label>Target and Starbucks</label>
+    <br>
+
+    <input type="radio" name="group2">
+    <label>McDonalds and a Record Store </label>
+    <br>
+
+    <input type="radio" name="group2">
+    <label>McDonalds and Target</label>
+    <br>
+    <input type="button" value="OK" onclick="checkRadio2();">
+  </form>
+  <br>
+
+  <br>
+
+  <label>What were the First Three Albums called as a Group</label>
+    <br>
+
+    <input type="radio" name="group3">
+    <label>The Bastard Collection</label>
+    <br>
+
+    <input type="radio" name="group3">
+    <label>The Early Collection</label>
+    <br>
+
+    <input type="radio" name="group3">
+    <label>The Bastard Triology</label>
+    <br>
+
+    <input type="radio" name="group3" id="correctAnswer3">
+    <label>The Wolf Triology</label>
+    <br>
+    <input type="button" value="OK" onclick="checkRadio3();">
+  </form>
+  <br>
+
+  <br>
+
+  <label>What is Usually Considered Tyler's best Album?</label>
+    <br>
+
+    <input type="radio" name="group4">
+    <label>Flower Boy</label>
+    <br>
+
+    <input type="radio" name="group4">
+    <label>Goblin</label>
+    <br>
+
+    <input type="radio" name="group4">
+    <label>CHROMOKOPIA</label>
+    <br>
+
+    <input type="radio" name="group4" id="correctAnswer4">
+    <label>IGOR</label>
+    <br>
+    <input type="button" value="OK" onclick="checkRadio4();">
+  </form>
+  <br>
+
+  <br>
+
+  <label>What Two other buisnesses/events does Tyler the Creator run?</label>
+    <br>
+
+    <input type="radio" name="group5">
+    <label>Theme park and Fast Food chain</label>
+    <br>
+
+    <input type="radio" name="group5" id="correctAnswer5">
+    <label>Clothing brand and Festival</label>
+    <br>
+
+    <input type="radio" name="group5">
+    <label>Fast Food chain and Clothing brand</label>
+    <br>
+
+    <input type="radio" name="group5">
+    <label>Festival and Theme park</label>
+    <br>
+    <input type="button" value="OK" onclick="checkRadio5();">
+  </form>
+
+</body>
+<script>
+      function showHideMenu() {
+        var links = document.getElementById("moreLinks");
+        if (links.style.display == "block") {
+          links.style.display = "none";
+        } else {
+          links.style.display = "block";
+        }
+      }
+
+      function checkRadio() {
+     var correctAnswerSelected = document.getElementById("correctAnswer").checked;
+
+     if (correctAnswerSelected == true) {
+            alert("Good job, you are correct!");
+        }
+
+        else {
+          alert("Sorry, you are wrong!");
+        }
+  }
+
+   function checkRadio2() {
+     var correctAnswerSelected = document.getElementById("correctAnswer2").checked;
+
+     if (correctAnswerSelected == true) {
+            alert("Good job, you are correct!");
+        }
+
+        else {
+          alert("Sorry, you are wrong!");
+        }
+  }
+
+   function checkRadio3() {
+     var correctAnswerSelected = document.getElementById("correctAnswer3").checked;
+
+     if (correctAnswerSelected == true) {
+            alert("Good job, you are correct!");
+        }
+
+        else {
+          alert("Sorry, you are wrong!");
+        }
+  }
+
+   function checkRadio4() {
+     var correctAnswerSelected = document.getElementById("correctAnswer4").checked;
+
+     if (correctAnswerSelected == true) {
+            alert("Good job, you are correct!");
+        }
+
+        else {
+          alert("Sorry, you are wrong!");
+        }
+  }
+
+   function checkRadio5() {
+     var correctAnswerSelected = document.getElementById("correctAnswer5").checked;
+
+     if (correctAnswerSelected == true) {
+            alert("Good job, you are correct!");
+        }
+
+        else {
+          alert("Sorry, you are wrong!");
+        }
+  }
+    </script>
+</html>

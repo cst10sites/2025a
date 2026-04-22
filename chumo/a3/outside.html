@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Assignment 3</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Assignment 3 - the other page</h1>
+        <div class="buttons">
+            <a class="button" href="https://www.w3schools.com" target="_blank">more, <del>with better explanation...</del></a>
+            <a class="button" href="index.html">inside...</a>
+        </div>
+        <div class="content">
+            <p>Welcome... in here, you could find some tags that you probably couldn't see in the website. All these tags are outside the "body" tag.</p>
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Syntax</th>
+                    <th>Explanation</th>
+                    <th>Position in the structure</th>
+                </tr>
+                <tr>
+                    <td>"The doctype"</td>
+                    <td>&lt;!DOCTYPE html&gt;</td>
+                    <td>This is the tag that tells the browser that this is a html document. It has to be included in html files.</td>
+                    <td>At the very first line.</td>
+                </tr>
+                <tr>
+                    <td>"html" tag</td>
+                    <td>&lt;html lang="en"&gt;all your code&lt;/html&gt;</td>
+                    <td>The mother of all elements nested inside. "lang" attribute is required, and a two-letter string refering the language of the website.</td>
+                    <td>Right after the very first line.</td>
+                </tr>
+                <tr>
+                    <td>"head" tag</td>
+                    <td>&lt;head&gt;stuffs&lt;/stuff&gt;</td>
+                    <td>The head tag. Has several features inside it.</td>
+                    <td>Just inside the "html" tag, before the "body" tag</td>
+                </tr>
+                <tr>
+                    <td>"body" tag</td>
+                    <td>&lt;body&gt;stuffs&lt;/body&gt;</td>
+                    <td>Consists of what is actually in the website.</td>
+                    <td>Just inside the "html" tag, after the "head" tag</td>
+                </tr>
+                <tr>
+                    <td>"meta" tag</td>
+                    <td>&lt;meta&gt;</td>
+                    <td>Defines encoding, and probably some other thing. The "charset" attribute should be set to "UTF-8".</td>
+                    <td>Just inside the "head" tag.</td>
+                </tr>
+                <tr>
+                    <td>"style" tag</td>
+                    <td>&lt;style&gt;stuffs&lt;/style&gt;</td>
+                    <td>Defines "style", or how the website looks and formatted, of the website. Uses the CSS language, and this is often referred to "internal CSS".</td>
+                    <td>Just inside the "head" tag.</td>
+                </tr>
+                <tr>
+                    <td>"link" tag</td>
+                    <td>&lt;link&gt;</td>
+                    <td>There are several important attributes for this tag, all used to "link" external files into the site, such as favicon, stylesheet, etc. Syntaxes (that I know):<br>
+                        &lt;link rel="icon" type="image/x-icon" href="favicon.ico"&gt;<br>
+                        &lt;link rel="stylesheet" href="style.css"&gt;</td>
+                    <td>Just inside the "head" tag.</td>
+                </tr>
+                <tr>
+                    <td>"title" tag</td>
+                    <td>&lt;title&gt;text&lt;/title&gt;</td>
+                    <td>This defines the "title" of the website, a.k.a. what it says on the tab.
+                    <td>Just inside the "head" tag.</td>
+                </tr>
+                <tr>
+                    <td>"script" tag</td>
+                    <td>&lt;script&gt;javascript stuff&lt;/script&gt;</td>
+                    <td>usually used to define JS functions, and more to modify the website in ways html can't.</td>
+                    <td>
+                        <p>There's a js function defined at the end of this file, technically right before the closing "body" tag but... hey, why not? <br> and this button triggers it:</p>
+                        <br>
+                        <a class="button" onclick="changeBgColor()">Click this!</a>
+                        <br>
+                        <p>very fun. TOTALLY</p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <script>
+            function changeBgColor()
+            {
+                if (document.body.style.background == "rgb(255, 0, 0)")
+                    document.body.style.background = "rgb(250, 250, 210)";
+                else
+                    document.body.style.background = "rgb(255, 0, 0)";
+            }
+        </script>
+    </body>
+</html>

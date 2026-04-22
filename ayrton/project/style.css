@@ -1,0 +1,62 @@
+body {
+background-color: silver;
+font-family: Arial;
+}
+
+p, h1, h2, ul {
+	margin-left: 50px;
+	margin-right: 400px;
+}
+
+div.topnav {
+overflow: hidden;
+background-color: darkslategray;
+position: relative;
+}
+
+div.topnav #moreLinks {
+display: none;
+}
+
+div.topnav a {
+color: white;
+padding: 14px 16px;
+text-decoration: none;
+font-size: 17px;
+display: block;
+}
+
+div.topnav a:hover {
+color: black;
+background-color: slategray;
+}
+
+div.topnav a.icon {
+background: gray;
+display: block;
+position: absolute;
+right: 0;
+top: 0;
+}
+
+
+th, td {
+	padding: 5px;
+   text-align: left;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+table, th, td {
+  background-color: white;
+  border: 10px solid darkgray;
+  color: black;
+  margin-left: 50px;
+margin-right: 400px;
+}
+
+img {
+	float: right;
+}

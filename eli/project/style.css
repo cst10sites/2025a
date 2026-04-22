@@ -1,0 +1,118 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 75px;
+    padding: 25px;
+    border: 50px solid white;
+    background-color: sandybrown;
+    border-radius: 15px; 
+}
+
+
+
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: darkgrey; 
+    padding: 20px 0;
+    position: sticky;
+    top: 0; 
+    z-index: 1000;
+    border-radius: 15px;
+}
+
+
+.menu .button {
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 0 10px;
+    font-size: 16px;
+    color:white;
+     background-color:burlywood;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.signup {
+        text-decoration: none;
+    padding: 12px 20px;
+    margin: 0 10px;
+    font-size: 16px;
+    color:white;
+     background-color:burlywood;
+    border-radius: 5px;
+    text-align: center;
+
+}
+
+.signup:hover {
+    background-color:brown;
+
+}
+
+.menu .button:hover {
+    background-color:brown;
+
+}
+
+.header {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    align-items: center;
+    border: 5px solid whitesmoke;
+    border-radius: 15px;
+}
+.header .img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 5px solid whitesmoke;
+}
+
+.redirect {
+        text-decoration: none;
+    padding: 12px 20px;
+    margin: 0 10px;
+    font-size: 16px;
+    color:white;
+     background-color:burlywood;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.redirect:hover {
+    background-color: brown;
+}
+.redirec {
+    padding: 10px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 25px;
+
+}
+#homepagecookie {
+   float: right;
+   width: 40%;
+   border-radius: 50px;
+   padding: 20px;
+}
+
+#homepagebrownie {
+   float: right;
+   width: 40%;
+   border-radius: 50px;
+   padding: 20px;
+}
+
+iframe{
+    width: 100%;
+    height: 600px;
+}

@@ -1,0 +1,168 @@
+
+    body {
+    font-family: Arial, sans-serif;
+    margin: 75px;
+    padding: 25px;
+    border: 50px solid white;
+    background-color: sandybrown;
+    border-radius: 15px; 
+    }
+
+
+    .content {
+        background-color: sandybrown; 
+        padding: 20px; 
+    }
+
+  
+    .header {
+        width: 100%;
+        display: block;
+        border-radius: 20px; 
+        margin-bottom: 20px;
+    }
+
+.cookietypes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: darkgrey; 
+    padding: 20px 0;
+    position: sticky;
+    top: 0; 
+    z-index: 1000;
+    border-radius: 15px;
+}
+
+    .cookietypes .button {
+        display: inline-block;
+        padding: 15px 20px;
+        color: white;
+        background-color: burlywood;
+        margin: 0 5px;
+        border-radius: 4px;
+    }
+
+    .cookietypes .button:hover {
+        background-color: brown;
+    }
+
+
+
+    .menu {
+        background-color: darkgrey;
+        overflow: hidden;
+        text-align: center;
+        border-radius: 20px; 
+        margin-bottom: 20px; 
+        padding: 20px;
+    }
+
+    .menu .button {
+        display: inline-block;
+        padding: 15px 20px;
+        color: white;
+        background-color: burlywood;
+        margin: 0 5px;
+        border-radius: 4px;
+    }
+
+    .menu .button:hover {
+        background-color: brown;
+    }
+
+
+    .redirec {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .redirect {
+        display: inline-block;
+        padding: 15px 20px;
+        color: white;
+        background-color: burlywood;
+        margin: 0 5px;
+        border-radius: 4px;
+    }
+
+    .redirect:hover {
+        text-decoration: underline;
+        background-color: brown;
+    }
+
+ 
+    h2 {
+        font-size: 28px;
+        color: black;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    h3 {
+        font-size: 22px;
+        color: green;
+        text-align: center;
+    }
+
+    h4 {
+        font-size: 20px;
+        color: black;
+        margin-top: 20px;
+    }
+
+  
+    ul, ol {
+        margin-left: 40px;
+        margin-bottom: 20px;
+    }
+
+    li {
+        font-size: 15px;
+        margin-bottom: 5px;
+    }
+
+    h5 {
+        font-size: 22px;
+        color: green;
+        margin-top: 30px;
+        text-align: center;
+    }
+
+.floatright {
+   float: right;
+   width: 40%;
+   border-radius: 50px;
+   padding: 20px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 25px;
+
+}
+
+p #holiday{
+    padding: 25px;
+}
+p #gluten-free{
+    padding: 25px;
+}
+p #nuts{
+    padding: 25px;
+}
+p #shortbread{
+    padding: 25px;
+}
+p #chocolatecake{
+    padding: 25px;
+}
+p #redvelvet{
+    padding: 25px;
+}
+p #vanillacake{
+    padding: 25px;
+}

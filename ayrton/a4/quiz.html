@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 4</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+	<h2>Quiz</h2>
+	<p>Click <a href="cookie.html">here</a> to play a cookie clicker game.</p>
+	<hr>
+
+	<form>
+		<label>What can you use to make a Website in HTML5? (hint: there are two answers)</label>
+		<br>
+
+		<input type="checkbox" id="html">
+		<label>HTML</label>
+		<br>
+
+		<input type="checkbox" id="python">
+		<label>Python</label>
+		<br>
+
+		<input type="checkbox" id="java">
+		<label>Java</label>
+		<br>
+
+		<input type="checkbox" id="css">
+		<label>CSS</label>
+		<br>
+        <input type="button" value="OK" onclick="checkAnswer();">
+        <input type="reset">
+        <br>
+	</form>
+	<br>
+	
+	<form>
+		<label>What HTML tag do you put all your JavaScript in?</label>
+		<br>
+
+		<input type="radio" name="group">
+		<label>&lt;p&gt; tag</label>
+		<br>
+
+		<input type="radio" name="group" id="correctAnswer">
+		<label>&lt;script&gt; tag</label>
+		<br>
+
+		<input type="radio" name="group">
+		<label>&lt;body&gt; tag</label>
+		<br>
+
+		<input type="radio" name="group">
+		<label>&lt;head&gt;</label>
+		<br>
+		<input type="button" value="OK" onclick="checkRadio();">
+        <input type="reset">
+	</form>
+
+<script>
+	function checkAnswer() {
+		var htmlChecked = document.getElementById("html").checked;
+		var pythonChecked = document.getElementById("python").checked;
+		var javaChecked = document.getElementById("java").checked;
+		var cssChecked = document.getElementById("css").checked;
+
+		if (htmlChecked == true && cssChecked == true && javaChecked == false && pythonChecked == false){
+			alert("Your Correct!");
+		}
+		else  {
+			alert("Wrong!");
+		}
+	}
+
+	function checkRadio() {
+		 var correctAnswerSelected = document.getElementById("correctAnswer").checked;
+
+		 if (correctAnswerSelected == true) {
+            alert("Good job, you are correct!");
+        }
+
+        else {
+        	alert("Sorry, you are wrong!");
+        }
+	}
+
+	
+</script>
+
+</body>
+</html>

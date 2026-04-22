@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Assignment 4</title>
+    <style>
+      p {
+        background-color: sandybrown;
+        padding: 20px 50px;
+        border-style: solid;
+        border-width: thick;
+        border-color: white;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        width: 25%;
+      }
+
+      input {
+        padding: 5px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      h2 {
+        padding: 20px;
+        text-align: center;
+      }
+
+      button {
+        background-color: skyblue;
+        width: 70px;
+        height: 30px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      body {
+        background-color: skyblue;
+      }
+
+      h3 {
+        text-align: center;
+    </style>
+    <!--create and edit style.css-->
+  </head>
+  <body>
+    <h2>Cookie Clicker</h2>
+    <input type="image" src="https://media.senscritique.com/media/000009086782/source_big/Cookie_Clicker.png" alt="Cookie" style="width: 300px" onclick="cookieNumber();">
+    <p id="clickerDisplay">Cookie Number</p>
+    <p id="cpsDisplay">Clicks per Second</p>
+    <p id="timeDisplay">Time Elapsed</p>
+    <button onclick="location.reload();">Reset</button>
+    <hr>
+    <h2>HTML/CSS/JS Quiz</h2>
+    <p>Click <a href="quiz.html">here</a> to play the quiz. </p>
+    <script>
+      // global variables
+      var nClicks = 0;
+      var startTime = new Date();
+      var currentTime = new Date();
+      // basic version of Cookie Clicker code
+      function cookieNumber() {
+        if (nClicks == 0) {
+          nClicks += 1;
+          document.getElementById("clickerDisplay").innerHTML = "Cookie number:" + nClicks;
+          startTime = new Date();
+        } else {
+          nClicks += 1;
+          document.getElementById("clickerDisplay").innerHTML = "Cookie number:  " + nClicks;
+        }
+      }
+      setInterval(updateTime, 100);
+
+      function updateTime() {
+        if (nClicks > 0) {
+          var currentTime = new Date();
+          var timeElapsed = (currentTime - startTime) / 1000;
+          var cpsDisplay = nClicks / timeElapsed;
+          document.getElementById("cpsDisplay").innerHTML = "Clicks per Second:  " + cpsDisplay;
+          document.getElementById("timeDisplay").innerHTML = "Time elapsed:  " + timeElapsed;
+        }
+      }
+    </script>
+  </body>
+</html>

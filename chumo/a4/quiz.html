@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Quiz time</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>HTML quiz!!</h1>
+        <p>here, you get to do some questions!</p>
+        <div class="quiz">
+        
+            <form id="form1">
+                <label>Q1. Which tag is NOT neccessary in a html file?</label>
+                <br>
+                <label id="comment1"></label>
+                <br>
+                <input type="radio" name="group1">
+                <label>&lt;body&gt;</label>
+                <br>
+                <input type="radio" name="group1">
+                <label>&lt;html&gt;</label>
+                <br>
+                <input type="radio" name="group1" id="correct1">
+                <label>&lt;script&gt;</label>
+                <br>
+                <input type="radio" name="group1">
+                <label>&lt;!DOCTYPE html&gt;</label>
+                <br>
+                <input type="button" value="Check" onclick="correctDisplay(checkRadio(1), 1)"><input type="reset">  
+            </form>
+
+            <form id="form2">
+                <label>Q2. Which is a correct variable declaration in JavaScript?</label>
+                <br>
+                <label id="comment2"></label>
+                <br>
+                <input type="radio" name="group2">
+                <label>var hi = 32</label>
+                <br>
+                <input type="radio" name="group2">
+                <label>stuff = "umm";</label>
+                <br>
+                <input type="radio" name="group2">
+                <label>function make() {};</label>
+                <br>
+                <input type="radio" name="group2" id="correct2">
+                <label>var incorrect = true;</label>
+                <br>
+                <input type="button" value="Check" onclick="correctDisplay(checkRadio(2), 2)"><input type="reset">
+            </form>
+
+            <form id="form3">
+                <label>Q3. Select the correct answer(s):</label>
+                <br>
+                <label id="comment3"></label>
+                <br>
+                <label>&lt;!</label><select id="text3a">
+                    <option value="incorrect">DOCYPE</option>
+                    <option value="incorrect">doctype</option>
+                    <option value="correct">DOCTYPE</option>
+                    <option value="incorrect">DocType</option>
+                </select><label> html&gt;</label>
+                <br>
+                <label>&lt;html&gt;</label>
+                <br>
+                <label>&nbsp;&nbsp;&lt;</label><select id="text3b">
+                    <option value="correct">head</option>
+                    <option value="incorrect">script</option>
+                    <option value="incorrect">body</option>
+                    <option value="incorrect">meta</option>
+                </select><label>&gt;</label>
+                <br>
+                <label>&nbsp;&nbsp;&nbsp;&nbsp;&lt;meta </label><select id="text3c">
+                    <option value="incorrect">charset="none"</option>
+                    <option value="incorrect">format="UTF-16"</option>
+                    <option value="incorrect">encoding="UTF-8"</option>
+                    <option value="correct">charset="UTF-8"</option>
+                </select><label>&gt;</label>
+                <br>
+                <label>...</label>
+                <br>
+                <input type="button" value="Check" onclick="correctDisplay(checkText('3a', 'correct') && checkText('3b', 'correct') && checkText('3c', 'correct'), 3)"><input type="reset">
+            </form>
+
+            <form id="form4">
+                <label>Q4. Fill in the blanks.</label>
+                <br>
+                <label id="comment4"></label>
+                <br>
+                <label>&lt;</label><input type="text" id="text4a"><label> href="</label><input type="text" id="text4b"><label>www.google.com"&gt;link to google&lt;/a&gt;</label>
+                <br>
+                <input type="button" value="Check" onclick="correctDisplay(checkText('4a', 'a') && checkText('4b', 'https:/\/'), 4)"><input type="reset">
+            </form>
+
+            <form id="form5">
+                <label>Q5. Fill in the blanks.</label>
+                <br>
+                <label id="comment5"></label>
+                <br>
+                <label>body {</label>
+                <br>
+                <input type="text" id="text5a"><label>: </label><input type="text" id="text5b"><label>; /* set background color to 'red' */</label>
+                <br>
+                <label>}</label>
+                <br>
+                <input type="button" value="Check" onclick="correctDisplay(checkText('5a', 'background-color') && checkText('5b', 'red'), 5)"><input type="reset">
+            </form>
+
+        </div>
+        <p>Too boring? try <a href="cookie.html">this</a>!</p>
+        <p>click <a href="index.html">this</a> to go back to index.html</p>
+        <script src="formcheck.js"></script>
+    </body>
+</html>

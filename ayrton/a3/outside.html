@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Assignment 3</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<h1>HTML Guide</h1>
+
+	<h2> Common HTML Tags outside &lt;body&gt;</h2>
+
+	<table style="width: 80%">
+	<tr>
+		<th style="width: 30%">&lt;body&gt; Tags</th>
+		<th style="width: 40%">Definition</th>
+		<th style="width: 30%">Examples (if applicable)</th>
+	</tr>
+
+	<tr>
+		<td>&lt;html&gt;</td>
+		<td>The &lt;html&gt; tag is the root of your document and everything in the document (except for one exception) should be inside this tag</td>
+		<td>No Example</td>
+	</tr>
+
+	<tr>
+		<td>&lt;head&gt;</td>
+		<td>The &lt;head&gt; tag defines the head section of your document, in this section you should be putting stuff like the title of your document and the tag &lt;meta charset="UTF-8"&gt; which this table will explain later. Also if you are using Internal CSS all of it should be going in the &lt;head&gt; tag and if you are using External CSS then you put all of it in a "style.css" document in the same folder as your HTML document.</td>
+		<td>No Example</td>
+	</tr>
+
+	<tr>
+		<td>&lt;!DOCTYPE&gt;</td>
+		<td>This tag is used to tell the browser, that your document is on, and what kind of version/standard of HTML your document is using. This is the only tag that should be outside of your &lt;html&gt; tag</td>
+		<td>No Example</td>
+	</tr>
+
+	<tr>
+		<td>&lt;meta charset="UTF-8"&gt;</td>
+		<td>The &lt;meta charset="UTF-8"&gt; tag allows your document to use emojis and other characters that can't be found in traditional ASCII (American Standard Code for Information Interchange)</td>
+		<td>No Example</td>
+	</tr>
+
+	<tr>
+		<td>&lt;html <strong>lang="en"</strong>&gt;</td>
+		<td>The 'lang="en"' is attached to the opening &lt;html&gt; tag, it is used to define what language the document should be interpreted as, in the one I used "en" stands for English but there are multiple different types of languages you can use.</td>
+		<td>No Example</td>
+	</tr>
+
+	<tr>
+		<td>&lt;title&gt;</td>
+		<td>This tag is used to give your document a title, you can see this title on the tab of your document.</td>
+		<td><img alt="the title on the tab of the document" src="screenshot2a3.png"></td>
+	</tr>
+
+	<tr>
+		<td>&lt;style{background-color: white;}&gt;</td>
+		<td>The &lt;style&gt; tag is used to contain all your Internal CSS, Internal CSS can be used to further customize your page, for example in this tag it changes the background color of your file</td>
+		<td>
+			<p>
+				&lt;style&gt; <br>
+				body{ <br>
+					background-color: black; <br>
+				}
+				<br>
+				&lt;/style&gt;
+			</p>
+		</td>
+	</tr>
+
+	<tr>
+		<td>&lt;link rel="stylesheet" href="style.css"&gt;</td>
+		<td>This tag is used to link an External CSS page, aka your "style.css" page, to your document, this means you can put all your CSS on a separate page instead of fitting it all onto the document and this also means your CSS can affect multiple pages at once as long as they are in the same folder and are linked to the "style.css" document.</td>
+		<td>No Example</td>
+	</tr>
+
+	<tr>
+		<td>&lt;link rel="icon" type="image/x-icon" href="favicon link"&gt;</td>
+		<td>Using this tag you can put a favicon into your title, a favicon is a little image that displays next to your title when the document is opened in a browser. In the "href" section of the tag you shouldn't put exactly what is there because that is just an example, instead, put what you named the favicon (when you put it into your folder) in the "href" section of the tag</td>
+		<td><img alt="screenshot of a favicon" src="screenshot1a3.png"></td>
+	</tr>
+
+	<tr>
+		<td>&lt;style{color: white;}&gt;</td>
+		<td>Used to change the font color of all letters in the HTML file, this uses the &lt;style&gt; tag</td>
+		<td><p>
+				&lt;style&gt; <br>
+				body{ <br>
+					color: black; <br>
+				}
+				<br>
+				&lt;/style&gt;
+			</p></td>
+	</tr>
+    </table>
+
+<div class="menu">
+	<a class="button" href="index.html">Inside &lt;Body&gt; Tags</a>
+</div>
+</body>
+</html>
