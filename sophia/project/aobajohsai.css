@@ -1,0 +1,93 @@
+body {
+  font-family: Copperplate, fantasy;
+  margin: 0px 100px;
+  background-image: url("https://e0.pxfuel.com/wallpapers/787/1008/desktop-wallpaper-about-haikyuu-see-more-about-haikyuu-aoba-johsai.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: 100% auto;
+}
+
+div.topnav {
+  overflow: hidden;
+  background-color: #33D7C1;
+  position: relative;
+  color: black;
+  border-radius: 25px;
+  transition-duration:0.6s;
+  transition-timing-function: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  font-size: 25px;
+}
+
+div.topnav #moreLinks {
+  display: none;
+  /* to hide by default */
+  /* display: block to show by default */
+}
+
+div.topnav a {
+  color: black;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  display: block;
+  text-align: center;
+  font-size: 25px;
+}
+
+div.topnav a:hover {
+  color: black;
+  background-color: #38b4a8;
+}
+
+div.topnav a.icon {
+  background: #33D7C1;
+  display: block;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+div.topnav a.icon:hover{
+  color:black;
+  background-color: #38b4a8;
+}
+div.content {
+  padding: 25px;
+  color: white;
+  background:rgba(128, 0, 128, 0.5);
+}
+h1, h2{
+  text-shadow: 2px 2px black;
+  color: white;
+}
+p{
+  color:black;
+  background-color: white;
+  font-size: 18px;
+}
+
+.btn, button, button {
+  text-decoration: none;
+  padding: 0.5rem;
+  border: 1px solid #333333;
+  background-color: #33D7C1;
+  color: black;
+  font-size: 17px;
+  border-radius: 4px;
+}
+.btn:hover{
+  background-color: #df801b;
+  color: black;
+}
+.button:hover{
+  background-color: #38b4a8;
+  color: black;
+}
+ul{
+  text-align:left;
+  color: black;
+  font-size: 17px;
+  font-family: Monaco, monospace;
+  opacity: 100%;
+  background-color: white;
+}

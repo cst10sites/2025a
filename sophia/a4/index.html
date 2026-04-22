@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="refresh" content="10; url=../a4/cookie.html">
+	<title>Page Redirection</title>
+</head>
+<body>
+
+<p style="font-size: 25px;">I made modifications on both the <a href="../a4/cookie.html">Cookie Clicker</a> and the <a href="../a4/quiz.html">Quiz!</a></p>
+<p style="font-size: 25px;">Choose which one to play first! Or else it will automatically redirect you to the cookie game in ten seconds!
+
+	<script>
+		var gray = 255; // white = 255, black = 0;
+
+		function changeBackgroundColor() {
+			gray = gray - 25; // decrease gray by 25 each time function runs
+			document.body.style.background = "rgb(" + gray + "," + gray + "," + gray + ")";
+		}
+
+		window.setInterval(changeBackgroundColor, 1000)
+
+	</script>
+</body>
+</html>

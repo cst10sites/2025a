@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Pacific Rim National Park</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+      body {
+        margin: 25px 125px;
+        background-image: url("PacificRim.jpg");
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center;
+        background-size: 100% auto;
+      }
+
+      div.content {
+        background-color: white;
+        opacity: 0.8;
+        width: 1100px;
+        height: 1000px;
+        padding: 2px 25px 50px 25px;
+        border: 5px solid black;
+        margin: 25px 25px 10px 5px;
+        font-size: 32px;
+      }
+
+      div.text {
+        text-align: center;
+      }
+
+      h3 {
+        font-family: helvetica;
+        text-align: center;
+        text-decoration-line: overline underline;
+        text-decoration-style: solid;
+        text-decoration-thickness: 2px;
+      }
+
+      h6 {
+        font-family: helvetica;
+        text-decoration: underline;
+      }
+
+      p {
+        font-family: helvetica;
+        font-size: 13px;
+      }
+
+      div.iframe {
+        float: left;
+        background-color: white;
+        opacity: 0.9;
+        width: 500px;
+        height: 400px;
+        float: right;
+        margin: 5px 5px 5px 5px;
+        padding: 10px;
+        font-size: 12px;
+        text-align: center;
+        border-style: solid;
+        border-color: black;
+        border-width: 2px;
+      }
+
+      div.gallery {
+        border: 1px solid #ccc;
+      }
+
+      div.gallery:hover {
+        border: 1px solid #777;
+      }
+
+      div.gallery img {
+        width: 100%;
+        height: auto;
+      }
+
+      div.desc {
+        padding: 15px;
+        text-align: center;
+        font-size: 12px;
+        font-family: helvetica;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      .responsive {
+        padding: 0 6px;
+        float: left;
+        width: 24.99999%;
+      }
+
+      @media only screen and (max-width: 700px) {
+        .responsive {
+          width: 49.99999%;
+          margin: 6px 0;
+        }
+      }
+
+      @media only screen and (max-width: 500px) {
+        .responsive {
+          width: 100%;
+        }
+      }
+
+      .clearfix:after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topnav">
+      <a href="index.html">Home</a>
+      <div id="moreLinks">
+        <a href="banff.html">Banff National Park</a>
+        <a href="pacific.html">Pacific Rim National Park</a>
+        <a href="cape.html">Cape Breton Highlands National Park</a>
+        <a href="yoho.html">Yoho National Park</a>
+      </div>
+      <a class="icon" onclick="showHideMenu()">...</a>
+    </div>
+    <div class="content">
+      <h3> Pacific Rim National Park</h3>
+      <p style="font-size:15px; font-family:helvetica; text-align:center;">
+        <strong> Vancouver Island, British Columbia </strong>
+      <p>
+      <p style="float:left ;">
+        <strong>Pacific Rim National Park</strong> represents the coastal lowland forests of the Pacific Coast Mountain region. Known for its amazing wandering beaches, vivid culture, and temperate forests, Pacific Rim National Park Reserve resides on the traditional territories of the Nuu-Chah-Nulth First Nations.
+      </p>
+      <p> The park has 3 distinct regions: <strong>Long Beach, Broken Group Islands, and the West Coast Trail.</strong> Each offers unique natural beauty and endless wandering opportunities. Some popular places to explore include: beaches, hiking trails, towns, and historic sites. Pacific Rim is home to many beaches; <strong>Long Beach</strong>, the longest beach on the west coast, is a popular and beautiful beach to visit. Other beaches include <strong>Combers Beach,</strong>
+        <strong> Wickaninnish Beach</strong>, and <strong>South Beach.</strong> Hiking trails on Pacific Rim National Park take you through lush forests and along rocky shores. There are many short trail hikes, such as the <strong>Willow Brae Trail,</strong>
+        <strong>South Beach Trail,</strong> and <strong>Rainforest trails.</strong> Longer hikes and backpacking trails include the <strong>Canso Bomber Ruins trail,</strong> the <strong>Pacific Rim trail,</strong> and the most famous, the <strong> West Coast Trail.</strong>
+        <strong>The West Coast Trail</strong> is a challenging multi-day backpacking trip, spanning around 77 km of trail and adventure, and it is known around the world. For more information on trails to check out at Pacific Rim visit <a target="_blank" href=https://www.alltrails.com/parks/canada/british-columbia/pacific-rim-national-park-reserve> All Trails.</a>
+      </p>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="longbeach.jpg">
+            <img src="longbeach.jpg" alt="Long Beach Vancouver Island" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong>Long Beach Tofino </strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="UclueletForest.jpg">
+            <img src="UclueletForest.jpg" alt="Ucluelet Forest" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong> In the forest in the Ucluelet Region, Pacific Rim </strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="Westcoasttrail.jpg">
+            <img src="Westcoasttrail.jpg" alt="West Coast Trail" width="600" height="300">
+          </a>
+          <div class="desc">
+            <strong> West Coast Trail </strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="HumpbackWhale.jpg">
+            <img src="HumpbackWhale.jpg" alt="Humpback Whale in Pacific Rim" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong> Humpback Whale in Pacific Rim Park </strong>
+          </div>
+        </div>
+      </div>
+      <div class="clearfix"></div>
+      <div style="padding:6px;"></div>
+      <div class="iframe">
+        <p style="font-size:20px; font-family:helvetica; text-align: center;text-decoration: underline;">
+          <strong> Location</strong>
+        </p>
+        <p style="font-family:helvetica; font-size: 12px;"> Pacific Rim National Park is located on the west coast of <strong>Vancouver Island, British Columbia.</strong> It takes around 5 hours to travel to the park from Vancouver via highway 4 and a ferry ride from Vancouver to Nanaimo. </p>
+        <!--iframe width="300" height="250" style="margin: 9px;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2628.4740084640525!2d-125.1589339235394!3d48.79193127132322!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54893e1e3b973485%3A0x27f2ef95c7174ac1!2sPacific%20Rim%20National%20Park%20Reserve!5e0!3m2!1sen!2sca!4v1737138360547!5m2!1sen!2sca" allowfullscreen=loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe-->
+        <iframe width="300" height="250" style="margin: 9px;" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d10513.896090712866!2d-125.15635900000001!3d48.791931!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54893e1e3b973485%3A0x27f2ef95c7174ac1!2sPacific%20Rim%20National%20Park%20Reserve!5e0!3m2!1sen!2sca!4v1737652941940!5m2!1sen!2sca" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <p style="font-family:helvetica;margin: auto;"> Pacific Rim has other visitor attractions to check out. The <strong>Blowhole in half moon bay,</strong>
+        <strong>Grice bay,</strong> and the <strong>Tofino Plane Crash site</strong> are cool places to go to. Activities to try at Pacific Rim include hiking, biking, surfing, kayaking, paddling, wandering, backpacking, trail running, beach exploration and wildlife watching. <strong>Whale watching</strong> is also a neat experience with the best tours being from March to June, in the Ucluelet region.
+      </p>
+      <p> Pacific Rim is home to diverse wildlife, including <strong>marine wildlife</strong> that you can only see in coastal areas. Animals on the island include; black tail deer, Vancouver Island wolves, black bears, raccoons, cougars, minks, and deer mice. Marine animals that can be spotted include; river otters, seals, sea lions, stellars sealions, whales, gray whales, and orcas. There are also invertebrates, fish, starfish, and tide pools blooming with sea life. <br>
+      <p style="font-size:12px;"> For more helpful information regarding Pacific Rim Nation Park, check out the following links. <br>
+        <a target="_blank" href=https://parks.canada.ca/pn-np/bc/pacificrim /> Parks Canada.</a>, <a target="_blank" href=https://tourismtofino.com/about-tofino/pacific-rim-national-park-reserve /> Tourism Tofino </a>, <a target="_blank" href=https://www.hellobc.com/places-to-go/pacific-rim /> Super Natural BC </a>,
+      </p>
+      <a target="_blank" href="Starfish.jpg">
+        <img src="Starfish.jpg" alt="Starfish" style="width:188px;height:188px;border:solid;border-color: black;border-width: 1px;float:right;">
+      </a>
+      <p style="font-size:15px;margin: 100px;">
+        <strong>Starfish spotted on the West Coast Trail. </strong>
+      </p>
+    </div>
+    <script>
+      function showHideMenu() {
+        var links = document.getElementById("moreLinks");
+        if (links.style.display == "block") {
+          links.style.display = "none"; // hide
+        } else {
+          links.style.display = "block"; // show
+        }
+      }
+    </script>
+  </body>

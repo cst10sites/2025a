@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Portfolio Assignment</title>
+	<link rel="stylesheet" href="karasuno.css">
+</head>
+<body>
+
+
+      <!-- navbar -->
+      <div class="topnav">
+        <a href="index.html">Home</a>
+        <div id="moreLinks">
+          <a href="karasuno.html">Karasuno High School</a>
+          <a href="nekoma.html">Nekoma High School</a>
+          <a href="fukurodani.html">Fukurodani High School</a>
+          <a href="aobajohsai.html">Aoba Johsai High School</a>
+          <a href="trivia.html">Fun Trivia</a>
+        </div>
+        <a class="icon" onclick="showHideMenu()">...</a>
+      </div>
+<h1>Volleyball Club</h1>
+<h2>Volleyball Club Info <button class="button" type="button" onclick="showVCInfo()">Show/Hide</button></h2>
+<div id="myDIVVC" style="display: none">
+	<img src="https://m.media-amazon.com/images/I/31boYXzy+tS._AC_UF894,1000_QL80_.jpg" alt="Karasuno banner" width="750">
+	<p>The school's Boys' Volleyball Club was founded many years ago and has often been associated with crows due to the school's name. Its banner, in fact, reads "Fly" which alludes to crows. It was said that Coach Ikkei Ukai had a ferocious pack of crows during Karasuno's glory days.</p>
+	<p>As a former powerhouse of Miyagi, Karasuno has represented the prefecture at the Spring High National Tournament nine times. One of those occasions was under the guidance of Coach Ikkei Ukai and Tenma Udai, also known as the "Small Giant" ("Little/Tiny Giant" in the anime English dubbing), and was famous throughout Miyagi. However, after the initial success, Karasuno failed to pass its prefecture's preliminaries in future tournaments and therefore received the derogatory nicknames "The Fallen Champions" and "The Flightless/Wingless Crows". It wasn't until five years later did the team finally return to Nationals.</p>
+	<p>For a while, Karasuno did not have a coach due to Ikkei's hospitalization after a few months of coaching the previous year. Daichi Sawamura then took on both the captain and the coach's duties until Ikkei's grandson, Keishin Ukai, became the new coach. The managers of the team consist of Kiyoko Shimizu, a third-year and the original manager, and Hitoka Yachi, a first-year recruited by Kiyoko after the first tournament.</p>
+	<p>The main starting lineup is composed of Daichi Sawamura, Asahi Azumane, Ryūnosuke Tanaka, Yū Nishinoya, Shōyō Hinata, Tobio Kageyama, and Kei Tsukishima. Karasuno is currently famous for its quick attack performed by Kageyama and Hinata and its unique members: Kitagawa Daiichi Junior High's "King of the Court," Kageyama; Chidoriyama's champion libero, Nishinoya; and the 164cm-tall middle blocker, Hinata.</p>
+	<p>	Karasuno's main rivals within the Miyagi Prefecture are Aoba Johsai High, Date Tech High, and Shiratorizawa Academy. The club's "destined" rival is Nekoma High, which Karasuno has always lost to. Because their animal representatives (cat and crow) are usually found by the dumpster, their matches are called the "Battle at the Garbage Dump". In the English dub, it is referred to as 'The Trashcan Showdown'.</p>
+	<p>Karasuno's strongest attribute is its offensive power, with a heavy focus on attacks such as the quick strike, pipeline, and synchronized attacks using tempo. It also utilizes uncommon techniques like the Calculated One-Point Two-Setter, the jump float serve, and a libero toss to throw off opponents.</p>
+	<p>They won the 2012 Miyagi Qualifiers Tournament against Shiratorizawa and advanced to the Spring Nationals. When they got there, they managed to rank in the top 8 of all of Japan after losing to Kamomedai.</p>
+	<p>They earned two consecutive participations at the Tournament for the next two years. In 2014, they placed in the Top 16 after losing in the third round to Inarizaki. In 2015, they played on center court against Itachiyama in the semifinals, and lost, ranking third nationally.</p>
+</div>
+
+<h2>Practice Matches <button class="button" type="button" onclick="showPMInfo()">Show/Hide</button></h2>
+<div id="myDIVPM" style="display: none">
+	<ul>
+		<li>Karasuno High School vs Yugama High (Past)</li>
+		<li>Karasuno High School vs Ogi Nishi High School (Past)</li>
+		<li>Hinata, Kageyama, Tanaka vs Tsukishima, Yamaguchi, Sawamura</li>
+		<li>Karasuno High School vs Aoba Johsai High School</li>
+		<li>Karasuno High School vs Karasuno Neighborhood Association + others</li>
+		<li>Karasuno High School vs Nekoma High School (0:2 / 22-25, 23-25)</li>
+		<li>Karasuno High School vs Nekoma High School (0:2 / 22-25, 24-26)</li>
+		<li>Karasuno High School vs Nekoma High School (0:2 / 25-27, 30-32)</li>
+		<li>Karasuno High School vs Ogi Nishi High School</li>
+		<li>Karasuno High School vs Nekoma High School</li>
+		<li>Karasuno High School vs Date Tech High School</li>
+	</ul>
+</div>
+
+<h2>Summer Training Camps <button class="button" type="button" onclick="showSTCInfo()">Show/Hide</button></h2>
+<div id="myDIVSTC" style="display: none">
+	<ul>
+		<li>Karasuno High School vs Fukurōdani Academy (16-25)</li>
+		<li>Karasuno High School vs Nekoma High School (17-25)</li>
+		<li>Karasuno High School vs Nekoma High School (19-25)</li>
+		<li>Karasuno High School vs Ubugawa High School (20-25)</li>
+		<li>Karasuno High School vs Shinzen High School (25-21)</li>
+		<li>Karasuno High School vs Nekoma High School (18-25)</li>
+		<li>Karasuno High School vs Fukurōdani Academy (??-??)</li>
+		<li>Karasuno High School vs Fukurōdani Academy (12-25)</li>
+		<li>Karasuno High School vs Nekoma High School (15-25)</li>
+		<li>Karasuno High School vs Fukurōdani Academy (14-25)</li>
+		<li>Karasuno High School vs Ubugawa High School (16-25)</li>
+		<li>Karasuno High School vs Nekoma High School (16-25)</li>
+		<li>Karasuno High School vs Ubugawa High School (22-25)</li>
+		<li>Karasuno High School vs Shinzen High School (23-25)</li>
+		<li>Karasuno High School vs Ubugawa High School (23-25)</li>
+		<li>Karasuno High School vs Fukurōdani Academy (23-25)</li>
+	</ul>
+</div>
+
+<h1>Character Introduction</h1>
+<h2>Tenma Udai <button class="button" type="button" onclick="showUdaiInfo()">Show/Hide</button></h2>
+<div id="myDIVUD" style="display: none">
+	<img src="https://static.wikia.nocookie.net/haikyuu/images/6/63/Little_giant.png/revision/latest/scale-to-width/360?cb=20200413180037" alt="Udai Pic" width="300">
+	<p>
+		Udai is an alumnus of Karasuno High and its former ace whose reputation was well known by many from Karasuno and individuals from other locations and prefectures during his time on the team and for several years after.
+	</p>
+	<p>
+		According to Keishin Ukai, Karasuno was at its peak when Udai played for the team. Initially, Udai used to frequently get blocked, but halfway through his second-year, his abilities started developing and he created his own playing style when he started hitting the ball in between blockers' arms and using deflections.[3] This eventually helped lead Karasuno to nationals where he unknowingly became the inspiration to Shōyō Hinata.
+	</p>
+	<p>
+		Tenma Udai (Japanese: 宇内うだい 天満てんま Udai Tenma), also known as the Small Giant, Little Giant or Tiny Giant (Japanese: 小ちいさな巨人きょじん Chīsana Kyojin), was the ace of Karasuno High Boys' Volleyball Club.
+	</p>
+	<p>
+		Saeko Tanaka described him as a mischievous person and one of the "bad kids" whom she would've gotten along with.[1] However, in the anime, she also claimed that he didn't stand out.[2] When on the volleyball court, he radiated an intense aura of confidence and pride in being his team's ace whom his teammates could rely on in games.
+	</p>
+	<p>
+		In the current day, he seems to be more relaxed and easy-going; possibly as a result of having retired from volleyball after high school. He doesn't show a strong attachment to his past title of the "Little Giant", freely admitting that he wasn't as strong as he used to believe and that players such as Kōrai Hoshiumi are better than he ever was. While watching the game between Kamomedai and Karasuno, he mostly exhibits a light-hearted enjoyment of both sides' abilities without appearing too concerned about the outcome of the match.
+	</p>
+</div>
+	<h2>Hinata Shoyo <button class="button" type="button" onclick="showHinataInfo()">Show/Hide</button></h2>
+<div id="myDIVHI" style="display: none">
+	<img src="https://static.wikia.nocookie.net/petstarplanet-ultimate-fanon/images/9/9a/Hinata.jpg/revision/latest?cb=20200810102734" alt="Hinata Pic" width="300">
+	<p>
+		Hinata has a cheerful and energetic personality. He is easily excited and can be quite loud, a trait second only to Nishinoya and Tanaka. For the most part, Hinata is very simpleminded which sometimes causes him to make rash decisions. However, he is also shown to be quite observant. He is capable of reading social cues and can be incredibly empathetic toward others' struggles. As such, he often says just what others need to hear to push themselves in the right direction. He is also noted to be a natural schmoozer, a quality that his teammates occasionally use to win someone over such as when Nishinoya agreed to help with Hinata's receives after being flattered by the first-year. His friendly and straightforward personality allows him to befriend even the quietest of people effortlessly, such as Kenma from Nekoma High and Aone from Date Tech High.
+	</p>
+	<p>
+		However, despite his generally bubbly exterior, Hinata is also shown to have a serious attitude, particularly when it comes to volleyball. His intense love for the sport is demonstrated through his impressive display of tenacity stemming from his constant desire to improve his abilities. As stated by Sugawara, Hinata plays with great fortitude in the face of adversity and thus doesn't give up easily during a match. Hinata can also exhibit a very intimidating expression when people underestimate him or speak poorly of his team. Still, Hinata gets scared easily, especially by larger and stronger opponents. This prompts him to develop the habit of hiding behind his nearest teammate. However, he recovers quickly before confidently challenging their opponents.
+	</p>
+	<p>
+		In the beginning, Hinata is easily agitated before a match due to his lack of experience. He becomes so nervous that he would have an upset stomach or need to go to the toilet constantly. He also becomes clumsy as he would mess up his spikes or receives. Before Karasuno's first practice match against Aoba Johsai High, Hinata is so affected that he mistook Daichi and Kiyoko's attempt to comfort him as more pressure and short-circuited. He only recovers after royally messing up and driving a serve into the back of Kageyama's head. Over time, Hinata becomes more apt at handling the pressure. Although still faint-hearted, Hinata has a considerably less severe reaction and can perform well during matches regardless.
+	</p>
+	<p>
+		Hinata, like Kageyama, does poorly in school since he, too, is preoccupied with volleyball. He once told Sugawara that ever since he'd entered high school, he had never scored in the double digits on any of his tests. However, when given the necessary motivation and guidance, he devotes himself to his schoolwork in order to bring his grades up. Such a time this is seen is when he was at risk of not being able to attend the Tokyo training camp due to low grades and is shown to have improved his scores thanks to serious study time and help from Yachi and his team.
+	</p>
+</div>
+<h2>Tobio Kageyama <button class="button" type="button" onclick="showKageyamaInf()">Show/Hide</button></h2>
+<div id="myDIVKI" style="display: none">
+	<img src="https://i.pinimg.com/736x/40/56/d4/4056d4528471c79cdac578597d813a71.jpg" alt="Kageyama Pic" width="300">
+	<p>
+		Tobio Kageyama (Japanese: 影山かげやま 飛雄とびお Kageyama Tobio) is the deuteragonist of the Haikyū!! series. For the majority of the series, he is a first year student at Karasuno High School and plays as the starting setter for the boys' volleyball club.
+	</p>
+	<p>
+		He was chosen to train at the All-Japan youth training camp during his first year of high school and joined the V. League as soon as he graduated. He became a part of Japan's national volleyball team at the age of 19, participating in the Rio Olympics in 2016. In November 2018, he was playing as a setter for the Japanese V-League Division 1 team Schweiden Adlers. Currently, he is a member of Ali Roma, an Italian professional team in Italy's Serie A.
+	</p>
+	<p>
+		Perpetually sullen, arrogant, and undeniably short-tempered, Kageyama originally came off as a typical overbearing perfectionist, caring only about winning and completely disregarding the opinions and well-being of his teammates. His habit of complaining about their performance and barking orders at them eventually led the other players in Kitagawa Daiichi to nickname him the "King of the Court," a constant reminder of the oppressive, egocentric attitude he demonstrated during his volleyball career in junior high.
+	</p>
+	<p>
+		Unbeknownst to the majority of his schoolmates and acquaintances, however, he is much more sensitive and childish than he appears to be; he simply does not know how to control his frustration, and hence expresses his thoughts and emotions in an inappropriate way. After everyone in Kitagawa Daiichi became fed up with him and abandoned his side, Kageyama was filled with genuine regret and developed an intense fear of being despised and mistrusted but refused to openly discuss his problem until Tsukishima confronted him about it.
+	</p>
+	<p>
+		Despite his inability to properly socialize, he sincerely wishes to do his best and is extremely passionate and dedicated when it comes to volleyball, to the point where he gets overly excited about nearly every successful move he pulls off with Hinata.
+	</p>
+	<p>
+		Since joining Karasuno, he has grown to be more respectful of his upperclassmen, as well as more accepting of people whose abilities and/or views differ from his own, and has come to once again understand the importance of teamwork and mutual trust in the sport he treasures so much. Additionally, this has also helped him regain his confidence as a setter. He has also come to realize that he doesn't call the shots on the court and has learned to give up control to Hinata and other spikers.
+	</p>
+	<p>
+		During high school, he still gets extremely angry when he is called by his nickname, "King of the Court", but by the Final Arc, he has changed greatly on how he views the nickname.
+	</p>
+
+</div>
+<h2>Kei Tsukishima <button class="button" type="button" onclick="showTsukiInfo()">Show/Hide</button></h2>
+<div id="myDIVTI" style="display: none">
+	<img src="https://i1.sndcdn.com/artworks-Woua47q3kLzgi4ZF-TWMElQ-t500x500.jpg" alt="Tsukishima Pic" width="300">
+<p>
+	Kei Tsukishima (Japanese: 月島つきしま 蛍けい Tsukishima Kei) is a first-year at Karasuno High. He plays as one of the starting middle blockers on the boys' volleyball team.He is currently a college student as well as a middle blocker for the Sendai Frogs, a Division 2 team in the V League, and will start work at the Sendai City Museum after graduating college.He is the younger brother of Akiteru Tsukishima.
+</p>
+<p>
+	Tsukishima is very blunt and will sometimes rile his teammates up due to his antagonistic nature (most notably being Hinata, Kageyama, Nishinoya, and Tanaka) and sometimes other teams because of his casual smug attitude, taking pride in and relishing when his opponents see him as a nuisance as seen with Tendō and Shirabu.
+</p>
+<p>
+	Whenever someone does or says something stupid or silly, he is usually seen snickering in the background. However, he does seem to be intimidated by his seniors, being nowhere in sight when Daichi reprimands Tanaka for antagonizing Aoba Johsai even though he did so as well or backing down whenever Ennoshita calls him out.
+</p>
+<p>
+	Despite coming across as arrogant, Tsukishima has low self-esteem and thinks of himself as inferior. This is first noted to be a surprise by Kuroo, who accidentally riles him up by suggesting he'll lose to Hinata, to which he says that he's already below him. After the Shiratorizawa match, despite being the MVP, he's seen calling himself lame for only being able to block Ushijima's spikes once, only adding to how little he believes in himself and his achievements.
+</p>
+<p>
+	Although Tsukishima maintains a persona of someone who shows little interest in anything and wouldn't do something he didn't like or enjoy, he does truly enjoy volleyball. He initially refrained from putting too much effort into volleyball and being too passionate about it out of fear of suffering from the same fate as his brother. However, after his confrontation with Yamaguchi and hearing Bokuto's inspirational words in the Tokyo training camp, he started to take the sport more seriously and finally found his passion and motivation for volleyball when he blocked Ushijima.
+</p>
+<p>
+	Tsukishima keeps his cool, for the most part, but he can be seen getting visibly annoyed when people underestimate him or tell him what he can or cannot do, and uses it as motivation to prove them wrong. He also says things like "It's not a competition" with Hinata but then immediately proceeds to do something to make him jealous, such as the time difference attack during the Shiratorizawa match.
+</p>
+</div>
+ 
+
+<h2>Koshi Sugawara <button class="button" type="button" onclick="showSugaInfo()">Show/Hide</button></h2>
+<div id="myDIVSI" style="display: none">
+	<img src="https://img.wattpad.com/cbee22d2f795c24bee19486056ac1895dec99114/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f776174747061642d6d656469612d736572766963652f53746f7279496d6167652f50526d7071444e4e316959566f513d3d2d313231323533343938302e313665343362363461376232626231633339383433333530373935382e6a7067?s=fit&w=720&h=720" alt="Sugawara Pic" width="300">
+<p>
+	Kōshi Sugawara (Japanese: 菅原すがわら 孝支こうし Sugawara Kōshi) was a third-year student at Karasuno High. He was the vice captain, a substitute setter, and pinch server for the Boys' Volleyball Team.
+</p>
+<p>
+	Being the vice captain, he has a soothing and gentle personality for his teammates and acts as a pillar of support for them. Even though he isn't Karasuno's regular setter anymore, he does not dream of giving up on playing. As such, he encourages himself and all of his teammates to never give up, no matter how rough the situation might be.
+</p>
+<p>
+	Sugawara's dedication to volleyball is clear when he decides to continue club activities even when most third-years choose to retire in order to focus on their futures. In a meeting, his teacher asked Sugawara why he's so determined to continue playing even though he's not a starting member, and Sugawara answered that he doesn't want to have regrets in the future.
+</p>
+<p>
+	He is also quite perceptive as he noticed how Tanaka asked for the key to the gym just before the first years' 3-on-3 match even though he always comes in late. He is also intelligent as he can come up with helpful tactics during games that his team members can use. An example of this is when he came up with the idea of saying "bring it" and "send it to me" for Kageyama and Hinata's combo. Sugawara also came up with the hand signals overnight while his teammates were all sleeping.
+</p>
+<p>
+	Despite his nurturing behavior, he is sometimes mischievous, as seen from how he supports Hinata when he crashed the First Year Training Camp uninvited. He also tends to get violent when he teases his teammates, often smacking them around when he's excited to join the game; although this does have the effect of cheering up the team as well.
+</p>
+<p>
+	He is also rather proud, although it is very rarely shown. Notable examples are when he said: "Kageyama, from here on out if you start getting bombarded by interviews, you're gonna say 'I learned everything from a magnificent senpai called Sugawara', got it?", and when he bragged about how he came up with the name of Kageyama and Hinata's new technique 'Back Minus'. During the game with Shiratorizawa, he was so irritated by the loss of their team that he started rambling and pouting, which is very unlike his usual mature demeanor.
+</p>
+</div>
+<h2>Daichi Sawamura <button class="button" type="button" onclick="showDaichiInfo()">Show/Hide</button></h2>
+<div id="myDIVDI" style="display: none">
+	<img src="https://i.pinimg.com/originals/6f/3c/bb/6f3cbb49bf0e52a15dc8ae0343a4afc8.jpg" alt="Daichi Pic" width="300">
+<p>
+	Daichi Sawamura (Japanese: 澤村さわむら 大地だいち Sawamura Daichi) was a third-year student at Karasuno High. He was the captain and a starting wing spiker for the Boys' Volleyball Team. During the period when the original coach, Ikkei Ukai, was hospitalized, he was one of the captains who had to act as the team's coach.
+</p>
+<p>
+	Daichi is a very caring and responsible captain who always puts his team first. He is also very patient and understanding, but becomes terrifying when angry, though he only shows this side when necessary. He becomes very strict when his teammates are out of line, as shown when he locked out Kageyama and Hinata from the gym when they argued and refused to listen. Nevertheless, his actions have always been for the best interest of the team. Due to his devotion to his team and his command, he is both well-respected and feared by his team.
+</p>
+<p>
+	Outside of his traits as a captain and team player, Daichi is incredibly mature and independent. During his first year at Karasuno, Daichi naturally emerged as a leader among him, Asahi, and Sugawara. He would suggest ways for improvement as well as recruiting Kiyoko as a manager even though the Karasuno team was left in disarray without a coach or a strong leader figure. He has been noted to not give off the impression of a high school student because of his mature personality. Despite that, Daichi occasionally has moments where he displays childish behavior, such as when he got in trouble for accidentally setting off the emergency bell while struggling with the captain of the boys' basketball team during the lunchtime rush.
+</p>
+</div>
+<h2>Yu Nishinoya <button class="button" type="button" onclick="showNishinoyaInfo()">Show/Hide</button></h2>
+<div id="myDIVNI" style="display: none">
+	<img src="https://i.pinimg.com/736x/f5/f4/e3/f5f4e39381eada1e3d29bb1b954211d8.jpg" alt="Nishinoya Pic" width="300">
+<p>
+	Yū Nishinoya (Japanese: 西谷にしのや 夕ゆう Nishinoya Yū) was a second-year student at Karasuno High. He was the libero for the boys' volleyball team and was referred to as "Karasuno's Guardian Deity" by his teammates, for his remarkable skills.
+</p>
+<p>
+	Nishinoya is a very energetic and temperamental person. His boisterous nature and crazy shenanigans can attract unwanted attention quite easily, which often goes badly for him. Although he hardly ever worries about the consequences of his actions (and may even revert to violence to vent out his anger on certain occasions), he is surprisingly considerate of his friends' feelings and insecurities.
+</p>
+<p>
+	He has a quirky habit of spontaneously coming up with ridiculous names for the moves he executes while practicing receives. He is also unexpectedly shy when it comes to talking to girls he hasn't met before.
+</p>
+<p>
+	Like Tanaka, Nishinoya has a large interest in the team manager, Kiyoko. Together, they try to approach her but are usually ignored. They cause a bit of a ruckus when this happens and are usually scolded by somebody, most often Daichi. When the series officially introduces Nishinoya, he energetically approaches Kiyoko, which results in an off-screen slap. Nishinoya returns with a red cheek and a smile.[3] Tanaka and Nishinoya both like being called "Senpai" (or Upperclassmen in the English version) and dislike boys who have most of the attention from female admirers, like Oikawa.
+</p>
+<p>
+	Nishinoya can be extremely impatient, excitable and impulsive. As Tanaka puts it, "he simply gets too fired up for his good.". He doesn't bother to filter his words and is therefore prone to blurting out whatever he's thinking in a loud and tactless manner. In-game, however, his attitude changes drastically as he becomes incredibly focused and serious, remaining calm and doing everything in his power to provide the support his team needs until the very end. For this reason, everyone in the volleyball club respects him greatly. He is shown to be incredibly hard-working, once even continuously practicing more than 200 spike-block receives to the point that his legs stopped moving.
+</p>
+<p>
+	Although he displays an incredible feat of confidence and fearlessness countless times, Nishinoya admits that he was a "huge scaredy-cat" when he was a kid.[4] He had many fears, which resulted in his grandfather training him so he could overcome those fears, teaching him that behind every fear is a wasted experience, and telling him to never be afraid to ask for help whenever the fear doesn't fade. This reflected Nishinoya's tenacity and courageous façade during matches and served as an important matter in his character development sometime in the Nationals because he straightforwardly tells the team about his childhood without a doubt even though he is being pushed into a corner.
+</p>
+</div>
+<h2>Asahi Azumane <button class="button" type="button" onclick="showAsahiInfo()">Show/Hide</button></h2>
+<div id="myDIVAI" style="display: none">
+	<img src="https://static.wikia.nocookie.net/petstarplanet-ultimate-fanon/images/c/c4/Asahi_Azumane.jpg/revision/latest?cb=20201123205948" alt="Asahi Pic" width="300">
+	<p>
+		Asahi Azumane (Japanese: 東峰あずまね 旭あさひ Azumane Asahi) was a third-year student at Karasuno High. He was a wing spiker and ace for the boys' volleyball club.
+	</p>
+	<p>
+		In contrast to his appearance, Asahi is rather quiet and gentle and has difficulties accepting that he is Karasuno's ace, as he initially doesn't see himself as the ace. Asahi is said to have a "Glass Heart", taking everything that is said about him to heart, and becoming depressed because of it at times. He shows to be weak-willed at the beginning when he leaves the team before the first-years joined the team as he felt that he let down his entire team when they lost against Date Tech even though the team thought otherwise.
+	</p>
+	<p>
+		After coming back to Karasuno, he realizes that his will and desire to play volleyball is much stronger than he thought, and with the help of his teammates, he acknowledges his position as Karasuno's ace, even though he is still mocked sometimes by Daichi for not having any "ace-like presence", and gains self-confidence. While he still feels insecure about a lot of things and seems to be quite a scaredy-cat, he clearly states that he has no intention of letting anyone take his ace position away from him in later chapters, showing his development from the beginning.
+	</p>
+</div>
+<h2>Ryūnosuke Tanaka <button class="button" type="button" onclick="showTanakaInfo()">Show/Hide</button></h2>
+<div id="myDIVTanakaI" style="display: none">
+	<img src="https://i1.sndcdn.com/artworks-24b18LNOyDwsdiYt-CzCH5Q-t500x500.jpg" alt="Tanaka Pic" width="300">
+	<p>
+		Ryūnosuke Tanaka (Japanese: 田中たなか 龍之介りゅうのすけ Tanaka Ryūnosuke) for the majority of the series is a second-year student at Karasuno High. He is part of the Boys' Volleyball Club and plays as a starting wing spiker. Tanaka was known as the team's up-and-coming ace.
+	</p>
+	<p>
+		Loud, hotheaded, and easily angered, he is no stranger to picking fights. He is also somewhat of a slacker, as shown by his less-than-stellar work ethic in school and his usual lateness to practices. Despite all this, he is shown to be caring and supportive of his teammates, and even protective of his underclassmen. Tanaka doesn't take kindly to people who belittle others, as shown when he grows upset at Kei Tsukishima for trash-talking others during their first 3-on-3 match. In addition, he gets very excited and is easily won over when an underclassman calls him "senpai."
+	</p>
+	<p>
+		Once he gets fired up, he is usually unstoppable on the court and uncontrollably loud, as demonstrated by his over-the-top cheering after he scores or pulls off an incredible move. He also has the tendency to take off his shirt and spin it over his head when he scores a point in practice.
+	</p>
+	<p>
+		Tanaka is also someone with strong mental fortitude, not letting himself be brought down by things like being targeted or getting blocked during games. He seems to know that he can be an easy target for some people and has a lot to improve on, but instead of letting those things bother him, he gets fired up and keeps trying no matter what. However, even for Tanaka, things can be too much, and every six months or so, he starts to think he is nothing but mediocre, but he tells himself that thinking like that is just a waste of time.
+	</p>
+	<p>
+		Tanaka has a large interest in girls, as shown in the numerous posters of female idols that are posted up in his room. One girl in particular who he has a large interest in is Kiyoko Shimizu. He often approaches her and tries to talk to her, though his advances are usually ignored, which he claims turns him on. Tanaka usually looks out for her, alongside Nishinoya, especially during the Tokyo training camp and official matches when other teams take an interest in her.
+	</p>
+</div>
+<h2>Tadashi Yamaguchi <button class="button" type="button" onclick="showYamaInfo()">Show/Hide</button></h2>
+<div id="myDIVYamaI" style="display: none">
+	<img src="https://i.pinimg.com/736x/dc/d0/63/dcd063bcc2af215ab7546d161ea3a826.jpg" alt="Yamaguchi Pic" width="300">
+	<p>
+		Tadashi Yamaguchi (Japanese: 山口やまぐち 忠ただし Yamaguchi Tadashi) was a first-year student at Karasuno High. He was a middle blocker and pinch server for the Boys' Volleyball Team. During his third-year, he became the team captain.
+	</p>
+	<p>
+		Yamaguchi is a pretty shy person who relies on others early on, most likely stemmed from being bullied because of his appearance. Despite this, Yamaguchi is generally a nice person but does tend to join Tsukishima in teasing others, mainly Kageyama and Hinata. He does show that he is a loyal friend and a supportive teammate. Yamaguchi can at times be seen defending Tsukishima from things he believes were insults toward his friend.
+	</p>
+	<p>
+		Originally, Yamaguchi constantly doubted his abilities and had difficulty handling his nerves. It was through hard work and seeking mentorship through Shimada that he was able to better his skills and become more confident. By the time Karasuno had their rematch against Aoba Johsai in the semifinals, Yamaguchi has made exceptional progress in both his gameplay and emotions.
+	</p>
+</div>
+<h2>Chikara Ennoshita <button class="button" type="button" onclick="showChikaInfo()">Show/Hide</button></h2>
+<div id="myDIVChikaI" style="display: none">
+	<img src="https://s4.anilist.co/file/anilistcdn/character/large/n67331-skTD3AJ7jrWr.png" alt="Chikara Pic" width="300">
+	<p>
+		Chikara Ennoshita (Japanese: 縁下えんのした 力ちから Ennoshita Chikara) was a second year student at Karasuno High. He played as a substitute wing spiker for the Boys' Volleyball Team. In his third year, he became the team captain.
+	</p>
+	<p>
+		He's usually quiet, reserved and can sometimes be seen with a gentle smile on his face, but he can also behave boldly towards the other second-years. Ennoshita is the only second-year who's able to control Tanaka and Nishinoya. He has the ability to understand and relate to different people and has been noted to be a stabilizing presence for the underclassmen; this trait makes him a good candidate to be a captain. Despite this, Ennoshita lacks confidence in himself, mostly because of his lack of experience in matches, and initially had trouble while subbing in for Daichi in the match against Wakutani Minami. Ennoshita's also smart and has never received a failing mark before.
+	</p>
+</div>
+<h2>Kazuhito Narita <button class="button" type="button" onclick="showKazuInfo()">Show/Hide</button></h2>
+<div id="myDIVKazuI" style="display: none">
+	<img src="https://anibase.net/files/9ea792f901239cc106a614a4dcb742b4/360" alt="Narita Pic" width="300">
+	<p>
+		Kazuhito Narita (Japanese: 成田なりた 一仁かずひと Narita Kazuhito) is a second-year student at Karasuno High. He plays on the Boys' Volleyball Club as a middle blocker.
+	</p>
+	<p>
+		Narita appears to be a calm, friendly person who doesn't get riled up too easily. He also appears to enjoy occasionally teasing Tanaka or his other teammates.
+	</p>
+</div>
+<h2>Hisashi Kinoshita <button class="button" type="button" onclick="showHisashiInfo()">Show/Hide</button></h2>
+<div id="myDIVHisashiI" style="display: none">
+	<img src="https://i.pinimg.com/736x/79/79/94/797994c25af6e9e372b14618b66fcdd0.jpg" alt="Hisashi Pic" width="300">
+	<p>
+		Hisashi Kinoshita (Japanese: 木下きのした 久志ひさし Kinoshita Hisashi) was a second-year student at Karasuno High. He was one of the substitute wing spikers and pinch servers for the Boys' Volleyball Team.
+	</p>
+	<p>
+		Kinoshita is a kind although somewhat shy individual. He gets along relatively well with his team and is not afraid to occasionally poke fun at them; such as mocking Tanaka for stripping off his shirt during the first-years match.
+	</p>
+	<p>
+		When playing volleyball, he's very anxious when it comes to his own abilities and constantly worries about whether he's good or not even though he has been noted to have an "uncanny knack of putting points on the board" by Ukai. Even though he isn't a regular, he is very supportive of his team and can seen wholeheartedly cheering for them during matches. Kinoshita is shown to be hard working in wanting to perfect his jump float serve to the point that Yamaguchi felt nervous about being replaced as the regular pinch server.
+	</p>
+</div>
+<h1>Coach and Manager</h1>
+  <h2>Keishin Ukai <button class="button" type="button" onclick="showKCInfo()">Show/Hide</button></h2>
+  <div id="myDIVKC" style="display: none">
+  <img src="https://i.pinimg.com/736x/8b/27/96/8b2796de5b4d9d2d2aee6e20065fb001.jpg" alt="Ukai Pic" width="300">
+    <p>Current coach of Karasuno High Boys' Volleyball Club.</p>
+  </div>
+  <h2>Ikkei Ukai <button class="button" type="button" onclick="showIUnfo()">Show/Hide</button></h2>
+  <div id="myDIVIU" style="display: none">
+  <img src="https://anibase.net/files/20d8167a6b52b067e134871492653839" alt="Ikkei Pic" width="300">
+    <p>Former coach of Karasuno High Boys' Volleyball Club.</p>
+  </div>
+  	<h2>Kiyoko Shimizu <button class="button" type="button" onclick="showKSnfo()">Show/Hide</button></h2>
+  	<div id="myDIVKS" style="display: none">
+  		<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3SCj-CXd0U_ohGY_f_s0SG3w6xkdXhxkwhg&s" alt="Kiyoko Pic" width="300">
+  			<p>Kiyoko Shimizu (Japanese: 清水しみず 潔子きよこ Shimizu Kiyoko) was a third-year student at Karasuno High, as well as one of the managers for the Karasuno boy's volleyball team for majority of the series.</p>
+  			<p>Quiet and reserved at first glance, Kiyoko is generally known for her strict and straightforward disposition due to the simple fact that she's serious and passionate about her position as the volleyball club's team manager.</p>
+  			<p>Although she appears aloof for the most part, she is shown to care a lot about the team members in the volleyball club. Even going as far as to fix and wash up Karasuno's banner in order to boost up the team's morale. Surprisingly enough, she's shown to be extremely shy, especially when it comes to giving a speech of encouragement, such as when she wished the volleyball team to do their best.</p>
+  			<p>After Kiyoko recruits Hitoka Yachi as manager and that she later joins the volleyball team, she begins to open herself up a lot more and is seen smiling and talking more often, even cracking jokes to let Yachi ease up whenever the latter feels anxious.</p>
+  			<p>It can also be noted that Kiyoko is surprisingly strong and capable, as she was quick enough to knock a ball flying towards Yachi without flinching, which more than likely may be due to her past as a track athlete.</p>
+  			<p>Post-timeskip, Kiyoko is seen smiling often but still possessing her observation skills when watching the Adlers vs Jackals match. She is seen happily approaching the former Karasuno team players and talking with those around her.</p>
+  			</div>
+  	<h2>Hitoka Yachi <button class="button" type="button" onclick="showHYnfo()">Show/Hide</button></h2>
+  	<div id="myDIVHY" style="display: none">
+  		<img src="https://pm1.aminoapps.com/6535/10a2b21e30644166ab2e95c3981e80391486eb4a_00.jpg" alt="Yachi Pic" width="300">
+			  	<p>Hitoka Yachi (Japanese: 谷や地ち 仁ひと花か Yachi Hitoka) was a first-year student at Karasuno High. She joined the boys' volleyball club partway through the year as the second manager.</p>
+			  	<p>Yachi is polite and genuinely sweet to others, however she is prone to having an overactive imagination, causing her to be intimidated by others a lot, and then having to apologize for her wild assumptions. She had to apologize to Hinata for thinking he was a manager because he was short, then to Coach Ukai when she thought he was a fanboy of Kiyoko that may be trying to kill her. She is also very timid and flustered easily which is shown when she blushes and covers her eyes when the volleyball team changes into their uniforms in front of her. As time passes, she becomes better at overcoming her overactive nerves it by voicing the fact that she is nervous, a piece of advice she passed down to Yamaguchi when he became nervous about facing Seijoh again.</p>
+			  	<p>In the beginning, Yachi underestimates her own importance and deems herself incapable even though she has a lot of good qualities, of which other people can readily see. She is quite clumsy and gets nervous easily but always takes care of others and tries to cheer them up if they are in a bad mood.</p>
+			  	<p>She is seen as a very curious and tidy character who jots everything down immediately and has clean, organized notes–also because of her mother being a graphic designer. Due to this, she involuntarily becomes Hinata and Kageyama's tutor when they failed their exams.</p>
+			</div>
+<script>
+      function showHideMenu() {
+        var links = document.getElementById("moreLinks");
+        if (links.style.display == "block") {
+          links.style.display = "none"; // hide
+        } else {
+          links.style.display = "block"; // show
+        }
+      }
+
+      function showHinata() {
+  		var x = document.getElementById("myDIVH");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showHinataInfo() {
+  		var x = document.getElementById("myDIVHI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+
+ 	function showKageyamaInf() {
+  		var x = document.getElementById("myDIVKI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showTsukiInfo() {
+  		var x = document.getElementById("myDIVTI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showSugaInfo() {
+  		var x = document.getElementById("myDIVSI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showDaichiInfo() {
+  		var x = document.getElementById("myDIVDI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showNishinoyaInfo() {
+  		var x = document.getElementById("myDIVNI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showAsahiInfo() {
+  		var x = document.getElementById("myDIVAI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showTanakaInfo() {
+  		var x = document.getElementById("myDIVTanakaI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showYamaInfo() {
+  		var x = document.getElementById("myDIVYamaI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showChikaInfo() {
+  		var x = document.getElementById("myDIVChikaI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showKazuInfo() {
+  		var x = document.getElementById("myDIVKazuI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showHisashiInfo() {
+  		var x = document.getElementById("myDIVHisashiI");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ function showUdaiInfo() {
+  		var x = document.getElementById("myDIVUD");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showKCInfo() {
+  		var x = document.getElementById("myDIVKC");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showVCInfo() {
+  		var x = document.getElementById("myDIVVC");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+ 	function showPMInfo() {
+  		var x = document.getElementById("myDIVPM");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+
+ 	function showSTCInfo() {
+  		var x = document.getElementById("myDIVSTC");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+
+ 	function showIUnfo() {
+  		var x = document.getElementById("myDIVIU");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+
+ 		function showKSnfo() {
+  		var x = document.getElementById("myDIVKS");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+
+ 		function showHYnfo() {
+  		var x = document.getElementById("myDIVHY");
+  		if (x.style.display === "none") {
+    		x.style.display = "block";
+  } 
+  		else {
+    		x.style.display = "none";
+  }
+ }
+</script>
+</body>
+</html>

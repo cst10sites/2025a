@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Cape Breton Highlands National Park</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+      body {
+        margin: 25px 125px;
+        background-image: url("CapeBretonView.jpg");
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center;
+        background-size: 100% auto;
+      }
+
+      div.content {
+        background-color: white;
+        opacity: 0.9;
+        width: 1100px;
+        height: 1000px;
+        padding: 2px 25px 50px 25px;
+        border: 5px solid black;
+        margin: 25px 25px 10px 5px;
+        font-size: 32px;
+        font-family: helvetica;
+      }
+
+      div.text {
+        text-align: center;
+      }
+
+      h3 {
+        font-family: helvetica;
+        text-align: center;
+        text-decoration-line: overline underline;
+        text-decoration-style: solid;
+        text-decoration-thickness: 2px;
+      }
+
+      h6 {
+        font-family: helvetica;
+        text-decoration: underline;
+      }
+
+      p {
+        font-family: helvetica;
+        font-size: 12px;
+      }
+
+      div.iframe {
+        float: left;
+        background-color: white;
+        opacity: 0.8;
+        width: 500px;
+        height: 490px;
+        float: right;
+        margin: 5px 5px 5px 5px;
+        padding: 10px;
+        font-size: 12px;
+        text-align: center;
+        border-style: solid;
+        border-color: black;
+        border-width: 2px;
+      }
+
+      div.gallery {
+        border: 1px solid #ccc;
+      }
+
+      div.gallery:hover {
+        border: 1px solid #777;
+      }
+
+      div.gallery img {
+        width: 100%;
+        height: auto;
+      }
+
+      div.desc {
+        padding: 15px;
+        text-align: center;
+        font-size: 12px;
+        font-family: helvetica
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      .responsive {
+        padding: 0 6px;
+        float: left;
+        width: 24.99999%;
+      }
+
+      @media only screen and (max-width: 700px) {
+        .responsive {
+          width: 49.99999%;
+          margin: 6px 0;
+        }
+      }
+
+      @media only screen and (max-width: 500px) {
+        .responsive {
+          width: 100%;
+        }
+      }
+
+      .clearfix:after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topnav">
+      <a href="index.html">Home</a>
+      <div id="moreLinks">
+        <a href="banff.html">Banff National Park</a>
+        <a href="pacific.html">Pacific Rim National Park</a>
+        <a href="cape.html">Cape Breton Highlands National Park</a>
+        <a href="yoho.html">Yoho National Park</a>
+      </div>
+      <a class="icon" onclick="showHideMenu()">...</a>
+    </div>
+    <div class="content">
+      <h3> Cape Breton Highlands National Park</h3>
+      <p style="font-size:15px; font-family:helvetica; text-align:center;">
+        <strong> Nova Scotia, Canada </strong>
+      <p>
+      <p style="float:left ;">
+        <strong>Cape Breton Highlands National Park</strong> is located in Nova Scotia, where sea, meets mountains, meets sky. It is known for its 950 square kilometers of rugged pathaways, the famous Cabot trail, and it's many river canyons. Cape Breton Highlands National Park is located on the ancestral land of the Mi'kmaw people.
+      </p>
+      <p> Cape Breton Highlands National Park has everything from <strong>coastal walks</strong> to <strong>forested hikes</strong> to satisfy any adventurers desire. There are 26 hiking trails located in the park with beautiful views of the ocean and sky just waiting to be discovered. The most well known trails include the <strong>Skyline trail</strong> and <strong>Franey trail.</strong> Other hikes include the <strong>Blueberry Mountain trail</strong> and <strong>Corney Brook Trail</strong> where you pass a small waterfall. For more trails to discover, visit <a target="_blank" href=https://www.alltrails.com/parks/canada/nova-scotia/cape-breton-highlands-national-park /> All Trails</a> to find more trails and hikes. </p>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="CabotTrail.jpg">
+            <img src="CabotTrail.jpg" alt="Cabot Trail Nova Scotia" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong>Cabot Trail</strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="Capebretonnorthhighlands.jpg">
+            <img src="Capebretonnorthhighlands.jpg" alt="The North Highlands" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong> The Rugged North Highlands</strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="Skylinetrail.jpg">
+            <img src="Skylinetrail.jpg" alt="Skyline Trail" width="600" height="200">
+          </a>
+          <div class="desc">
+            <strong> The Skyline Trail </strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="Ingonishbeach.jpg">
+            <img src="Ingonishbeach.jpg" alt="Humpback Whale in Pacific Rim" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong> Igonish Beach located on the edge of Cape Breton Highlands National Park</strong>
+          </div>
+        </div>
+      </div>
+      <div class="clearfix"></div>
+      <div style="padding:6px;"></div>
+      <div class="iframe">
+        <p style="font-size:20px; font-family:helvetica; text-align: center;text-decoration: underline;">
+          <strong> Location</strong>
+        </p>
+        <p style="font-family:helvetica; font-size: 12px;">
+          <strong>Cape Breton Highlands National Park</strong> is located on the Northern Tip of Nova Scotia. It is accesible via the <strong>Trans-Canada Highway,</strong> and by airplane through the JA Douglas McCurdy airport in Sydney, Nova Scotia.
+        </p>
+        <iframe width="300" height="250" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1666508.47098613!2d-61.16595227983269!3d46.685345701093695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4b6703aed8386e5f%3A0x553f94c3cb08c2d3!2sCape%20Breton%20Highlands%20National%20Park!5e0!3m2!1sen!2sca!4v1737395054469!5m2!1sen!2sca" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <p style="font-family:helvetica; font-size:12px;"> The best time to visit Cape Breton Highlands National Park is summer to fall, when the bold colours are the brightest and most picturesque but the park has lots to offer any time of year. The park has activites to be enjoyed during this time and all year around including; <strong>hiking, walking, sightseeing, camping, fishing, swimming, golfing, cycling and snowshoeing</strong> in the winter. Also check out the <strong>Cabot trail</strong> the most famous loop and trail in the park, that wraps around the northern tip of the island and spans 298km of stunning landscape. </p>
+      <p style="font-family:helvetica;font-size: 12px;"> Cape Breton Highlands is home to <strong>diverse wildlife.</strong> Species commonly found within the park include; <strong> red foxes, blackbears, bobcats, white tailed deer, woodland jumping mice, moose and american martens.</strong> The wildlife contributes to the diversity of the landscape and is an important part of the parks ecosystem.
+      <p style="font-size:10px;">
+        <em> For more helpful information regarding Cape Breton Highlands National Park, check out the following links.</em>
+        <br>
+        <a target="_blank" href=https://parks.canada.ca/pn-np/ns/cbreton> Parks Canada.</a>, <a target="_blank" href=https://novascotia.com/listing/cape-breton-highlands-national-park /> Tourism Nova Scotia</a>, <a target="_blank" href=https://www.nationalgeographic.com/travel/article/cape-breton-highlands-canada-park> National Geographic</a>,
+      </p>
+      <a target="_blank" href="Moose.jpg">
+        <img src="Moose.jpg" alt="Moose" style="width:350px;height:250px;margin:5px;border:solid;border-color: black;border-width: 2px;">
+      </a>
+      <p style="font-size:11px;margin:auto;">
+        <strong> Moose spotted in Cape Breton Highlands National Park. </strong>
+      </p>
+    </div>
+    <script>
+      function showHideMenu() {
+        var links = document.getElementById("moreLinks");
+        if (links.style.display == "block") {
+          links.style.display = "none"; // hide
+        } else {
+          links.style.display = "block"; // show
+        }
+      }
+    </script>
+  </body>

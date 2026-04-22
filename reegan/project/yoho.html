@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Yoho National Park</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+      body {
+        margin: 25px 125px;
+        background-image: url("YohoHomeEmerald.jpg");
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center;
+        background-size: 100% auto;
+      }
+
+      div.content {
+        background-color: white;
+        opacity: 0.9;
+        width: 1100px;
+        height: 1000px;
+        padding: 2px 25px 50px 25px;
+        border: 5px solid black;
+        margin: 25px 25px 10px 5px;
+        font-size: 32px;
+      }
+
+      div.iframe {
+        float: left;
+        background-color: white;
+        opacity: 0.8;
+        width: 500px;
+        height: 400px;
+        float: right;
+        margin: 5px 5px 5px 5px;
+        padding: 10px;
+        font-size: 12px;
+        text-align: center;
+        border-style: solid;
+        border-color: black;
+        border-width: 2px;
+      }
+
+      div.text {
+        text-align: center;
+      }
+
+      h3 {
+        font-family: helvetica;
+        text-align: center;
+        text-decoration-line: overline underline;
+        text-decoration-style: solid;
+        text-decoration-thickness: 2px;
+      }
+
+      h6 {
+        font-family: helvetica;
+        text-decoration: underline;
+      }
+
+      p {
+        font-family: helvetica;
+        font-size: 13px;
+      }
+
+      div.gallery {
+        border: 1px solid #ccc;
+      }
+
+      div.gallery:hover {
+        border: 1px solid #777;
+      }
+
+      div.gallery img {
+        width: 100%;
+        height: auto;
+      }
+
+      div.desc {
+        padding: 15px;
+        text-align: center;
+        font-size: 12px;
+        font-family: helvetica;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      .responsive {
+        padding: 0 6px;
+        float: left;
+        width: 24.99999%;
+      }
+
+      @media only screen and (max-width: 700px) {
+        .responsive {
+          width: 49.99999%;
+          margin: 6px 0;
+        }
+      }
+
+      @media only screen and (max-width: 500px) {
+        .responsive {
+          width: 100%;
+        }
+      }
+
+      .clearfix:after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topnav">
+      <a href="index.html">Home</a>
+      <div id="moreLinks">
+        <a href="banff.html">Banff National Park</a>
+        <a href="pacific.html">Pacific Rim National Park</a>
+        <a href="cape.html">Cape Breton Highlands National Park</a>
+        <a href="yoho.html">Yoho National Park</a>
+      </div>
+      <a class="icon" onclick="showHideMenu()">...</a>
+    </div>
+    <div class="content">
+      <h3> Yoho National Park</h3>
+      <p style="font-size:15px; font-family:helvetica; text-align:center;">
+        <strong> Field, British Columbia </strong>
+      <p>
+      <p style="float:left ;">
+        <strong>Yoho National Park</strong> is located in British Columbia where it was established in 1885. Yoho National Park is known for its towering peaks, powerful waterfalls, emerald lakes and mountain community. Yoho is home to 28 recognized mountain peaks which stand at more than 3000 meters high. It has abundant adventurous opportunities for explorers and mountain enthusiasts.
+      </p>
+      <p> Yoho National Park has many hiking trails and natural treasures including the Burgess shale fossils, Emerald lake, Wapta falls, lake Ohara, and the natural bridge. Yoho has many hiking trails to explore, with popular short hikes being the <strong>Emerald Lake Loop,</strong>
+        <strong> Wapta falls</strong> and <strong>Takkakaw Fall trails.</strong> Longer and more difficult hikes include the <strong>Emerald Basin and Emerald Lakeshore hikes</strong>, <strong>Ice line Summit</strong> and the <strong>Lake O'Hara Fire Road.</strong> There are many, many hikes in Yoho National Park to discover. Visit <a target="_blank" href=https://www.alltrails.com/parks/canada/british-columbia/yoho-national-park> All Trails</a> to find more amazing hikes.
+      </p>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="LakeOhara.jpg">
+            <img src="LakeOhara.jpg" alt="Lake Ohara" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong>Lake Ohara photo - taken by <a target="_blank" href=https://explorewithalec.com/lake-ohara-guide /> explorewithalec</a>
+            </strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="WaptaFalls.jpg">
+            <img src="WaptaFalls.jpg" alt="Wapta Falls" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong> Wapta Falls </strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="NaturalBridge.jpg">
+            <img src="NaturalBridge.jpg" alt="Natural Bridge" width="600" height="200">
+          </a>
+          <div class="desc">
+            <strong> The Natural Bridge </strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="CathedralMountain.jpg">
+            <img src="CathedralMountain.jpg" alt="Cathedral Mountain" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong> Cathedral Mountain </strong>
+          </div>
+        </div>
+      </div>
+      <div class="clearfix"></div>
+      <div style="padding:6px;"></div>
+      <div class="iframe">
+        <p style="font-size:20px; font-family:helvetica; text-align: center; text-decoration: underline;">
+          <strong> Location</strong>
+        </p>
+        <p style="font-family:helvetica; font-size: 12px;"> Yoho National Park is located in <strong>Field, British Columbia</strong> near the Alberta border. Golden and Banff are the closest full service towns to it. It is easy to drive to via the <strong>Trans-Canada Highway,</strong> and is located 760km from Vancouver and 213km from Calgary. </p>
+        <iframe width="300" height="250" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2485.536457361213!2d-116.58590822338229!3d51.466666671803985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5379de3b21491053%3A0xf29ce9dbd88f6f75!2sYoho%20National%20Park%20Of%20Canada!5e0!3m2!1sen!2sca!4v1737481546696!5m2!1sen!2sca" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <p style="font-family:helvetica;"> One of Yoho National Parks most unqiue features is the <strong>Burgess Shale fossils.</strong> Many interesting and detailed fossils have been found at the site where 508 million years ago an ocean covered the land. The fossils show evidence of a diverse marine ecosystem, and many of the fossils can be traced back to our ancestry. You can visit them at the <strong>Walcott Quarry paleontological site on Mount Stephen</strong> and at <strong>Stanely Glacier. </strong>
+        <br>
+        <br> Yoho National Park has been described as <strong>a hikers paradise,</strong> with many stunning views and peaks to explore. Other activites to do in the area include; <strong> backpacking, camping, rafting, paddling, cycling, climbing and fishing</strong>. Winter is also a spectacular time to get out there where people partake in activites such as <strong>xc skiing, snowshoeing, and ice climbing</strong>.
+      </p>
+      <p> The Yoho valley is home to <strong>abundant wildlife</strong>. Wildlife in the area include; black bears, elk, deer, moose, mountain goats, pikas, coyotes, wolves, owls, snowshoe hares, marmmots, ground squirrels, bald eagles, golden eagles and a variety of songbirds. </p>
+      <p style="font-size:10px;"> For more helpful information regarding Yoho National Park, check out the following links. <br>
+        <a target="_blank" href=https://parks.canada.ca/pn-np/bc/yoho> Parks Canada.</a>, <a target="_blank" href=https://www.tourismgolden.com/places/yoho-national-park?gad_source1&gclidEAIaIQobChMInoyU2K6HiwMV0QKtBh0gVTNDEAAYASAAEgKbG_D_BwE> Tourism Golden </a>,
+      </p>
+      <a target="_blank" href="BurgessShale.jpg">
+        <img src="BurgessShale.jpg" alt="Burgess Shale" style="width:250px;height:125px;margin:3px;border:solid;border-color: black;border-width: 2px;">
+      </a>
+      <p style="font-size:10px;margin:auto;">
+        <strong> Burgess Shale Fossils near Field, BC.</strong>
+      </p>
+    </div>
+    <script>
+      function showHideMenu() {
+        var links = document.getElementById("moreLinks");
+        if (links.style.display == "block") {
+          links.style.display = "none"; // hide
+        } else {
+          links.style.display = "block"; // show
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,84 @@
+body {
+  font-family: Copperplate, fantasy;
+  margin: 0px 100px;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: 100% auto;
+  background-color: #F6E3BA;
+  color: black;
+}
+
+div.topnav {
+  overflow: hidden;
+  background-color: #DFCAA0;
+  position: relative;
+  color: black;
+  border-radius: 25px;
+  transition-duration:0.6s;
+  transition-timing-function: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  font-size: 25px;
+}
+
+div.topnav #moreLinks {
+  display: none;
+  /* to hide by default */
+  /* display: block to show by default */
+}
+
+div.topnav a {
+  color: black;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  display: block;
+  text-align: center;
+  font-size: 25px;
+}
+
+div.topnav a:hover {
+  color: black;
+  background-color: #CFB284;
+}
+
+div.topnav a.icon {
+  background: #DFCAA0;
+  display: block;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+div.topnav a.icon:hover{
+  color:black;
+  background-color: #CFB284;
+}
+div.content {
+  padding: 25px;
+  color: white;
+  background:rgba(128, 0, 128, 0.5);
+}
+h1{
+  font-size: 45px;
+}
+h2{
+  font-size: 35px;
+}
+form, p{
+  font-size: 25px;
+}
+input, select {
+  font-size: 25px;
+}
+.button{
+  border-radius: 4px;
+  font-size: 17px;
+  transition-duration: 0.4s;
+}
+.button{
+  background-color: #DFCAA0;
+}
+.button:hover{
+  background-color: #CFB284;
+  color:black;
+}
+

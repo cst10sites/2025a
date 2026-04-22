@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="0; url=../a4/cookie.html">
+    <!--change content="10;..." to content="0; ..." to redirect instantly-->
+    <title>Lesson 5</title>
+</head>
+<body>
+    <h1>Page Redirection</h1>
+    <p>
+        
+    </p>
+
+    <script>
+        var gray = 255; // white =255, black = 0;
+
+        function changeBackgroundColor() {
+            gray = gray - 25; // decrease gray by 25 each time function runs
+            documnet.body.style.background = "rgb(" + gray + "," + gray + "," + gray + ")";
+            // <body style="background=rgb(gray, gray, gray);>"
+        }
+
+        window.setInterval(changeBackgroundColor, 1000)
+        // run the function every 1 second
+    </script>
+</body>
+</html>

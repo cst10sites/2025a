@@ -1,0 +1,25 @@
+body {
+	font-family: Courier New, monospace;
+	background-image: url("https://wallpapercat.com/w/full/a/4/8/2139786-1920x1080-desktop-full-hd-high-tech-wallpaper.jpg");
+}
+h2, p, label {
+	color: #80D7DD;
+}
+a {
+	color: lightcyan;
+}
+label {
+	font-size: 25px;
+}
+h2 {
+	font-size: 35px;
+}
+input {
+	font-size: 20px;
+}
+select {
+	font-size: 20px;
+}
+p {
+	font-size: 20px;
+}

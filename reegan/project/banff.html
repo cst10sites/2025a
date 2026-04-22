@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Banff National Park</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+      body {
+        margin: 25px 125px;
+        background-image: url("https://th.bing.com/th/id/R.7cd41eeae99f80c98fc16e5659cf6a6d?rik=uKRqBObXfNZqEw&riu=http%3a%2f%2fstatic.thousandwonders.net%2fBanff.National.Park.original.7453.jpg&ehk=0za65hXP%2fqfqP12P%2b%2bF818eYXq97N8ndMIlP0JA9jEU%3d&risl=&pid=ImgRaw&r=0");
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center;
+        background-size: 100% auto;
+      }
+
+      div.content {
+        background-color: white;
+        opacity: 0.9;
+        width: 1100px;
+        height: 1000px;
+        padding: 2px 25px 50px 25px;
+        border: 5px solid black;
+        margin: 25px 25px 10px 5px;
+        font-size: 32px;
+      }
+
+      div.text {
+        text-align: center;
+      }
+
+      h3 {
+        font-family: helvetica;
+        text-align: center;
+        text-decoration-line: overline underline;
+        text-decoration-style: solid;
+        text-decoration-thickness: 2px;
+      }
+
+      h6 {
+        font-family: helvetica;
+        text-align: center;
+        font-size: 20px;
+      }
+
+      p {
+        font-family: helvetica;
+        font-size: 13px;
+        text-align: left;
+      }
+
+      div.iframe {
+        float: left;
+        background-color: white;
+        opacity: 0.8;
+        width: 500px;
+        height: 490px;
+        float: right;
+        margin: 5px 5px 5px 5px;
+        padding: 10px;
+        font-size: 12px;
+        text-align: center;
+        border-style: solid;
+        border-color: black;
+        border-width: 2px;
+      }
+
+      div.gallery {
+        border: 1px solid #ccc;
+      }
+
+      div.gallery:hover {
+        border: 1px solid #777;
+      }
+
+      div.gallery img {
+        width: 100%;
+        height: auto;
+      }
+
+      div.desc {
+        padding: 15px;
+        text-align: center;
+        font-size: 12px;
+        font-family: helvetica
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      .responsive {
+        padding: 0 6px;
+        float: left;
+        width: 24.99999%;
+      }
+
+      @media only screen and (max-width: 700px) {
+        .responsive {
+          width: 49.99999%;
+          margin: 6px 0;
+        }
+      }
+
+      @media only screen and (max-width: 500px) {
+        .responsive {
+          width: 100%;
+        }
+      }
+
+      .clearfix:after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topnav">
+      <a href="index.html">Home</a>
+      <div id="moreLinks">
+        <a href="banff.html">Banff National Park</a>
+        <a href="pacific.html">Pacific Rim National Park</a>
+        <a href="cape.html">Cape Breton Highlands National Park</a>
+        <a href="yoho.html">Yoho National Park</a>
+      </div>
+      <a class="icon" onclick="showHideMenu()">...</a>
+    </div>
+    <div class="content">
+      <h3> Banff National Park</h3>
+      <p style="font-size:15px; font-family:helvetica; text-align:center;">
+        <strong> Alberta, Canada </strong>
+      <p>
+      <p>
+        <strong>Banff National Park </strong> was established in 1885 and is recognized as <strong>Canada's first national park.</strong> Located in the heart of the Canadian Rockies, it is famously known across the world for its stunning beauty, rocky mountains, and turquoise glacial lakes. Every year the park welcomes all kinds of tourists and people seeking adventure, activity, and <strong>endless exploring opportunities.</strong>
+      </p>
+      <p> There are many natural features that are unique to Banff National Park. Some of these include <strong>Mount Assiniboine,</strong>
+        <strong> Moraine Lake,</strong>
+        <strong> Lake Louise,</strong>
+        <strong> Sunshine Meadows,</strong>
+        <strong> Icefields Parkway,</strong>
+        <strong> Johnston Canyon, and the Town of Banff.</strong> Many are accessible and available for discovery via hiking trails.
+      </p>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="mountassiniboine.jpg">
+            <img src="MountAssiniboineHome.jpg" alt="Mount Assiniboine" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong>Mount Assiniboine</strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="morainelake.png">
+            <img src="morainelake.png" alt="Moraine Lake Alberta" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong> Moraine Lake </strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="lakelouise.jpg">
+            <img src="lakelouise.jpg" alt="Lake Louise Alberta" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong> Lake Louise </strong>
+          </div>
+        </div>
+      </div>
+      <div class="responsive">
+        <div class="gallery">
+          <a target="_blank" href="Banff.jpg">
+            <img src="Banff.jpg" alt="Banff Alberta" width="600" height="400">
+          </a>
+          <div class="desc">
+            <strong> Town of Banff Alberta </strong>
+          </div>
+        </div>
+      </div>
+      <div class="clearfix"></div>
+      <div style="padding:6px;"></div>
+      <div class="iframe">
+        <p style="font-size:20px; font-family:helvetica; text-align: center; text-decoration: underline;">
+          <strong> Location</strong>
+        </p>
+        <p style="font-family:helvetica; font-size: 12px;">
+          <strong>Banff National Park</strong> is located only 150 km 2 away from Calgary, Alberta, and 799 km away from Vancouver, British Columbia. It is most easily accesible via the <strong> Trans-Canada Highway.</strong>
+        </p>
+        <iframe width="300" height="250" style="margin: 9px; " src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d317938.1965837739!2d-116.53779741093751!3d51.49684640000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5377662b8c929195%3A0xc09de268accad7e6!2sBanff%20National%20Park!5e0!3m2!1sen!2sca!4v1736967996049!5m2!1sen!2sca" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <p style="font-family:helvetica;"> Banff National Park has over 1600km of trails to discover. Two popular trails include <strong>The Plain of Six Glaciers Teahouse Trail</strong> and <strong>The Sentiniel Pass.</strong> For more information regarding hiking trails in Banff, visit <a target="_blank" href=https://www.alltrails.com/parks/canada/alberta/banff-national-park> All Trails.</a>
+      </p>
+      <p> Banff National Park is home to hundreds of <strong>diverse wildlife species.</strong> Animals include 311 birds species such as the bald eagle and great horned owl. 844 plant species, 5 species of rare invertebrates, 19 fish species, and 4 amphibians. There are 53 mammals, including grizzly bears, black bears, bighorn sheep, and elk. There is also one reptile, the garter snake. Banff has many animal overpasses that allow animals to cross the highway more safely.  <br>
+      <p style="font-size:14px;"> For more helpful information regarding Banff National Park, check out the following links. <a target="_blank" href=https://parks.canada.ca/pn-np/ab/banff> Parks Canada.</a>, <a target="_blank" href=https://banffnationalpark.com> Banff National Park.com</a>
+      </p>
+      <a target="_blank" href="GreatHornedOWl.jpg">
+        <img src="GreatHornedOwl.jpg" alt="GreatHornedOwl" style="width:300px;height:200px;border:solid;border-color: black;border-width: 2px;">
+      </a>
+      <p style="font-size:14px; ">
+        <strong>Great Horned Owl in Banff National Park.</strong>
+      </p>
+    </div>
+    <script>
+      function showHideMenu() {
+        var links = document.getElementById("moreLinks");
+        if (links.style.display == "block") {
+          links.style.display = "none"; // hide
+        } else {
+          links.style.display = "block"; // show
+        }
+      }
+    </script>
+  </body>
+</html>

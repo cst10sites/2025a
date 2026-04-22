@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Assignment 4</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="cookie.png" type="image/x-icon" />
+<!--create style.css and change to href="style.css"-->
+</head>
+
+<body>
+<h2>Cookie Clicker</h2>
+<button><input type="image" style="width: 150px;" src="https://png.pngtree.com/png-clipart/20230930/original/pngtree-round-chocolate-chip-cookie-isolated-png-file-png-image_13020413.png" onclick="showClicks(); startStopwatch();"></button><br><br>
+<button onclick="reset(); location.reload();">Reset</button>
+
+<p id="display"></p>
+<p id="timeDisplay"></p>
+<hr>
+<h2>HTML/CSS/JS Quiz</h2>
+<p>Click <a href="quiz.html">here</a> to write the quiz.</p>
+<script>
+// global variables
+var nClicks = 0;
+var startTime = new Date().getTime();
+function showClicks() {
+	if (nClicks == 0) {
+		nClicks = nClicks + 1;
+		startTime = new Date();
+		document.getElementById("display").innerHTML = "Clicks: " + "1";
+
+	}
+	else {
+		nClicks = nClicks + 1;
+		var currentTime = new Date();
+		var timeElapsed = (currentTime - startTime) / 1000;
+		let num = (nClicks/timeElapsed);
+		let n = num.toFixed(2);
+		document.getElementById("display").innerHTML = "Clicks: " + nClicks + "\n" + "CPS: " + n;
+	}
+}
+
+function reset() {
+			// Method 1. Reload (quick but possibly data costly)
+			// location.reload();
+
+			// Method 2. Reset variables and id (slower but data saving)
+			var elapsedTime = 0;
+			startTime = new Date(); // reset to current time
+			nClicks = 0;
+			document.getElementById("display").innerHTML = "";
+			document.getElementById("timeDisplay").innerHTML = "";
+
+}
+function startStopwatch() {
+	// 1st click:
+	// 1a) time starts at zero
+	// 1b) button label changes from Start to Lap
+	// 2) time shows up in id="lapDisplay"
+	// 3) update nClicks
+
+	// subsequent clicks:
+	// 1) time shows up in id="lapDisplay"
+	// 2) update nClicks
+
+	if (nClicks == 0) {
+		startTime = new Date(); // reset startTime
+		document.getElementById("startButtonDisplay").innerHTML = "Lap";
+		// Start -> Lap
+	}
+
+	var currentTime = new Date();
+	var elapsedTime = (currentTime - startTime) / 1000;
+
+	document.getElementById("lapDisplay").innerHTML = 
+		document.getElementById("lapDisplay").innerHTML + "<br>" +
+		"Lap " + nClicks +   " - " + elapsedTime;
+	nClicks = nClicks + 1;
+
+} // end of startStopwatch()
+
+
+/* NEW PART: UPDATE STOPWATCH AUTOMATICALLY */
+
+setInterval(updateTime, 100);
+// run updateTime() every 0.1 seconds (100 ms)
+// setInterval will run upon load
+
+function updateTime() {
+	if (nClicks > 0) {
+		var currentTime = new Date();
+		var elapsedTime = (currentTime - startTime) / 1000;
+		document.getElementById("timeDisplay").innerHTML = "Time: " + elapsedTime;
+	}
+}
+
+</script>
+</body>
+</html>

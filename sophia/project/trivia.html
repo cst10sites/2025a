@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Haikyu Trivia</title>
+<link rel="stylesheet" type="text/css" href="trivia.css">
+<link rel="icon" href="quiz.png" type="image/x-icon" />
+</head>
+
+<body>
+
+
+      <!-- navbar -->
+      <div class="topnav">
+        <a href="index.html">Home</a>
+        <div id="moreLinks">
+          <a href="karasuno.html">Karasuno High School</a>
+          <a href="nekoma.html">Nekoma High School</a>
+          <a href="fukurodani.html">Fukurodani High School</a>
+          <a href="aobajohsai.html">Aoba Johsai High School</a>
+          <a href="trivia.html">Fun Trivia</a>
+        </div>
+        <a class="icon" onclick="showHideMenu()">...</a>
+      </div>
+
+
+<p>Click on the <strong>three dots</strong> above to look back and cheat!</p>
+<h1>Haikyu Trivia</h1>
+<hr>
+<h2>Karasuno</h2>
+<form>
+</form>
+
+<form>
+<label>
+What is the name of the <strong>current</strong> coach in Karasuno?
+</label><br>
+		<input type="text" id="ans"><br>
+        <input class="button" type="button" value="Submit" onclick="showAnswer();">
+        <input class="button" type="reset"><br>
+</form>
+
+<form>
+    <br>
+<label>Which team is in the <strong>Top 5</strong> teams?</label>
+        <br>
+        <input type="checkbox" id="br">
+        <label>Nekoma</label>
+        <br>
+        <!--choice 2-->
+        <input type="checkbox" id="tr">
+        <label>Karasuno</label>
+        <br>
+        <!--choice 3-->
+        <input type="checkbox" id="function">
+        <label>Fukurodani</label>
+        <br>
+        <!--choice 4-->
+        <input type="checkbox" id="em">
+        <label>Aoba Johsai</label>
+        <br>
+
+        <input class="button" type="button" value="OK" onclick="checkUniversity();">
+        <input class="button" type="reset">
+
+</form>
+
+<form>
+    <br>
+        <label>Who is my favorite character? (hint: he is a setter)</label>
+        <select id="filetypeOption">
+            <option value="Hinata Shoyo">Hinata Shoyo</option>
+            <option value="Bokuto Kotaro">Bokuto Kotaro</option>
+            <option value="Ikkei Ukai">Ikkei Ukai</option>
+            <option value="Kenma Kozume">Kenma Kozume</option>
+        </select>
+        <br>
+        <input class="button" type="button" value="OK" onclick="checkIdentity();">
+        <input class="button" type="reset">
+    </form>
+    <p id="fileDisplay"></p>
+
+<form>
+    <br>
+        <label>What is the name of the movie that released in 2024? </label>
+        <br>
+        <input type="radio" name="group" id="correctAnswer">
+        <label>Dumpster Battle</label>
+        <br>
+        <input type="radio" name="group">
+        <label>Spring High Miyagi </label>
+        <br>
+        <input type="radio" name="group">
+        <label>Sendai Finals</label>
+        <br>
+        <input class="button" type="button" value="Submit" onclick="checkRadio();">
+        <input class="button" type="reset">
+    </form>
+
+<script>
+	function showAnswer(){
+		var Answer = document.getElementById("ans").value;
+
+		if (Answer == "Keishin Ukai") {
+            alert("Correct Answer!");
+        }
+        else { 
+            alert("Incorrect Answer. Try Again!");
+        }
+	}
+
+function checkUniversity() {
+        var BRChecked = document.getElementById("br").checked;
+        var TRChecked = document.getElementById("tr").checked;
+        var FUNCTIONChecked = document.getElementById("function").checked;
+        var EMChecked = document.getElementById("em").checked;
+
+        if (BRChecked == false && TRChecked == false && EMChecked == false && FUNCTIONChecked == true) {
+            alert("You got it right!");
+        }
+        else {
+            alert("Try it again!");
+        }
+    }
+function checkIdentity() {
+        var fileType = document.getElementById("filetypeOption").value;
+
+        if (fileType == "Hinata Shoyo" || fileType =="Bokuto Kotaro" || fileType == "Ikkei Ukai") {
+            document.getElementById("fileDisplay").innerHTML = fileType + "is not the correct answer. Try again!";
+        }
+        else {
+            alert("Correct Answer!");
+        }
+
+    }
+
+function checkRadio() {
+        var correctAnswerSelected = document.getElementById("correctAnswer").checked;
+
+        if (correctAnswerSelected == true) {
+            alert("Correct!");
+        }
+        else {
+            alert("This is not the correct answer. Look carefully and try again!");
+        }
+    }
+    function showHideMenu() {
+        var links = document.getElementById("moreLinks");
+        if (links.style.display == "block") {
+          links.style.display = "none"; // hide
+        } else {
+          links.style.display = "block"; // show
+        }
+      }
+
+
+
+</script>
+
+</body>
+
+</html>

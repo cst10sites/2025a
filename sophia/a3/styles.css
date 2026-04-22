@@ -1,0 +1,39 @@
+th, td{
+	color: white;
+	text-align: center;
+	font-size: 18px;
+}
+th{
+	font-size: 1.6em;
+}
+table, th, td{
+	border-width: 5px;
+  border-style: solid;
+  border-color: darkcyan;
+  background-color: black;
+}
+body {
+  font-family: Arial, Helvetica;
+  margin: 20px 100px;
+  background-image: url("https://img.freepik.com/free-photo/galaxy-night-view_23-2148895312.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: 100% auto;
+}
+h1, h2, p{
+	margin: 30px 125px;
+	color: lightcyan;
+	text-align: center;
+}
+table{
+  border-collapse: collapse;
+  margin: 50px 125px;
+  opacity: 0.8;
+}
+a{
+	color: limegreen;
+}
+h1{
+	font-size: 2.0em;
+}

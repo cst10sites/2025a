@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 4</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    
+</head>
+<body>
+    <h1>Cookie Clicker</h1>
+    <h2>Click the Cookie as fast as possible to achieve the highest rate of clicks per second!</h2>
+
+    <input type="image" src="https://media.istockphoto.com/id/517109442/photo/chocolate-chip-cookie-isolated.jpg?s=612x612&w=0&k=20&c=RgZOYwzVRTXnIBy8zSkXK-wJfNBy9w023UGULkbH_VE=" onclick="updateCPS();">
+    <p id="cpsDisplay"></p>
+    <p id="clicksDisplay"></p>
+    <p id="timeDisplay"></p>
+    <p id="display"></p>
+
+    <hr>
+    <h2>HTML/CSS/JS/PY quiz</h2>
+    <p>Click <a href="quiz.html">here</a> to play the quiz.</p>
+
+    <script>
+    // global variables
+    var nClicks = 0;
+    var startTime = new Date();
+    var currentTime = new Date();
+    var elapsedTime = (currentTime - startTime) / 1000;
+    var CPS = elapsedTime / nClicks
+
+    function showClicks() {
+        var nClicks = 0;
+        nClicks = nClicks + 1;
+        document.getElementById("display").innerHTML = nClicks;
+    }
+
+    setInterval(updateTime, 100);
+
+    function updateTime() {
+        if (nClicks > 0) {
+            var currentTime = new Date();
+            var elapsedTime = (currentTime - startTime) / 1000;
+            document.getElementById("timeDisplay").innerHTML = elapsedTime;
+        }
+    }
+
+    function updateCPS() {
+        if (nClicks == 0){
+            //first click
+            new Date();
+            nClicks = nClicks + 1;
+            document.getElementById("clicksDisplay").innerHTML = nClicks
+        }
+        else {
+
+            var currentTime = new Date();
+            var elapsedTime = (currentTime - startTime) / 1000
+            var CPS = nClicks / elapsedTime
+                    document.getElementById("clicksDisplay").innerHTML = nClicks
+            document.getElementById("cpsDisplay").innerHTML = CPS
+            nClicks = nClicks + 1;
+        }
+    
+    }
+
+
+</script>
+</body>
+</html>

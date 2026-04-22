@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta content="10; url= index.html">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Assignment 4</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <!--create and edit style.css-->
+  </head>
+  <body>
+    <h2>HTML/CSS Quiz</h2>
+    <form>
+      <label>Username and Password:</label>
+      <br>
+      <input type="text" id="user">
+      <br>
+      <input type="password" id="pwrd">
+      <br>
+      <label>Use the below clues to fill in the Username and Password</label>
+      <br>
+      <textarea rows="4" cols="50">
+        Username is the organization that creates the web standards.
+        Password is the html element used to insert a webpage.</textarea>
+      <br>
+      <!--no input for textarea-->
+      <!--<button onclick="showUserPassword();">Submit</button>
+        document.getElementById("something").innerHTML = ...;-->
+      <input type="button" value="Submit" onclick="showUserPassword();">
+      <input type="reset">
+      <br>
+      <!--This is a special type of button that resets all values in the form that it belongs to-->
+    </form>
+    <!--ask at least one question related to HTML/CSS/JS-->
+    </form>
+    <form>
+      <label>Which of the following are HTML headings?</label>
+      <br>
+      <!--choice 1-->
+      <input type="checkbox" id="h1">
+      <label>h1</label>
+      <br>
+      <!--choice 2-->
+      <input type="checkbox" id="em">
+      <label>em</label>
+      <br>
+      <!--choice 3-->
+      <input type="checkbox" id="p">
+      <label>p</label>
+      <br>
+      <!--choice 4-->
+      <input type="checkbox" id="h4">
+      <label>h4</label>
+      <br>
+      <input type="button" value="OK" onclick="checkanswer();">
+      <input type="reset">
+    </form>
+    <p> Click <a href="index.html">here</a> to redirect to the more challenging quiz. It has more questions! </p>
+    <hr>
+    <h2>Cookie Clicker</h2>
+    <p>Click <a href="cookie.html">here</a> to go back to the Cookie Clicker. </p>
+
+<script>
+      function showUserPassword() {
+        var user = document.getElementById("user").value;
+        var pswd = document.getElementById("pwrd").value;
+        // Notes: 
+        // 1. .value refer to value inside text/password field
+        // 2. .innerHTML refers to within open and close tags (don't use)
+
+        alert("User: " + user + "\n" + "Password: " + pswd);
+        // "\n" means new line
+
+        if (user == "The World Wide Web" && pswd == "iframe") {
+            alert("Correct!");
+        }
+        else { // if condition above is false
+            alert("wrong try again!");
+        }
+
+    }
+
+    function checkanswer() {
+        // true or false below:
+        var h1Checked = document.getElementById("h1").checked;
+        var emChecked = document.getElementById("em").checked;
+        var pChecked = document.getElementById("p").checked;
+        var h4Checked = document.getElementById("h4").checked;
+
+    
+
+        // Note: only correct if "ham" and "eggs" are checked
+        //       AND others are unchecked
+        if (h1Checked == true && h4Checked == true && pChecked==false && emChecked == false) {
+            alert("Correct!");
+        }
+        else {
+            alert("Wrong try again!");
+        }
+    }
+
+
+</script>
+</body>
+</html>
+

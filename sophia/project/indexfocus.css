@@ -1,0 +1,116 @@
+body {
+  font-family: Copperplate, fantasy;
+  margin: 0px 100px;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: 100% auto;
+  text-align: center;
+
+}
+img {
+  width: 30%;
+}
+
+div.topnav {
+  overflow: hidden;
+  background-color: #df801b;
+  position: relative;
+  border-radius: 25px;
+  transition: top 0.3s;
+  font-size: 25px;
+}
+
+div.topnav #moreLinks {
+  display: none;
+  /* to hide by default */
+  /* display: block to show by default */
+}
+
+div.topnav a {
+  color: black;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  display: block;
+  text-align: center;
+  font-size: 25px;
+}
+
+div.topnav a:hover {
+  color: white;
+  background-color: black;
+}
+
+div.topnav a.icon {
+  background: #df801b;
+  display: block;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+div.topnav a.icon:hover{
+  color:white;
+  background-color: black;
+}
+
+div.content {
+  padding: 25px;
+  color: black;
+  background:rgba(128, 0, 128, 0.5);
+}
+a, h1{
+  color: black;
+}
+h1{
+  font-family: Copperplate, fantasy;
+  text-shadow: 2px 2px white;
+  font-size:45px;
+  color: rgba(10, 10, 10, 1.0);
+  letter-spacing: 5px;
+}
+h2{
+  font-family: Copperplate, fantasy;
+  font-size:30px;
+  color: black;
+  letter-spacing: 5px;
+}
+
+table, th, td {
+  border:1px solid black;
+  background-color: white;
+}
+
+p{
+  text-align: center;
+  color: black;
+  font-size: 20px;
+  font-family: Monaco, monospace;
+  opacity: 100%;
+}
+
+ul{
+  text-align:left;
+  color: black;
+  font-size: 20px;
+  font-family: Monaco, monospace;
+  opacity: 100%;
+}
+.btn, button, button {
+  text-decoration: none;
+  padding: 0.5rem;
+  border: 1px solid #333333;
+  background-color: white;
+  color: black;
+  font-size: 17px;
+  border-radius: 4px;
+}
+.btn:hover{
+  background-color: black;
+  color: white;
+}
+.button:hover{
+  background-color: black;
+  color: white;
+}

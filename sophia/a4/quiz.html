@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Assignment 4</title>
+<link rel="stylesheet" type="text/css" href="styles.css">
+<link rel="icon" href="quiz.png" type="image/x-icon" />
+<!--create and edit style.css-->
+</head>
+
+<body>
+<h2>Cookie Clicker</h2>
+<p>Click <a href="cookie.html">here</a> to play the Cookie Clicker.</p>
+
+<hr>
+<h2>HTML/CSS Quiz</h2>
+<form>
+<!--ask at least one question related to HTML/CSS/JS-->
+</form>
+
+<form>
+<label>
+What is the tag that defines a hyperlink, which is used to link from one page to another? (link to quiz.html)
+</label><br>
+		<input type="text" id="ans"><br>
+        <input type="button" value="Submit" onclick="showAnswer();">
+        <input type="reset"><br>
+</form>
+
+<form>
+    <br>
+<label>Which three tags are used in HTML?</label>
+        <br>
+        <input type="checkbox" id="br">
+        <label>&lt;br&gt;</label>
+        <br>
+        <!--choice 2-->
+        <input type="checkbox" id="tr">
+        <label>&lt;tr&gt;</label>
+        <br>
+        <!--choice 3-->
+        <input type="checkbox" id="function">
+        <label>&lt;function&gt;</label>
+        <br>
+        <!--choice 4-->
+        <input type="checkbox" id="em">
+        <label>&lt;em&gt;</label>
+        <br>
+
+        <input type="button" value="OK" onclick="checkUniversity();">
+        <input type="reset">
+
+</form>
+
+<form>
+    <br>
+        <label>Which tag is used to identify what file type this is?</label>
+        <select id="filetypeOption">
+            <option value="<!DOCTYPE html>">&lt;!DOCTYPE html&gt;</option>
+            <option value="<html lang='en'>">&lt;html lang='en'&gt;</option>
+            <option value="<meta charset='UTF-8'>">&lt;meta charset='UTF-8'&gt;</option>
+            <option value="<title>...</title>">&lt;title&gt;...&lt;/title&gt;</option>
+        </select>
+        <br>
+        <input type="button" value="OK" onclick="checkIdentity();">
+        <input type="reset">
+    </form>
+    <p id="fileDisplay"></p>
+
+<form>
+    <br>
+        <label>Which one is the correct form of creating a value in Javascript?</label>
+        <br>
+        <input type="radio" name="group" id="correctAnswer">
+        <label>var red = document.getElementById("red").value;</label>
+        <br>
+        <input type="radio" name="group">
+        <label>var red = document.getElementById("red").value</label>
+        <br>
+        <input type="radio" name="group">
+        <label>var red = document.getelementbyid("red").value;</label>
+        <br>
+        <input type="button" value="Submit" onclick="checkRadio();">
+        <input type="reset">
+    </form>
+
+<script>
+	function showAnswer(){
+		var Answer = document.getElementById("ans").value;
+
+		if (Answer == "<a href='quiz.html'></a>") {
+            alert("Correct Answer!");
+        }
+        else { 
+            alert("Incorrect Answer. Try Again!");
+        }
+	}
+
+function checkUniversity() {
+        var BRChecked = document.getElementById("br").checked;
+        var TRChecked = document.getElementById("tr").checked;
+        var FUNCTIONChecked = document.getElementById("function").checked;
+        var EMChecked = document.getElementById("em").checked;
+
+        if (BRChecked == true && TRChecked == true && EMChecked == true && FUNCTIONChecked == false) {
+            alert("You got all of them right!");
+        }
+        else {
+            alert("Try it again!");
+        }
+    }
+function checkIdentity() {
+        var fileType = document.getElementById("filetypeOption").value;
+
+        if (fileType == "<html lang='en'>" || fileType =="<meta charset='UTF-8'>" || fileType == "<title>...</title>") {
+            document.getElementById("fileDisplay").innerHTML = fileType + "is not the correct answer. Try again!";
+        }
+        else {
+            document.getElementById("fileDisplay").innerHTML="Correct Answer!";
+        }
+
+    }
+
+function checkRadio() {
+        var correctAnswerSelected = document.getElementById("correctAnswer").checked;
+
+        if (correctAnswerSelected == true) {
+            alert("Correct!");
+        }
+        else {
+            alert("This is not the correct answer. Look carefully and try again!");
+        }
+    }
+
+</script>
+
+</body>
+
+</html>
