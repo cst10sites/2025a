@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Clicker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+  </head>
+  <body>
+    <h2>Cookie Clicker</h2>
+    <p>Click the cookie to earn points and click some more!</p>
+    <img id="cookie" src="https://static.wikia.nocookie.net/cookieclicker/images/5/5a/PerfectCookie.png" onclick="clickCookie()" alt="Cookie">
+    <p id="cookie-count">Cookies: 0</p>
+    <p id="cpsDisplay">Clicks per second: 0</p>
+    <p id="timeDisplay">Time: 0s</p>
+    <button onclick="resetGame()">Reset</button>
+    <hr>
+    <h2>HTML/CSS/JS Quiz</h2>
+    <p>Click <a href="quiz.html">here</a> to play the quiz. </p>
+    <script>
+      let cookieCount = 0;
+      let nClicks = 0;
+      let cps = 0;
+      let autoClicker = 0;
+      let startTime = null;
+      let elapsedTime = 0;
+      let timerInterval = null;
+      let autoClickerInterval = null;
+
+      function clickCookie() {
+        cookieCount++;
+        nClicks++;
+        if (!startTime) {
+          startTime = new Date();
+          startTimer();
+        }
+        updateDisplay();
+      }
+
+      function calculateCPS() {
+        const currentTime = new Date();
+        const timeElapsed = (currentTime - startTime) / 1000; // Time in seconds 
+        cps = timeElapsed > 0 ? (nClicks / timeElapsed).toFixed(2) : 0;
+      }
+
+      function updateDisplay() {
+        calculateCPS(); // Recalculate CPS before updating the display 
+        document.getElementById("cookie-count").textContent = `Cookies: ${cookieCount}`;
+        document.getElementById("cpsDisplay").textContent = `Clicks per second: ${cps}`;
+        document.getElementById("timeDisplay").textContent = `Time: ${elapsedTime}s`;
+        document.getElementById("upgrade-btn").disabled = cookieCount < 50;
+      }
+
+      function startTimer() {
+        timerInterval = setInterval(() => {
+          elapsedTime++;
+          updateDisplay(); // Updates time, cookies, and CPS 
+        }, 1000);
+      }
+
+      function buyAutoClicker() {
+        if (cookieCount >= 50) {
+          cookieCount -= 50;
+          autoClicker++;
+          startAutoClicker();
+          updateDisplay();
+        }
+      }
+
+      function resetGame() {
+        cookieCount = 0;
+        nClicks = 0;
+        cps = 0;
+        autoClicker = 0;
+        elapsedTime = 0;
+        startTime = null;
+        clearInterval(timerInterval);
+        clearInterval(autoClickerInterval);
+        autoClickerInterval = null;
+        updateDisplay();
+      }
+      updateDisplay();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en-ca">
+
+<head>
+  <meta charset="utf-8">
+  <title>HTML Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon2.ico">
+  <link rel="stylesheet" href="styles.css"></head>
+<body style="background-color: aliceblue;">
+<div class="questions">
+<!--Question 1-->
+<form>
+  <label>What is the correct file name extension for HTML files?</label>
+  <br>
+  <!--choice 1-->
+  <input type="checkbox" id="html">
+  <label>.html</label>
+  <br>
+  <!--choice 2-->
+  <input type="checkbox" id="html5">
+  <label>.html5</label>
+  <br>
+  <!--choice 3-->
+  <input type="checkbox" id="h">
+  <label>.h</label>
+  <br>
+  <!--choice 4-->
+  <input type="checkbox" id="htm">
+  <label>.htm</label>
+  <br>
+  <!--input buttons (reset & ok)-->
+  <input type="button" value="OK" onclick="checkFileName();">
+  <input type="reset">
+</form>
+
+
+<!--Question 1-->
+<form>
+  <label>What does HTML stand for?</label>
+  <br>
+  <!--choice 1-->
+  <input type="radio" id="hamAndTacos" name="group">
+  <label>Ham Tacos Milk and Lamb</label>
+  <br>
+  <!--choice 2-->
+  <input type="radio" id="HTML" name="group">
+  <label>Hyper Text Markup Language</label>
+  <br>
+  <!--choice 3-->
+  <input type="radio" id="howardTim" name="group">
+  <label>Howard Tim's Markup Language </label>
+  <br>
+  <!--choice 4-->
+  <input type="radio" id="MainLanguage" name="group">
+  <label>Hyper Text Main Language</label>
+  <br>
+  <!--input buttons (reset & ok)-->
+  <input type="button" value="OK" onclick="checkHTML();">
+  <input type="reset">
+</form>
+</div>
+
+<div class="cookieredir">
+  <h2>Cookie Clicker</h2>
+  <p>Click <a href="cookie.html">here</a> to play the Cookie Clicker!</p>
+</div>
+
+  <script>
+
+
+
+
+function checkHTML() {
+        var hamnTacosChecked = document.getElementById("hamAndTacos").checked;
+        var HTMLsChecked = document.getElementById("HTML").checked;
+        var HowardTimChecked = document.getElementById("howardTim").checked;
+        var MainLanguageChecked = document.getElementById("MainLanguage").checked;
+
+ 
+    if (HTMLsChecked == true && hamnTacosChecked == false && HowardTimChecked == false && MainLanguageChecked == false){
+        alert("Correct") // marked correct if only hyper text markup language marked correct
+        
+    }
+    else if (HTMLsChecked == false && hamnTacosChecked == false && HowardTimChecked == false && MainLanguageChecked == false){
+            alert("Please select an answer.")
+        }
+    else{
+      alert("Incorrect")
+    }
+
+
+    }
+    
+    function checkFileName() {
+        var htmlChecked = document.getElementById("html").checked;
+        var html5Checked = document.getElementById("html5").checked;
+        var hChecked = document.getElementById("h").checked;
+        var htmChecked = document.getElementById("htm").checked;
+
+
+        if (htmlChecked == true && htmChecked == true && html5Checked == false && hChecked == false){ // both .html and .htm marked correct
+        alert("Correct")
+    }
+    else if (htmlChecked == true && htmChecked == false && html5Checked == false && hChecked == false ){ // only .html marked correct
+            alert("Correct")
+        }
+    else if (htmlChecked == false && htmChecked == true && html5Checked == false && hChecked == false ){ // only .htm marked correct
+            alert("Correct")
+        }
+      else if(htmlChecked == false && htmChecked == false && html5Checked == false && hChecked == false ){
+        alert("Please select an answer.") // everything else marked incorrect
+      }
+  else{
+    alert("Incorrect")
+  }
+    }
+    
+
+
+  </script>
+</body>
+
+</html>

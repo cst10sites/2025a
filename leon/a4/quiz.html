@@ -1,0 +1,76 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 4</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+<!--create and edit style.css-->
+</head>
+<body>
+
+<h2>HTML/CSS Quiz</h2>
+<form>
+<!--ask at least one question related to HTML/CSS/JS--> 
+<label>What is the DEPRECATED tag for underlining text?</label><br>
+    <input type="text" id="answer"><br>
+    <br><!--no input for textarea-->
+   <!-- <button onclick="showUserPassword();">Submit</button>
+    document.getElementById("display").innerHTML = -->
+    <input type="submit" value="Submit" onclick="showText();">
+    <input type="reset"><br>
+
+
+</form>
+
+<hr>
+<h2>Cookie Clicker:</h2>
+<p>Click <a href="cookie.html">here</a> to play my Cookie Clicker!</p>
+
+<script>
+	var startTime = new Date().getTime();
+
+
+		function showText() {
+    var answer = document.getElementById("answer").value;
+    //Notes:
+    // 1.something.value refers to value inside text/password field
+    // 2. not something.innerHTML (refers to think open and close tags)
+
+
+
+alert("answer: " + answer + "\n"); 
+
+
+
+// \n means new line (DON'T FORGET MONKEY)
+
+if (answer == "<u>") 
+alert("Congratulations. You passed.");
+
+
+
+
+else 
+alert("GET OUT!");
+
+
+}
+
+
+
+function reset () {
+
+		// Method 1: Reload (quick, costs data)
+		//location.reload();
+
+		// Method 2: Reset vars (slower but saves data)
+		startTime = new Date (); // reset to current time
+		document.getElementById("display").innerHTML = "";
+	}
+
+
+</script>
+</body>
+</html>
+
+

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>The Rock Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+        body { 
+        font-family: Arial, sans-serif; 
+        line-height: 1.6; 
+        background-image: url(https://cdn.shopify.com/s/files/1/1095/6418/files/9f8663f7cb5350571d83895f2c41277f.jpg);
+        background-position: center;
+        background-size: 100%;
+        color: black; 
+        margin: 0; 
+        padding: 0;
+      }    
+
+        
+        h1{
+        color: white;
+        text-align: center;
+      }
+        h2{
+        color: orange;
+      }
+
+        input{
+          text-align: left;
+        }
+    </style>
+  </head>
+  <div>
+      <!-- navbar -->
+      <div class="topnav">
+      
+        <a href="index.html"><img alt="TheRockLogo" style="width:40px;" src="Therockpfp.jpg"> <h1> Dwayne *The Rock* Johnson</h1></a>  
+        <div id="moreLinks">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="media.html">Media</a>
+          <a href="quiz.html">Quiz</a>
+        </div>
+        <a class="icon" onclick="showHideMenu()">...</a>
+      </div>
+      <!--content-->
+      <div class="content">
+        <div class="sidebar">
+  <body>
+    <div class="quizcontent">
+    <h1>The Rock - Personal Life & Legacy Quiz</h1>
+    
+    <h2>Question 1: What year was Dwayne "The Rock" Johnson born?</h2>
+    <form>
+      <input type="radio" name="birthYear" value="1980"> 1980 <br>
+      <input type="radio" name="birthYear" value="1972"> 1972 <br>
+      <input type="radio" name="birthYear" value="1990"> 1990 <br>
+      <input type="radio" name="birthYear" value="1975"> 1975 <br>
+      <input type="button" value="Submit" onclick="checkBirthYear();">
+    </form>
+    
+    <h2>Question 2: What is the name of The Rock's personal gym?</h2>
+    <form>
+      <input type="radio" name="gym" value="muscleZone"> Muscle Zone <br>
+      <input type="radio" name="gym" value="rockGym"> The Rock Gym <br>
+      <input type="radio" name="gym" value="paradiseGym"> Paradise Gym <br>
+      <input type="radio" name="gym" value="ironParadise"> Iron Paradise <br>
+      <input type="button" value="Submit" onclick="checkGym();">
+    </form>
+    <!-- Question 3: Tequila Brand -->
+    <h2>Question 3: What is the name of the tequila brand launched by The Rock?</h2>
+    <form>
+      <input type="radio" name="tequila" value="elDiablo"> El Diablo <br>
+      <input type="radio" name="tequila" value="agaveGold"> Agave Gold <br>
+      <input type="radio" name="tequila" value="teremana"> Teremana <br>
+      <input type="radio" name="tequila" value="casaAzul"> Casa Azul <br>
+      <input type="button" value="Submit" onclick="checkTequila();">
+    </form>
+    <!-- Question 4: Wrestling Name -->
+    <h2>Question 4: What was The Rock's wrestling name when he first debuted in WWE?</h2>
+    <form>
+      <input type="radio" name="wrestlingName" value="rockyMaivia"> Rocky Maivia <br>
+      <input type="radio" name="wrestlingName" value="theRock"> The Rock <br>
+      <input type="radio" name="wrestlingName" value="thePeople"> The People’s Champion <br>
+      <input type="radio" name="wrestlingName" value="theBrahmaBull"> The Brahma Bull <br>
+      <input type="button" value="Submit" onclick="checkWrestlingName();">
+    </form>
+    
+    <h2>Question 5: What was the first major film Dwayne Johnson starred in?</h2>
+    <form>
+      <input type="radio" name="firstFilm" value="jumanji"> Jumanji: Welcome to the Jungle <br>
+      <input type="radio" name="firstFilm" value="fastFurious"> The Fast and the Furious <br>
+      <input type="radio" name="firstFilm" value="moana"> Moana <br>
+      <input type="radio" name="firstFilm" value="scorpionKing"> The Scorpion King <br>
+      <input type="button" value="Submit" onclick="checkFilm();">
+    </form>
+
+   
+    <h2>Question 6: Which football team did Dwayne Johnson briefly play for?</h2>
+    <form>
+      <input type="radio" name="footballTeam" value="nyGiants"> New York Giants <br> 
+      <input type="radio" name="footballTeam" value="miamiDolphins"> Miami Dolphins <br>
+      <input type="radio" name="footballTeam" value="calgaryStampeders"> Calgary Stampeders <br>
+      <input type="radio" name="footballTeam" value="oaklandRaiders"> Oakland Raiders <br>
+      <input type="button" value="Submit" onclick="checkFootballTeam();">
+    </form>
+
+    
+    <h2>Question 7: What is the title of Dwayne Johnson's autobiography?</h2>
+    <form>
+      <input type="radio" name="bookTitle" value="justBringIt"> Just Bring It <br>
+      <input type="radio" name="bookTitle" value="theRockSays"> The Rock Says <br>
+      <input type="radio" name="bookTitle" value="thePeople"> The People’s Champion <br>
+      <input type="radio" name="bookTitle" value="riseAbove"> Rise Above <br>
+      <input type="button" value="Submit" onclick="checkBookTitle();">
+    </form>
+
+    
+    <h2>Question 8: Which charity did Dwayne Johnson help establish?</h2>
+    <form>
+      <input type="radio" name="charity" value="rockfoundation"> The Dwayne Johnson Rock Foundation <br>
+      <input type="radio" name="charity" value="makeawish"> Make-A-Wish Foundation <br>
+      <input type="radio" name="charity" value="doSomething"> DoSomething.org <br>
+      <input type="radio" name="charity" value="feedingAmerica"> Feeding America <br>
+      <input type="button" value="Submit" onclick="checkCharity();">
+    </form>
+
+    
+    <h2>Question 9: What character did Dwayne Johnson voice in Disney's Moana?</h2>
+    <form>
+      <input type="radio" name="moanaCharacter" value="tamatoa"> Tamatoa<br>
+      <input type="radio" name="moanaCharacter" value="heiHei"> Hei Hei <br>
+      <input type="radio" name="moanaCharacter" value="maui"> Maui <br>
+      <input type="radio" name="moanaCharacter" value="moana"> Moana <br>
+      <input type="button" value="Submit" onclick="checkMoanaCharacter();">
+    </form>
+
+    
+    <h2>Question 10: In which year was Dwayne Johnson named the highest-paid actor by Forbes?</h2>
+    <form>
+      <input type="radio" name="highestPaidActorYear" value="2018"> 2018 <br>
+      <input type="radio" name="highestPaidActorYear" value="2021"> 2021 <br>
+      <input type="radio" name="highestPaidActorYear" value="2020"> 2020<br>
+      <input type="radio" name="highestPaidActorYear" value="2019"> 2019 <br>
+      <input type="button" value="Submit" onclick="checkHighestPaidActorYear();">
+    </form>
+  </div>
+    <hr>
+ 
+    <script>
+function showHideMenu() {
+        var links = document.getElementById("moreLinks");
+        if (links.style.display == "block") {
+          links.style.display = "none"; // hide
+        } else {
+          links.style.display = "block"; // show
+        }
+      }
+      
+      function checkBirthYear() {
+        const selected = document.querySelector('input[name="birthYear"]:checked').value;
+        if (selected === "1972") {
+          alert("Correct! Dwayne 'The Rock' Johnson was born in 1972.");
+        } else {
+          alert("Wrong! Try again.");
+        }
+      }
+
+      function checkGym() {
+        const selected = document.querySelector('input[name="gym"]:checked').value;
+        if (selected === "ironParadise") {
+          alert("Correct! The Rock's personal gym is Iron Paradise.");
+        } else {
+          alert("Wrong! Try again.");
+        }
+      }
+
+      function checkTequila() {
+        const selected = document.querySelector('input[name="tequila"]:checked').value;
+        if (selected === "teremana") {
+          alert("Correct! The Rock's tequila brand is Teremana.");
+        } else {
+          alert("Wrong! Try again.");
+        }
+      }
+
+      function checkWrestlingName() {
+        const selected = document.querySelector('input[name="wrestlingName"]:checked').value;
+        if (selected === "rockyMaivia") {
+          alert("Correct! His wrestling name was Rocky Maivia when he first debuted.");
+        } else {
+          alert("Wrong! Try again.");
+        }
+      }
+
+      function checkFilm() {
+        const selected = document.querySelector('input[name="firstFilm"]:checked').value;
+        if (selected === "scorpionKing") {
+          alert("Correct! The first major film Dwayne Johnson starred in was The Scorpion King.");
+        } else {
+          alert("Wrong! Try again.");
+        }
+      }
+
+      function checkFootballTeam() {
+        const selected = document.querySelector('input[name="footballTeam"]:checked').value;
+        if (selected === "calgaryStampeders") {
+          alert("Correct! Dwayne Johnson briefly played for the Calgary Stampeders.");
+        } else {
+          alert("Wrong! Try again.");
+        }
+      }
+
+      function checkBookTitle() {
+        const selected = document.querySelector('input[name="bookTitle"]:checked').value;
+        if (selected === "theRockSays") {
+          alert("Correct! Dwayne Johnson's autobiography is 'The Rock Says'.");
+        } else {
+          alert("Wrong! Try again.");
+        }
+      }
+
+      function checkCharity() {
+        const selected = document.querySelector('input[name="charity"]:checked').value;
+        if (selected === "rockfoundation") {
+          alert("Correct! Dwayne Johnson helped establish The Dwayne Johnson Rock Foundation.");
+        } else {
+          alert("Wrong! Try again.");
+        }
+      }
+
+      function checkMoanaCharacter() {
+        const selected = document.querySelector('input[name="moanaCharacter"]:checked').value;
+        if (selected === "maui") {
+          alert("Correct! Dwayne Johnson voiced Maui in Disney's Moana.");
+        } else {
+          alert("Wrong! Try again.");
+        }
+      }
+
+      function checkHighestPaidActorYear() {
+        const selected = document.querySelector('input[name="highestPaidActorYear"]:checked').value;
+        if (selected === "2019") {
+          alert("Correct! Dwayne Johnson was named the highest-paid actor in 2019.");
+        } else {
+          alert("Wrong! Try again.");
+        }
+      }
+    </script>
+    <footer> 
+      <p> &copy; 2025 The Rock Fan Page. All rights reserved.</p> 
+    </footer> 
+  </body>
+</html>

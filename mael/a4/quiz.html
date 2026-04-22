@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>HTML/CSS Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+  </head>
+  <body>
+    <h1>HTML/CSS Quiz</h1>
+    <!-- Text Input -->
+    <h2>Question 1: Text Input</h2>
+    <form>
+      <label>What does the (H) in HTML stand for?</label>
+      <br>
+      <input type="text" id="htmlAnswer">
+      <br>
+      <input type="button" value="Submit" onclick="checkHTML();">
+      <input type="reset">
+    </form>
+    
+    <h2>Question 2: Checkboxes</h2>
+    <form>
+      <label>Which of these are HTML tags?</label>
+      <br>
+      <input type="checkbox" id="pTag">
+      <label>&lt;p&gt;</label>
+      <br>
+      <input type="checkbox" id="bananaTag">
+      <label>&lt;banana&gt;</label>
+      <br>
+      <input type="checkbox" id="h1Tag">
+      <label>&lt;h1&gt;</label>
+      <br>
+      <input type="checkbox" id="dogTag">
+      <label>&lt;dog&gt;</label>
+      <br>
+      <input type="button" value="OK" onclick="checkTags();">
+      <input type="reset">
+    </form>
+    <!-- Dropdown -->
+    <h2>Question 3: Dropdown Menu</h2>
+    <form>
+      <label>What does &lt;br&gt; stand for in HTML?</label>
+      <br>
+      <select id="breakOption">
+        <option value="border">A border</option>
+        <option value="line">line break</option>
+        <option value="bold">A bot record</option>
+        <option value="button">button</option>
+      </select>
+      <br>
+      <input type="button" value="OK" onclick="checkBreak();">
+      <input type="reset">
+    </form>
+    <!-- Link to Cookie Clicker -->
+    <hr>
+    <h2>Cookie Clicker</h2>
+    <p>Click <a href="cookie.html">here</a> to play the Cookie Clicker. </p>
+    <!-- JavaScript -->
+    <script>
+      function checkHTML() {
+        const answer = document.getElementById("htmlAnswer").value.toLowerCase();
+        if (answer === "hypertext") {
+          alert("Correct! The (H) in HTML stands for Hypertext!");
+        } else {
+          alert("Wrong! have you ever studied html? Try again.");
+        }
+      }
+
+      function checkTags() {
+        const pTag = document.getElementById("pTag").checked;
+        const bananaTag = document.getElementById("bananaTag").checked;
+        const h1Tag = document.getElementById("h1Tag").checked;
+        const dogTag = document.getElementById("dogTag").checked;
+        if (pTag && h1Tag && !bananaTag && !dogTag) {
+          alert("Correct! Amazing HTML knowledge!");
+        } else {
+          alert("Wrong! have you ever studied html? Try again.");
+        }
+      }
+
+      function checkBreak() {
+        const selected = document.getElementById("breakOption").value;
+        if (selected === "line") {
+          alert("Correct!  < br > is a line break inHTML."); 
+          }
+          else {
+            alert("Wrong! have you ever studied html? Try again.");
+          }
+        }
+    </script>
+  </body>
+</html>

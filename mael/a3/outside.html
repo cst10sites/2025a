@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>HTML body tags</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+    table, th, td{
+      margin-top: 20px;
+    }
+
+a.button {
+      background-color: #04AA6D; /* Green */
+      border: none;
+      color: white;
+      padding: 15px 32px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      border-radius: 50px;
+    }
+
+    </style>
+  </head>
+  <body>
+    <div class="text">
+   <h1>HTML/CSS Guide</h1>
+      <h2>html tags outside &lt;body&gt;</h2>
+
+    
+      <a class="button" href="index.html">back to index.html</a>
+
+<table style="width: 80%">
+          <tr>
+            <th style="width: 33%"><h2>Tags</h2></th>
+            <th style="width: 33%"><h2>Defenition</h2></th>
+            <th style="width: 33%"><h2>Examples</h2></th>
+          </tr>
+
+
+  <tr> 
+    <td>&lt;DOCTYPE HTML&gt;</td> 
+    <td>information to the browser about what document type to expect.</td>
+    <td>no example</td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;title&gt;</td> 
+    <td>Defines the title of the webpage.</td> 
+    <td><a><img style="width: 60%;" src="https://static.semrush.com/blog/uploads/media/b1/7f/b17f87b587abff80b31ea3912bf14da5/tab-labels-2.jpeg">
+  </a></td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;meta charset="UTF-8"&gt</td> 
+    <td>Specifies metadata about the document.</td> 
+    <td>This website is using meta charset.</td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;link rel="stylesheet" href="styles.css"&gt;</td> 
+    <td>Used to link external resources like CSS.</td> 
+    <td>Click <a href="index.html">here</a> to view index.html</td>  
+  </tr> 
+
+  <tr> 
+    <td>&lt;style&gt; CSS code &lt;/style&gt;</td> 
+    <td>Defines internal CSS.</td> 
+    <td>a.button {
+    background-color: white;} </td> 
+  </tr> 
+
+ <tr> 
+    <td>&lt;html lang="en"&gt;</td> 
+    <td>specifies a code's language </td> 
+    <td>This document is set in english. This tag helps websites such as google identify what language the document is set in. </td> 
+  </tr> 
+
+       <tr> 
+    <td>&lt;script&gt; JS code &lt;/script&gt;</td> 
+    <td>Defines client-side JavaScript.</td> 
+    <td><p id="demo">Hello!</p> 
+<button onclick="document.getElementById('demo').innerHTML = 'Goodbye!'">Click me</button> </td> 
+   </tr> 
+
+  <tr> 
+    <td>&lt;link rel="icon" href="favicon.ico"&gt;</td> 
+    <td>Links a favicon to the website.</td> 
+    <td><img style="width: 300px" src="https://729solutions.com/static/05c42345d0de76edf8b8a6119bd6b46c/these_are_favicons-1.jpg" alt="favicon"> </td>
+  </tr> 
+
+</table> 
+
+</div>
+    </div>
+    
+    <script>
+      function showHideMenu() {
+        var links = document.getElementById("moreLinks");
+        if (links.style.display == "block") {
+          links.style.display = "none"; // hide
+        } else {
+          links.style.display = "block"; // show
+        }
+      }

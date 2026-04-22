@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>HTML body tags</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+    table, th, td{
+      margin-top: 20px;
+    }
+
+a.button {
+      background-color: #04AA6D; /* Green */
+      border: none;
+      color: white;
+      padding: 15px 32px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      border-radius: 50px;
+    }
+
+    </style>
+  </head>
+  <body>
+    <div class="text">
+   <h1>HTML/CSS Guide</h1>
+      <h2>html tags inside &lt;body&gt;</h2>
+
+    
+      <a class="button" href="outside.html">outside.html</a>
+
+<table style="width: 80%">
+          <tr>
+            <th style="width: 33%"><h2>Tags</h2></th>
+            <th style="width: 33%"><h2>Defenition</h2></th>
+            <th style="width: 33%"><h2>Examples</h2></th>
+          </tr>
+
+  <tr> 
+
+    <td>&lt;h1&gt; - &lt;h6&gt;</td> 
+    <td>Heading tags that define headings of different levels.</td> 
+    <td>&lt;h1&gt;Main Heading&lt;/h1&gt;</td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;p&gt;</td> 
+    <td>Paragraph tag to define text blocks.</td> 
+    <td>&lt;p&gt;This is a paragraph.&lt;/p&gt;</td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;a href="example.com"&gt;Link&lt;/a&gt;</td> 
+    <td>Anchor tag for hyperlinks.</td> 
+    <td>Click <a href="outside.html">here</a> to view outside.html;</td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;img src="image.jpg" alt="Image description"&gt;</td> 
+    <td>Tag for adding images.</td> 
+    <td><a><img alt="uber logo" style="width: 40%;" src="https://helios-i.mashable.com/imagery/articles/03y6VwlrZqnsuvnwR8CtGAL/hero-image.fill.size_1248x702.v1623372852.jpg">
+  </a></td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;ul&gt;&lt;ul&gt;</td> 
+    <td>Unordered list.</td> 
+    <td>
+      <ul>
+      <li>list 1</li>
+      <li>list 12</li>
+      <li>list 123</li>
+    </ul>
+    </td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;ol&gt;&lt;ol&gt;</td> 
+    <td>An ordered list.</td> 
+    <td>
+       <ol>
+      <li>Preheat oven to 350&deg;F.</li>
+      <li>Bake cookies for 12-14 minutes or until golden brown, rotating baking sheets halfway through baking time. Let cookies cool for 5 minutes on baking sheets before transferring to a wire rack to cool completely.</li>
+    </ol>
+    </td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;div&gt;Content&lt;/div&gt;</td> 
+    <td>A division or section in HTML.</td> 
+    <td><div class="content-section">
+<h1>Welcome to My Page</h1>
+<p>This is a paragraph inside a div element.</p>
+</div></td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;span&gt;Highlighted text&lt;/span&gt;</td> 
+    <td>Inline container for text and elements.</td> 
+    <td><p>Hello World</p>
+<div>Hello World</div></td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;tables&gt;</td> 
+    <td>Defines a table.</td> 
+    <td>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Cell&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</td> 
+  </tr> 
+
+  <tr> 
+    <td>&lt;tr&gt;&lt;td&gt;Row Data&lt;/td&gt;&lt;/tr&gt;</td> 
+    <td>Table row.</td> 
+    <td><table>
+  <tr>
+    <td>Table 1</td>
+    <td>Table 2</td>
+      </tr>
+  <tr>
+    <td>this is a table 1</td>
+    <td>this is a table 2</td>
+  </tr>
+    <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td>
+  </tr>
+</table></td> 
+  </tr> 
+</table> 
+
+</div>
+    </div>
+    
+    <script>
+      function showHideMenu() {
+        var links = document.getElementById("moreLinks");
+        if (links.style.display == "block") {
+          links.style.display = "none"; // hide
+        } else {
+          links.style.display = "block"; // show
+        }
+      }

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 4</title>
+
+<link rel="stylesheet" type="text/css" href="styles.css">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<!--create style.css and change to href="style.css"-->
+</head>
+<body style="background-color: aliceblue;">
+	<div class="cookieclicker">
+<h2>Cookie Clicker</h2>
+<img src="image.png" alt="An image of a cookie.. You feel compelled to click it" onclick="updateCPS();">
+<p id="clickDisplay">0</p>
+<p id="cpsDisplay">0</p>
+	</div>
+<hr>
+<div class="htmlquizredir">
+<h2>HTML/CSS/JS Quiz</h2>
+<p>Click <a href="quiz.html">here</a> to play the quiz.</p>
+</div>
+<script>
+var nClicks = 0;
+var thing = 0;
+var isTesting = false;
+var startTime = new Date();
+
+
+
+function updateCPS() {
+	if (nClicks === 0) {
+        nClicks += 1;
+		startTime = new Date();
+		document.getElementById("clickDisplay").innerHTML = "clicks: " + nClicks;
+	}
+	else {
+        nClicks += 1;
+		document.getElementById("clickDisplay").innerHTML = "clicks: " + nClicks;
+	}
+}
+
+
+setInterval(updateCPSinterval, 10); // run updatecps every 10 milliseconds
+
+
+function updateCPSinterval() { // update cps
+	if (thing === 0) {
+		var currentTime = new Date();
+		var timeElapsed = (currentTime - startTime) / 1000;
+		var cpsThing = nClicks / timeElapsed;
+		document.getElementById("cpsDisplay").innerHTML = "cps: " + cpsThing .toFixed(2);
+		}
+	}
+
+
+</script>
+</body>
+</html>
+

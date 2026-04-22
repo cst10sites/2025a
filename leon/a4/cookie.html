@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 4</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<!--create style.css and change to href="style.css"-->
+</head>
+<body>
+<big><h1>Cookie Clicker:</h1></big>
+<input type="image" alt="chocolate-chip-cookie" style="width: 25%; height: 50%;" src="https://www.sweetestmenu.com/wp-content/uploads/2023/06/singleservingcookies5a.jpg" onclick="updateCPS();">
+<button onclick="location.reload();">Reset</button>
+<h2>Cookies Clicked:</h2>
+<p id="cookieDisplay"></p>
+<h2>Clicks Per Second: (CPS)</h2>
+<p id="cpsDisplay"></p>
+<h2>Time Elapsed:</h2>
+<p id="timeDisplay"></p>
+
+<hr>
+<h2>HTML/CSS/GS Quiz:</h2>
+<p>Click <a href="quiz.html">here</a> to play the quiz.</p>
+
+<script>
+// global variables
+var nClicks = 0;
+var startTime = new Date().getTime();
+var CPS;
+
+function updateCPS() {
+	nClicks = nClicks + 1;
+	if (nClicks == 0) {
+
+	 startTime = new Date();
+		// first click
+		// 1. reset startTime
+		// 2. increase nClicks by 1
+	}
+	else {
+		var currentTime = new Date();
+		var timeElapsed = (currentTime - startTime) / 1000;
+		CPS = nClicks / timeElapsed;
+		// subsequent clicks:
+		// 1. create variable currentTime
+		// 2. create variable timeElapsed and subtract start and currentTime
+		// 3. calculate CPS = nClicks ÷ timeElapsed 
+		//    BUT timeElapsed be measured in seconds (not milliseconds)
+		// 4. display CPS using id
+		// 5. increase nClicks by 1
+		updateDisplay();
+	}
+
+}
+
+function updateDisplay() {
+	cpsDisplay = document.getElementById("cpsDisplay");
+	cpsDisplay.innerHTML = CPS;
+	cpsDisplay = document.getElementById("cookieDisplay");
+	cpsDisplay.innerHTML = nClicks;
+}
+
+
+setInterval(updateTime, 100);
+
+function updateTime() {
+	if (nClicks > 0) {
+		var currentTime = new Date();
+		var elapsedTime = (currentTime - startTime) / 1000;
+		document.getElementById("timeDisplay").innerHTML = elapsedTime;
+	}
+
+}
+
+function reset () {
+
+		// Method 1: Reload (quick, costs data)
+		//location.reload();
+
+		// Method 2: Reset vars (slower but saves data)
+		startTime = new Date (); // reset to current time
+		nClicks = 1;
+		document.getElementById("display").innerHTML = "";
+
+
+	}
+</script>
+</body>
+</html>

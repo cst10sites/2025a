@@ -1,0 +1,45 @@
+div.questions {
+    outline: 1px solid black;
+    text-align: center;
+    outline-offset: 5px;
+    font-size: x-large;
+    width: 600px;
+    margin: 0 auto;
+}
+
+
+div.cookieredir {
+    outline:  1px solid black;
+    text-align: center;
+    outline-offset: 5px;
+    font-size: larger;
+    margin: 0 auto;
+    width: 500px;
+
+}
+
+
+div.htmlquizredir {
+    outline: 1px solid black;
+    text-align: center;
+    outline-offset: 5px;
+    font-size: x-large;
+    width: 600px;
+    margin: 0 auto;
+}
+
+
+div.cookieclicker {
+    outline: 1px solid black;
+    text-align: center;
+    outline-offset: 5px;
+    font-size: x-large;
+    width: 600px;
+    margin: 0 auto;
+}
+
+
+img {
+    width: 150px;
+    height: 150px;
+}
