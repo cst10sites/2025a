@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Assignment 4</title>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <!--create and edit style.css-->
+  </head>
+  <body>
+    <h1>Cookie Clicker </h2>
+      <input class="img" type="image" src="https://cdn.pixabay.com/photo/2020/11/28/11/25/cookie-5784367_1280.png" onclick="updateCPS();">
+      <!--button onclick="updateCPS();">Click!</button-->
+      <br>
+      <h3 id="PerSecDisplay">Clicks per second!</h3>
+      <p id="clickDisplay">Clicks!</p>
+      <p id="timeDisplay">Time!</p>
+      <br>
+      <br>
+      <hr>
+      <h2>HTML/CSS/JS Quiz</h2>
+      <p>Click <a href="quiz.html">here</a> to play the quiz. </p>
+      <script>
+        var nClicks = 0;
+        var startTime = new Date();
+
+        function updateCPS() {
+          // 1st click:
+          // 1a) time starts at zero
+          // 1b) button label changes from Start to go
+          // 2) time shows up in id="lapDisplay"
+          // 3) update nClicks
+          // subsequent clicks:
+          // 1) time shows up in id="lapDisplay"
+          // 2) update nClicks
+          if (nClicks == 0) {
+            startTime = new Date(); // reset startTime
+            document.getElementById("clickDisplay").innerHTML;
+            // Start -> go
+          }
+          var currentTime = new Date();
+          var elapsedTime = (currentTime - startTime) / 1000;
+          var cps = nClicks / elapsedTime;
+          document.getElementById("clickDisplay").innerHTML = "Total Clicks:   " + nClicks;
+          nClicks = nClicks + 1;
+          document.getElementById("PerSecDisplay").innerHTML = cps;
+          let num = cps;
+          let n = num.toFixed(3);
+          document.getElementById("PerSecDisplay").innerHTML = "Clicks Per Second: " + n;
+        } // end of startStopwatch()
+        /* NEW PART: UPDATE STOPWATCH AUTOMATICALLY */
+        setInterval(updateTime, 100);
+        // run updateTime() every 0.1 seconds (100 ms)
+        // setInterval will run upon load
+        function updateTime() {
+          if (nClicks > 0) {
+            var currentTime = new Date();
+            var elapsedTime = (currentTime - startTime) / 1000;
+            document.getElementById("timeDisplay").innerHTML = "Time Since Start: " + elapsedTime;
+          }
+        }
+      </script>
+  </body>
+</html>

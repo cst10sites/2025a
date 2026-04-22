@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Assignment 3</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="comp.png">
+    <style>
+      h4 {
+        color: cyan;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h1> HTML/CSS guide </h1>
+      <h2> Common HTML tags outside &lt;body&gt; </h2>
+      <table style="width: 100%">
+        <tr>
+          <!--Table Row-->
+          <th style="width: 20%">Tag</th>
+          <th style="width: 50%">Definition</th>
+          <th style="width: 30%">Example</th>
+        </tr>
+        <tr>
+          <td>&lt;! <em>DOCTYPE</em> html&gt; </td>
+          <td>&lt;! <em>DOCTYPE</em> html&gt; is a 'declaration' to the browser that tells it the page is an HTML page. ALL HTML pages must have &lt;! <em>DOCTYPE</em> html&gt; </td>
+          <td><img alt="WOMP WOMP"src="https://openclipart.org/image/2400px/svg_to_png/16155/milker-X-icon.png" style="width:100px"></td>
+        </tr>
+        <tr>
+          <td>&lt;meta charset="UTF-8"&gt;</td>
+          <td>&lt;meta&gt; means metadata, and "charset="UTF-8"" refers to the character set the document is using. &lt;meta&gt; can be used for lots of other out of &lt;body&gt; tags.</td>
+          <td>this page is using &lt;meta charset="UTF-8"&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;html&gt; &lt;/html&gt;</td>
+          <td>Tag used to define everything in the document. Everything except &lt;meta charset="UTF-8"&gt; needs to be inside the &lt;html&gt; tag.</td>
+          <td><img alt="WOMP WOMP"src="https://openclipart.org/image/2400px/svg_to_png/16155/milker-X-icon.png" style="width:100px"></td>
+        </tr>
+        <tr>
+          <td>&lt;html lang="en"&gt;</td>
+          <td>"lang="en"" gives the browser the information about which language the page uses.</td>
+          <td>this document uses "en" for english, but there are a whole bunch of languages you can use. <a href="https://www.w3schools.com/TAGS/ref_language_codes.asp" target="_blank">here is a list.</a>
+          </td>
+        </tr>
+        <tr>
+          <td>&lt;title&gt; &lt;/title&gt;</td>
+          <td>The &lt;title&gt; tag is used to title a document.</td>
+          <td>the title for this document is "Assignment 3".<img alt="Screenshot of title" style="width:200px;" src="titlefav.png"></td>
+        </tr>
+        <tr>
+          <td>&lt;link rel="stylesheet" href="nameofdocument.css"&gt;</td>
+          <td>The &lt;link&gt; tag is used to define the relationship between the document and an external resource. A common way this is used is with &lt;link rel="stylesheet" href="style.css"&gt;. This allows the document(s) to have CSS on a separate page, keeping things neater in the document, as well as allowing multiple documents to have the same CSS without copy and paste.</td>
+          <td>This document and the <a href="outside.html">inside &lt;body&gt; tags</a> page use a stylesheet to look the same. </td>
+        </tr>
+        <tr>
+          <td>&lt;rel="icon" type="image/x-icon" href="nameoficon.png"&gt;</td>
+          <td>Using the &lt;link&gt; tag, we can make an icon for our document. The favicon (which can be found online) needs to be in the same folder as the document. When done correctly, you should have an icon for your page next to the title.</td>
+          <td><img alt="Screenshot of favicon" style="width:200px;" src="titlefav.png"></td>
+        </tr>
+        <tr>
+          <td>&lt;style&gt; &lt;/style&gt;</td>
+          <td>&lt;style&gt; is used to define style, color, and add other appearance information for tags in the document.</td>
+          <td>
+            <h4>THIS TEXT HAS BEEN STYLED USING THE &lt;style&gt; TAG</h4> &lt;style&gt; <br> h4 { <br> color: cyan; <br>} <br> &lt;/style&gt;
+          </td>
+        </tr>
+      </table>
+      <h2>Common HTML Tags inside of <a class="button" href="../a3/outside.html">&lt;body&gt;</a></h2>
+    </div>
+  </body>
+</html>

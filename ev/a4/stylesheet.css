@@ -1,0 +1,26 @@
+body {
+	background: #dfe8f3;
+	font-family: sans-serif;
+	color: #878bab
+
+;
+	text-align: center;
+}
+input.img {
+margin-left: auto;
+margin-right: auto;
+width: 500px;
+}
+label.title {
+	font-size: 30px;
+}
+label.size {
+	font-size: 20px;
+}
+p {
+	font-size: 20px;
+}
+label.biggie
+{
+	font-size: 30px;
+}

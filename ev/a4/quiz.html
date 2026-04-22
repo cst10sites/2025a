@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Assignment 4</title>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <link rel="icon" type="image/x-icon" href="quiz.png">
+    <!--create and edit style.css-->
+  </head>
+  <body>
+    <h1>HTML/CSS Quiz</h1>
+    <form>
+      <label class="title">Which of the following HTML tags are depricated or obsolete?</label>
+      <h4>*more than one can be selected</h4>
+      <br>
+      <!--choice 1-->
+      <input type="checkbox" id="marquee">
+      <label class="size">&lt;marquee&gt;</label>
+      <br>
+      <!--choice 2-->
+      <input type="checkbox" id="CapitalU">
+      <label class="size">&lt;u&gt;</label>
+      <br>
+      <!--choice 3-->
+      <input type="checkbox" id="input">
+      <label class="size">&lt;input&gt;</label>
+      <br>
+      <!--choice 4-->
+      <input type="checkbox" id="span">
+      <label class="size">&lt;span&gt;</label>
+      <br>
+      <input type="button" value="OK" onclick="checkHT();">
+      <input type="reset">
+    </form>
+    <form>
+      <label class="biggie">What tag is used to make the biggest header?</label>
+      <br>
+      <br>
+      <h4>use &lt; &gt;</h4>
+      <br>
+      <input class="rar" type="text" id="lt" maxlength="10" size="5">
+      <label>Make this a header.</label>
+      <input class="rar" type="text" id="gt" maxlength="10" size="5">
+      <br>
+      <input type="button" value="Submit" onclick="ltgtCheck();">
+      <input type="reset">
+      <br>
+    </form>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <hr>
+    <h2>Cookie Clicker</h2>
+    <p>Click <a href="cookie.html">here</a> to play the Cookie Clicker. </p>
+    <script>
+      function checkHT() {
+        var marqueeChecked = document.getElementById("marquee").checked;
+        var uChecked = document.getElementById("CapitalU").checked;
+        var inputChecked = document.getElementById("input").checked;
+        var spanChecked = document.getElementById("span").checked;
+        if (marqueeChecked == true && uChecked == true && inputChecked == false && spanChecked == false) {
+          alert("Correct.");
+        } else {
+          alert("Try again.");
+        }
+      }
+
+      function ltgtCheck() {
+        var lt = document.getElementById("lt").value;
+        var gt = document.getElementById("gt").value;
+        alert("Your Answer: " + lt + "Make this a header" + gt);
+        if (lt == "<h1>" && gt == "</h1>") {
+          alert("Correct!");
+        }
+        else {
+          alert("Try again!");
+        }
+      }
+    </script>
+  </body>
+</html>
