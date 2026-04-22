@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+div.topnav {
+  overflow: hidden;
+  background-color: #808080; 
+  position: relative;
+}
+
+
+body {
+    font-family: 'Times New Roman', serif;
+    background-color: #f4f4f4; 
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #001f3d; 
+    color: gold;
+    padding: 20px 0;
+    text-align: center;
+    position: relative;
+}
+
+header .header-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+header img.logo {
+    width: 200px;
+    height: auto;
+    transition: transform 0.3s; 
+}
+
+nav ul {
+    list-style-type: none;
+    margin-top: 15px;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #f9a825; 
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    color: red; 
+}
+
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 40px;
+    background-color: palegoldenrod;
+    border-radius: 8px;
+    
+}
+
+ h2,h3 {
+    color: darkblue; 
+    text-transform: uppercase;
+}
+
+main h2 {
+    font-size: 2rem;
+}
+
+main h3 {
+    font-size: 1.5rem;
+    margin-top: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+section img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 20px;
+    transition: transform 0.3s ease;
+}
+
+section .highlight-img {
+    max-width: 773px;
+    margin: 20px auto;
+
+}
+
+section .highlight-im {
+    width: 350px;
+    margin: 20px auto;
+    float: right;
+
+}
+
+section .highlight-i {
+    height: 275px;
+    width: 325px;
+    margin: 20px auto;
+    float: right;
+}
+section .highlight-ie {
+    height: 300px;
+    width: 325px;
+    margin: 20px auto;
+    float: left;
+}
+
+body[data-team="barcelona"] {
+    background-color: red; 
+}
+
+body[data-team="real-madrid"] {
+    background-color: blue; 
+}
+
+body[data-team="rival"] {
+      background-color: lightcoral; 
+    
+}
+body[data-team="riva"] {
+  font-family: 'Times New Roman', serif;
+  background-color: lightblue;
+  line-height: 1.6;
+}
+button:hover {
+    background-color: red; 
+}
+button {
+    padding: 10px 20px;
+    background-color: blue; 
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+button  {
+    color: white; 
+    text-decoration: underline;
+}
+.question-container input[type="radio"] {
+  margin-right: 10px;
+}
+
+.question-container label {
+  display: block;
+  margin: 10px 0;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  padding: 8px;
+  border-radius: 5px;
+}
+section ul {
+    padding-left: 20px;
+    text-align: left;
+}
+
+section ul li {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+.btn {
+    background-color: red;
+    float: center;
+    border-radius: 25px;
+    border-style: solid;
+    border-color: white;
+    padding: 12px 16px;
+    font-size: 16px;
+    
+}
+
+
+.btnn {
+    background-color: goldenrod;
+    float: center;
+    border-radius: 25px;
+    border-style: solid;
+    border-color: darkgoldenrod;
+    padding: 12px 16px;
+    font-size: 16px;
+
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Quiz</title>
+<link rel="stylesheet" href="style.css">
+
+<body id="quiz">
+<header>
+        <h1>Bayern Munich and Borussia Dortmund Quiz</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Introduction</a></li>
+                <li><a href="dortmund.html">Borussia Dortmund</a></li>
+                <li><a href="bayern.html">Bayern Munich</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+             </nav>
+    </header>
+
+<div class="quiz-container">
+    <form id="quizForm">
+        <div class="question">
+            <p>1. Which team has won the most meetings between the two?</p>
+            <ul class="options">
+                <li><input type="radio" name="question1" value="Bayern Munich"> Bayern Munich</li>
+                <li><input type="radio" name="question1" value="Borussia Dortmund"> Borussia Dortmund</li>
+                <li><input type="radio" name="question1" value="Both"> Tie</li>
+            </ul>
+        </div>
+
+        <div class="question">
+            <p>2. Which team is known for its iconic yellow and black colors?</p>
+            <ul class="options">
+                <li><input type="radio" name="question2" value="Bayern Munich"> Bayern Munich</li>
+                <li><input type="radio" name="question2" value="Borussia Dortmund"> Borussia Dortmund</li>
+                <li><input type="radio" name="question2" value="Both"> Both</li>
+            </ul>
+        </div>
+
+        <div class="question">
+            <p>3. Which team has their home stadium at the Allianz Arena?</p>
+            <ul class="options">
+                <li><input type="radio" name="question3" value="Bayern Munich"> Bayern Munich</li>
+                <li><input type="radio" name="question3" value="Borussia Dortmund"> Borussia Dortmund</li>
+                <li><input type="radio" name="question3" value="Both"> Both</li>
+            </ul>
+        </div>
+
+        <div class="question">
+            <p>4. Which team has won the UEFA Champions League in 2013?</p>
+            <ul class="options">
+                <li><input type="radio" name="question4" value="Bayern Munich"> Bayern Munich</li>
+                <li><input type="radio" name="question4" value="Borussia Dortmund"> Borussia Dortmund</li>
+                <li><input type="radio" name="question4" value="Both"> Both</li>
+            </ul>
+        </div>
+
+        <div class="question">
+            <p>5. What year did Bayern Munich win the historic treble?</p>
+            <ul class="options">
+                <li><input type="radio" name="question5" value="2013"> 2013</li>
+                <li><input type="radio" name="question5" value="1997"> 1997</li>
+                <li><input type="radio" name="question5" value="1967"> 1967</li>
+            </ul>
+        </div>
+
+        <div class="question">
+            <p>6. Which team was managed by Jorgun Klopp?</p>
+            <ul class="options">
+                <li><input type="radio" name="question6" value="Bayern Munich"> Bayern Munich</li>
+                <li><input type="radio" name="question6" value="Borussia Dortmund"> Borussia Dortmund</li>
+                <li><input type="radio" name="question6" value="Both"> Both</li>
+            </ul>
+        </div>
+
+        <div class="question">
+            <p>7. Which team is also called "The Bavarians"?</p>
+            <ul class="options">
+                <li><input type="radio" name="question7" value="Bayern Munich"> Bayern Munich</li>
+                <li><input type="radio" name="question7" value="Borussia Dortmund"> Borussia Dortmund</li>
+                <li><input type="radio" name="question7" value="Both"> Both</li>
+            </ul>
+        </div>
+         <div id="result"></div>
+
+        <button type="button" onclick="checkAnswers()">Submit Quiz</button>
+    </form>
+
+</div>
+
+<script src="bundisliga.js"></script>
+</body>
+</html>

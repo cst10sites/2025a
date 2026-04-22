@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 4</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+<!--create and edit style.css-->
+</head>
+<body>
+
+<h2>HTML/CSS Quiz</h2>
+<form>
+        <label>What does CSS do to your HTML website?</label>
+        <br>
+        <!--Need to add multiple id for JavaScript to work-->
+        <!--choice 1-->
+        <input type="checkbox" id="ham">
+        <label>can change font, background, text, style, etc</label>
+        <br>
+        <!--choice 2-->
+        <input type="checkbox" id="milk">
+        <label>Place to put images in</label>
+        <br>
+        <!--choice 3-->
+        <input type="checkbox" id="curry">
+        <label>can change the behaviour of your elements</label>
+        <br>
+        <!--choice 4-->
+        <input type="checkbox" id="eggs">
+        <label>basic structure of websites</label>
+        <br>
+    </form>
+
+
+        <input type="button" value="Submit" onclick="checkSeuss();">
+
+<hr>
+<h2>Cookie Clicker</h2>
+<p>Click <a href="cookie.html">here</a> to play the Cookie Clicker.</p>
+
+<script>
+	 function checkSeuss() {
+        // true or false below:
+        var hamChecked = document.getElementById("ham").checked;
+        var eggsChecked = document.getElementById("eggs").checked;
+        var milkChecked = document.getElementById("milk").checked;
+        var curryChecked = document.getElementById("curry").checked;
+
+        // Check if it works
+        /*
+        alert(hamChecked);
+        alert(eggsChecked);
+        alert(milkChecked);
+        alert(curryChecked);
+        */
+
+        // Note: only correct if "ham" and "eggs" are checked
+        //       AND others are unchecked
+        if (hamChecked == true && eggsChecked == true && milkChecked==false && curryChecked == false) {
+            alert("Correct! Good Job");
+        }
+        else {
+            alert("Wrong! try again");
+        }
+
+    } // end of checkSeuss()
+
+
+
+
+</script>
+</body>
+</html>

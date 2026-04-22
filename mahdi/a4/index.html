@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Game!</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+<h1>HTML/CSS Quiz</h1>
+
+<h2>Question 1</h2>
+<form>
+    <label>Which HTML tag is used to define a table row?</label><br>
+    <input type="checkbox" id="ham"> <label>&lt;tr&gt;</label><br>
+    <input type="checkbox" id="milk"> <label>&lt;div&gt;</label><br>
+    <input type="checkbox" id="curry"> <label>&lt;td&gt;</label><br>
+    <input type="checkbox" id="eggs"> <label>&lt;ol&gt;</label><br>
+    <input type="button" value="OK" onclick="checkSeuss();">
+    <input type="reset">
+</form>
+
+<h2>Question 2</h2>
+<form>
+    <label>Which CSS code is used to change the background color of an element?</label><br>
+    <select id="carOption">
+        <option value="color:">color: </option>
+        <option value="border-color:">border-color: </option>
+        <option value="background-color:">background-color: </option>
+        <option value="border-style:">border-style: </option>
+    </select>
+    <br>
+    <br>
+    <input type="button" value="OK" onclick="checkCar();">
+    <input type="reset">
+</form>
+<p id="carDisplay">2023&copy;</p>
+
+<h2>Question 3</h2>
+<form>
+    <label>What does .toFixed() do in JavaScript?</label><br>
+    <input type="radio" name="group" id="correctAnswer"> <label>Rounds the number</label><br>
+    <input type="radio" name="group" id="hi"> <label>Creates a variable</label><br>
+    <input type="radio" name="group" id="bye"> <label>Calculates Clicks</label><br>
+    <input type="button" value="Submit" onclick="checkRadio();">
+    <input type="reset" value="Reset">
+</form>
+
+<hr>
+<h2>Cookie Clicker</h2>
+<p class="box">Click <a href="cookie.html">here</a> to play Cookie Clicker.</p>
+
+<script>
+// Function to check if the correct checkboxes are selected in Question 1
+function checkSeuss() {
+    var hamChecked = document.getElementById("ham").checked;
+    var eggsChecked = document.getElementById("eggs").checked;
+
+    // Only correct if "ham" and "eggs" are checked
+    if (hamChecked && !eggsChecked) {
+        alert("Correct!");
+    } else {
+        alert("Incorrect!");
+    }
+}
+
+// Function to check if the correct CSS option is selected in Question 2
+function checkCar() {
+    var car = document.getElementById("carOption").value;
+
+    // Check if "background-color:" is selected
+    if (car === "background-color:") {
+        document.getElementById("carDisplay").innerHTML = "Correct!";
+    } else {
+        document.getElementById("carDisplay").innerHTML = "Incorrect!";
+    }
+}
+
+// Function to check if the correct radio button is selected in Question 3
+function checkRadio() {
+    var correctAnswerSelected = document.getElementById("correctAnswer").checked;
+
+    // Check if the correct radio button is selected
+    if (correctAnswerSelected) {
+        alert("Correct! .toFixed() rounds the number.");
+    } else {
+        alert("Incorrect. Try again.");
+    }
+}
+</script>
+
+</body>
+</html>
+

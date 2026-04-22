@@ -1,0 +1,61 @@
+table, th, td {
+  background-color:skyblue;
+  border: 5px solid seagreen;
+}
+
+table{
+  border-collapse: collapse;
+}
+
+tr{
+  height:900 px;
+}
+
+th, td {
+  padding:5px;
+  text-align:center;
+}
+
+th{
+  background-color:white;
+  font-size:1.2em;
+}
+
+body{
+  background-color:lightgrey;
+}
+
+h1,h2,p{
+  color:black;
+}
+
+a:hover {
+      color: limegreen;
+    }
+
+    a.button{
+       background-color: green; 
+       border: none;
+       color: white;
+       padding: 15px 32px;
+       text-align: center;
+       text-decoration: none;
+       display: inline-block;
+       font-size: 16px;
+       border-radius: 50px;
+       margin-bottom: 100px;
+       margin-left: 1000px;
+
+    }
+
+    a.button:hover{
+      background-color:yellow;
+      color: black;
+    }
+
+    div.menu {
+      padding: 50px 0px;
+    }
+
+
+

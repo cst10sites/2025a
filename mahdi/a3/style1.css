@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, Helvetica;
+  margin: 0px 100px;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: 100% auto;
+
+}
+
+div {
+  background-color: skyblue;
+  padding: 20px 50px;
+  border-style: solid;
+  /* dashed, double, dotted */
+  border-width: thick;
+  /* thin */
+  border-color: white;
+  /* border: solid thick white; */
+}
+
+
+.buttonTable {
+  background-color: #04AA6D;
+  /* Green */
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 50px;
+
+
+}
+
+a.button {
+  background-color: #04AA6D;
+  /* Green */
+  display: inline;
+  position: relative;
+  float: left;
+  clear: both;
+  height: 17px;
+  margin: 0 0 0 70%;
+  padding: 15px 32px;
+  ;
+  font-size: 16px;
+  border-radius: 50px;
+  color: white;
+
+}
+
+
+a.button:hover {
+  color: black;
+}
+
+a:hover {
+  color: limegreen;
+}
+
+
+h1,
+a {
+
+  color: limegreen;
+}
+
+table,
+th,
+td {
+  background-color: white;
+  border: 5px solid lightblue;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 5px;
+  text-align: center;
+}
+
+th {
+  background-color: lightgray;
+  font-size: 1.5em;
+
+}

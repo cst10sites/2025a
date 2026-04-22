@@ -1,0 +1,240 @@
+* {
+     padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:Bradly hand, cursive;
+    margin: 0;
+    padding: 0;
+    background-color: dimgrey;
+    color: #333;
+    box-sizing: border-box;
+}
+
+img{
+    width:150px;
+    height:100px;
+    padding:10px;
+}
+
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #ffcc00;
+}
+
+main {
+    padding: 20px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+h2, h3 {
+    color: #222;
+    text-align: center;
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 6px;
+    background-color: #222;
+    color: white;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+footer p {
+    margin: 0;
+}
+
+button {
+    background-color: #222;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #ffcc00;
+    color: #222;
+}
+#Bayern{
+    float: right;
+    width:250px;
+    height:175px;
+}
+#champions{
+    float:right;
+    width:250px;
+    height:200px;
+}
+#stars{
+    position: absolute;
+  left: 0;
+  top: 0;
+
+    width: 130px;
+    height:180px;
+}
+#bayern1907{
+    width:450px;
+    height: 400px;
+    align-items:center;
+}
+
+#allianz{
+    width:500px;
+    height:450px;
+}
+#treble{
+    width:500px;
+    height:450px;
+}
+.center, .old, .tactics, .losingfinals {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+#trophies, #famous{
+    text-align: left;
+    font-size:30px;
+}
+#champstrophy, #supercup{
+    float: right;
+    width:350px;
+    height:300px;
+}
+#treble{
+    float:right;
+}
+#stadium{
+    width:250px;
+    height:200px;
+    float:left;
+}
+#bayernpage{
+    text-align: center;
+}
+#bodybayern{
+    background-color: red;
+}
+#bodydortmund{
+    background-color: yellow;
+}
+a.button{
+    background-color:darkred;
+     border: none;
+     color: white;
+     padding: 15px 32px;
+     text-align: center;
+    text-decoration: none;
+   display: inline-block;
+   font-size: 17px;
+  border-radius: 50px;
+        }
+a.button:hover{
+    background-color: goldenrod;
+}
+#Dortmund{
+    float: right;
+    width: 250px;
+    height: 200px;
+}
+#Champs2013{
+    float:right;
+    width:230px;
+    height:150px;
+    padding:3px;
+}
+
+#redirect{
+    text-align: center;
+}
+a.button2{
+    background-color:black;
+    border: none;
+    color: yellow;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 17px;
+    border-radius: 50px;
+}
+a.button2:hover{
+    background-color: grey;
+}
+#dortmundchamps{
+    float: left;
+    width:230px;
+    height:170px;
+    padding:3px;
+}
+#presentdort{
+    float: right;
+    width: 230px;
+    height: 170px;
+    padding:3px;
+}
+#champs1956{
+    float: left;
+    width:230px;
+    height:170px;
+    padding:3px;
+}
+#quiz{
+    background-color: lightseagreen;
+}
+#tactics{
+    width:500px;
+    height: 450px;
+}
+#losingfinals{
+    width:500px;
+    height:450px;
+}
+.question{
+    padding:7px;
+}
+#result{
+    font-size:40px;
+}
